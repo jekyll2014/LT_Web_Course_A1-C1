@@ -294,7 +294,7 @@ EX 8 3 {Чего он просит?||What does he ask?} {Образец||Example
 3. **„Pasirašykite!“**
 4. **„Neišjunkite kompiuterio!“**
 
-{**Итог шага:** 80% (12 из 15).||**Step result:** 80% (12 of 15).}
+{**Итог шага:** 80% (11 из 14).||**Step result:** 80% (11 of 14).}
 
 ## {Шаг 4. Тренировка: вверх по ступеням||Step 4. Practice: up the ladder}
 

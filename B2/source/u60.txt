@@ -8,8 +8,8 @@
 
 WORDS
 G {Работа в поле и дома||Work in the field and at home} (30)
-sė́ti, sėjà, sė́jo|сеять|to sow|
-pasė́ti, pasėjà, pasė́jo|посеять|to have sown|
+sė́ti, sė́ja, sė́jo|сеять|to sow|
+pasė́ti, pasė́ja, pasė́jo|посеять|to have sown|
 láistyti, láisto, láistė|поливать|to water|
 ravė́ti, rãvi, ravė́jo|полоть|to weed|
 trę̃šti, trę̃šia, trę̃šė|удобрять|to fertilise|
@@ -20,7 +20,7 @@ grė́bti, grė́bia, grė́bė|грести (граблями)|to rake|
 málti, mãla, mãlė|молоть|to grind|
 mélžti, mélžia, mélžė|доить|to milk|
 pamélžti, pamélžia, pamélžė|подоить|to have milked|
-šérti, šẽria, šėrė̃|кормить (скот)|to feed (animals)|
+šérti, šẽria, šė́rė|кормить (скот)|to feed (animals)|
 pašérti, pašẽria, pašė́rė|покормить (скот)|to have fed (animals)|
 ganýti, gãno, gãnė|пасти|to graze, to herd|
 kàsti, kasà, kãsė|копать|to dig|
@@ -33,7 +33,7 @@ nuskìnti, nùskina, nuskýnė|сорвать|to have picked|
 ráuti, ráuna, róvė|дёргать, вырывать|to pull up|
 skáldyti, skáldo, skáldė|колоть|to split, to chop|
 genė́ti, gẽni, genė́jo|обрезать (ветки)|to prune|
-kùlti, kùlia, kūlė̃|молотить|to thresh|
+kùlti, kùlia, kū́lė|молотить|to thresh|
 derė́ti, dẽra, derė́jo|плодоносить; подходить|to bear a crop; to go together|
 paveldė́ti, pavéldi, paveldė́jo|унаследовать|to inherit|
 pardúoti, pardúoda, par̃davė|продать|to sell|

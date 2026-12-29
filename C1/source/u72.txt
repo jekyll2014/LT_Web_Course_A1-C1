@@ -16,12 +16,12 @@ sugrẽtinti, sugrẽtina, sugrẽtino|сопоставить|to set side by sid
 grẽtinti, grẽtina, grẽtino|сопоставлять|to compare, to juxtapose|
 klasifikúoti, klasifikúoja, klasifikãvo|классифицировать|to classify|
 plagijúoti, plagijúoja, plagijãvo|заниматься плагиатом|to plagiarise|
-apžvel̃gti, apžvel̃gia, apžvel̃gė|сделать обзор|to survey, to review|
+apžvel̃gti, apžvel̃gia, àpžvelgė|сделать обзор|to survey, to review|
 pažymė́ti, pažỹmi, pažymė́jo|отметить|to note, to mark|
 tìkslinti, tìkslina, tìkslino|уточнять|to make more precise|
 protokolúoti, protokolúoja, protokolãvo|вести протокол|to take the minutes|
 pasikartóti, pasikartója, pasikartójo|повторяться|to recur|
-išbraũkti, išbraũkia, išbraũkė|вычеркнуть|to cross out|
+išbraũkti, išbraũkia, ìšbraukė|вычеркнуть|to cross out|
 braukýti, braũko, braũkė|вычёркивать, черкать|to strike out, to scribble over|
 aprė́pti, aprė́pia, aprė́pė|охватить|to embrace, to cover|
 apim̃ti, apìma, ãpėmė|охватывать, включать|to comprise|

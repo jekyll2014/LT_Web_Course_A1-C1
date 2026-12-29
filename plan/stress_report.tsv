@@ -564,9 +564,8 @@ u41	20	praktikúotis	praktikãvosi	past.3	none
 u41	21	susikaùpti	susikaũpia	pres.3	uncertain	susikaũpia
 u41	21	susikaùpti	susìkaupė	past.3	uncertain	susìkaupė
 u41	22	diskutúoti	diskutãvo	past.3	none	
-u41	23	apgiñti	apgiñti	head	disagree	apgìnti
-u41	23	apgiñti	àpgina	pres.3	uncertain	àpgina
-u41	23	apgiñti	apgýnė	past.3	none	
+u41	23	apgìnti	àpgina	pres.3	uncertain	àpgina
+u41	23	apgìnti	apgýnė	past.3	none	
 u41	27	atsimiñti	atsimiñti	head	none	
 u41	29	pritar̃ti	prìtarė	past.3	none	
 u41	30	klausýtis	klaũsosi	pres.3	none	
@@ -629,7 +628,7 @@ u43	21	mãžinti	mãžino	past.3	uncertain	mãžino
 u43	23	vir̃šyti	vir̃šija	pres.3	none	
 u43	23	vir̃šyti	vir̃šijo	past.3	none	
 u43	26	apkláusti	apkláusia	pres.3	uncertain	apkláusia
-u43	26	apkláusti	apklaũsė	past.3	root differs	apklaũsė kláusė (u12)
+u43	26	apkláusti	apkláusė	past.3	uncertain	apklaũsė
 u43	30	pastebė́ti	pàstebi	pres.3	uncertain	pàstebi
 u43	30	pastebė́ti	pastebė́jo	past.3	uncertain	pastebė́jo
 u43	31	kontroliúoti	kontroliúoja	pres.3	uncertain	kontroliúoja
@@ -756,7 +755,6 @@ u46	28	ridénti	ridẽna	pres.3	uncertain	ridẽna
 u46	28	ridénti	ridẽno	past.3	uncertain	ridẽno
 u46	29	pager̃bti	pager̃bia	pres.3	uncertain	pager̃bia
 u46	29	pager̃bti	pàgerbė	past.3	uncertain	pàgerbė
-u46	39	advẽntas	advẽntas	head	disagree	adveñtas
 u46	58	tìkintysis	tìkinčioji	head	none	
 u46	59	katalìkas	katalìkė	head	none	
 u46	91	mìręs	mìręs	head	lemma missing	
@@ -1006,7 +1004,7 @@ u52	37	prisisègti	prisìsegė	past.3	uncertain	prisìsegė
 u52	39	sužeĩsti	sužeĩdžia	pres.3	uncertain	sužeĩdžia
 u52	40	nukentė́ti	nukeñčia	pres.3	none	
 u52	41	partreñkti	partreñkia	pres.3	none	
-u52	41	partreñkti	partreñkė	past.3	retraction expected	stress on par-
+u52	41	partreñkti	par̃trenkė	past.3	none	
 u52	42	apvir̃sti	apvir̃sta	pres.3	uncertain	apvir̃sta
 u52	44	gélbėti	gélbėja	pres.3	uncertain	gélbėja
 u52	45	pértvarkyti	pértvarko	pres.3	uncertain	pértvarko
@@ -1027,7 +1025,7 @@ u53	14	paréikšti	paréiškė	past.3	uncertain	paréiškė
 u53	15	pridùrti	prìduria	pres.3	uncertain	prìduria
 u53	15	pridùrti	pridū́rė	past.3	uncertain	pridū́rė
 u53	16	atskleĩsti	atskleĩdžia	pres.3	uncertain	atskleĩdžia
-u53	16	atskleĩsti	atskleĩdė	past.3	retraction expected	stress on at-
+u53	16	atskleĩsti	àtskleidė	past.3	none	
 u53	17	paminė́ti	pàmini	pres.3	uncertain	pàmini
 u53	18	užsimiñti	užsimiñti	head	none	
 u53	18	užsimiñti	užsìmena	pres.3	none	
@@ -1089,10 +1087,10 @@ u54	15	nuteĩsti	nuteĩsia	pres.3	uncertain	nuteĩsia
 u54	17	suim̃ti	sùima	pres.3	uncertain	sùima
 u54	20	ištéisinti	ištéisina	pres.3	uncertain	ištéisina
 u54	20	ištéisinti	ištéisino	past.3	uncertain	ištéisino
-u54	21	apskų́sti	apskuñdžia	pres.3	none	
-u54	21	apskų́sti	apskuñdė	past.3	retraction expected	stress on ap-
+u54	21	apskų́sti	apskùndžia	pres.3	none	
+u54	21	apskų́sti	apskùndė	past.3	none	
 u54	22	pažeĩsti	pažeĩdžia	pres.3	none	
-u54	22	pažeĩsti	pažeĩdė	past.3	retraction expected	stress on pa-
+u54	22	pažeĩsti	pàžeidė	past.3	none	
 u54	23	apiplė́šti	apiplė́šia	pres.3	uncertain	apiplė́šia
 u54	25	apvõgti	àpvagia	pres.3	none	
 u54	26	įsiláužti	įsiláužia	pres.3	uncertain	įsiláužia
@@ -1145,7 +1143,7 @@ u55	16	pasikalbė́ti	pasikalbė́ti	head	none
 u55	16	pasikalbė́ti	pasìkalba	pres.3	uncertain	pasìkalba
 u55	16	pasikalbė́ti	pasikalbė́jo	past.3	uncertain	pasikalbė́jo
 u55	18	nuplaũkti	nuplaũkia	pres.3	uncertain	nuplaũkia
-u55	18	nuplaũkti	nuplaũkė	past.3	retraction expected	nuplaũkė stress on nu-
+u55	18	nuplaũkti	nùplaukė	past.3	uncertain	nuplaũkė
 u55	21	pakélti	pàkelia	pres.3	uncertain	pàkelia
 u55	22	ištem̃pti	ištem̃pia	pres.3	uncertain	ištem̃pia
 u55	23	apšìlti	apšỹla	pres.3	none	
@@ -1202,9 +1200,8 @@ u55	113	ištvermìngas	ištvermìnga	f.sg.nom	none
 u56	12	įvaĩkinti	įvaĩkina	pres.3	uncertain	įvaĩkina
 u56	12	įvaĩkinti	įvaĩkino	past.3	uncertain	įvaĩkino
 u56	13	užaugìnti	užaugìna	pres.3	uncertain	užaugìna
-u56	18	sénti	sèno	past.3	root differs	sèno pasẽno (u56)
+u56	18	sénti	sẽno	past.3	uncertain	sèno
 u56	19	pasénti	pasénsta	pres.3	uncertain	pasénsta
-u56	19	pasénti	pasẽno	past.3	root differs	pasẽno sèno (u56)
 u56	21	var̃gti	var̃gsta	pres.3	uncertain	var̃gsta
 u56	23	savanoriáuti	savanoriáuja	pres.3	none	
 u56	23	savanoriáuti	savanoriãvo	past.3	none	
@@ -1372,8 +1369,6 @@ u59	110	slogùs	slogì	f.sg.nom	none
 u59	112	prasmìngas	prasmìnga	f.sg.nom	none	
 u59	113	beprãsmis	beprãsmė	f.sg.nom	none	
 u59	118	neįkáinojamas	neįkáinojama	f.sg.nom	none	
-u60	11	sė́ti	sėjà	pres.3	disagree	sė́ja
-u60	12	pasė́ti	pasėjà	pres.3	disagree	pasė́ja
 u60	14	ravė́ti	ravė́jo	past.3	none	
 u60	17	nupjáuti	nupjáuna	pres.3	none	
 u60	17	nupjáuti	nupjóvė	past.3	none	
@@ -1384,9 +1379,8 @@ u60	19	grė́bti	grė́bė	past.3	uncertain	grė́bė
 u60	21	mélžti	mélžė	past.3	uncertain	mélžė
 u60	22	pamélžti	pamélžia	pres.3	none	
 u60	22	pamélžti	pamélžė	past.3	none	
-u60	23	šérti	šėrė̃	past.3	disagree	šė́rė
 u60	24	pašérti	pašẽria	pres.3	none	
-u60	24	pašérti	pašė́rė	past.3	root differs	šėrė̃ (u60)
+u60	24	pašérti	pašė́rė	past.3	none	
 u60	26	kàsti	kasà	pres.3	uncertain	kasà
 u60	28	nókti	nóko	past.3	uncertain	nóko
 u60	29	prinókti	prinóko	past.3	uncertain	prinóko
@@ -1395,7 +1389,6 @@ u60	31	skìnti	skìna	pres.3	uncertain	skìna
 u60	32	nuskìnti	nuskýnė	past.3	none	
 u60	35	genė́ti	gẽni	pres.3	none	
 u60	35	genė́ti	genė́jo	past.3	uncertain	genė́jo
-u60	36	kùlti	kūlė̃	past.3	disagree	kū́lė
 u60	37	derė́ti	dẽra	pres.3	none	
 u60	38	paveldė́ti	pavéldi	pres.3	none	
 u60	38	paveldė́ti	paveldė́jo	past.3	uncertain	paveldė́jo
@@ -1535,7 +1528,7 @@ u62	41	išsipìldyti	išsipìldė	past.3	uncertain	išsipìldė
 u62	42	pasitéisinti	pasitéisina	pres.3	uncertain	pasitéisina
 u62	42	pasitéisinti	pasitéisino	past.3	uncertain	pasitéisino
 u62	43	priglaũsti	priglaũdžia	pres.3	uncertain	priglaũdžia
-u62	43	priglaũsti	priglaũdė	past.3	retraction expected	priglaũdė stress on pri-
+u62	43	priglaũsti	prìglaudė	past.3	uncertain	priglaũdė
 u62	45	migrántas	migrántė	head	none	
 u62	46	imigrántas	imigrántė	head	none	
 u62	48	pabė́gėlis	pabė́gėlė	head	none	
@@ -1689,7 +1682,7 @@ u65	39	atvérti	atvė́rė	past.3	none
 u65	40	demaskúoti	demaskúoja	pres.3	none	
 u65	42	apmąstýti	apmą̃stė	past.3	uncertain	apmą̃stė
 u65	43	įžvel̃gti	įžvel̃gia	pres.3	none	
-u65	43	įžvel̃gti	įžvel̃gė	past.3	retraction expected	stress on į-
+u65	43	įžvel̃gti	į̃žvelgė	past.3	none	
 u65	44	įsiámžinti	įsiámžina	pres.3	none	
 u65	44	įsiámžinti	įsiámžino	past.3	none	
 u65	46	saugumiẽtis	saugumiẽtė	pres.3	lemma missing	
@@ -1736,7 +1729,6 @@ u66	22	nominúoti	nominãvo	past.3	none
 u66	24	švil̃pti	švil̃pia	pres.3	none	
 u66	24	švil̃pti	švil̃pė	past.3	none	
 u66	27	priblõkšti	priblõškia	pres.3	uncertain	priblõškia
-u66	27	priblõkšti	priblõškė	past.3	disagree	prìbloškė
 u66	29	susiláukti	susiláukia	pres.3	uncertain	susiláukia
 u66	29	susiláukti	susiláukė	past.3	uncertain	susiláukė
 u66	30	pelnýti	pel̃no	pres.3	none	
@@ -2032,7 +2024,7 @@ u71	16	kvatóti	kvatójo	past.3	uncertain	kvatójo
 u71	18	pasišaipýti	pasišaĩpo	pres.3	uncertain	pasišaĩpo
 u71	18	pasišaipýti	pasišaĩpė	past.3	uncertain	pasišaĩpė
 u71	19	pašiẽpti	pašiẽpia	pres.3	none	
-u71	19	pašiẽpti	pašiẽpė	past.3	retraction expected	stress on pa-
+u71	19	pašiẽpti	pàšiepė	past.3	none	
 u71	20	ironizúoti	ironizúoja	pres.3	none	
 u71	20	ironizúoti	ironizãvo	past.3	none	
 u71	21	parodijúoti	parodijúoja	pres.3	none	
@@ -2111,7 +2103,7 @@ u72	17	klasifikúoti	klasifikãvo	past.3	none
 u72	18	plagijúoti	plagijúoja	pres.3	none	
 u72	18	plagijúoti	plagijãvo	past.3	none	
 u72	19	apžvel̃gti	apžvel̃gia	pres.3	none	
-u72	19	apžvel̃gti	apžvel̃gė	past.3	retraction expected	stress on ap-
+u72	19	apžvel̃gti	àpžvelgė	past.3	none	
 u72	20	pažymė́ti	pažỹmi	pres.3	none	
 u72	21	tìkslinti	tìkslina	pres.3	none	
 u72	22	protokolúoti	protokolúoja	pres.3	none	
@@ -2119,7 +2111,7 @@ u72	22	protokolúoti	protokolãvo	past.3	none
 u72	23	pasikartóti	pasikartója	pres.3	uncertain	pasikartója
 u72	23	pasikartóti	pasikartójo	past.3	uncertain	pasikartójo
 u72	24	išbraũkti	išbraũkia	pres.3	none	
-u72	24	išbraũkti	išbraũkė	past.3	retraction expected	išbraũkė stress on iš-
+u72	24	išbraũkti	ìšbraukė	past.3	uncertain	išbraũkė
 u72	25	braukýti	braũko	pres.3	uncertain	braũko
 u72	25	braukýti	braũkė	past.3	uncertain	braũkė
 u72	26	aprė́pti	aprė́pti	head	disagree	aprė̃pti

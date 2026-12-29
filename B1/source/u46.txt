@@ -36,7 +36,7 @@ gẽdulas|траур|mourning|
 šventyklà|храм|temple|
 žaisliùkas|ёлочная игрушка|Christmas-tree ornament|
 Kalė̃dų senẽlis|Дед Мороз|Father Christmas|Kalėdų senelio Kalėdų senelį Kalėdų seneliui
-advẽntas|адвент|Advent|
+adveñtas|адвент|Advent|
 gavėnià|великий пост|Lent|
 vardãdienis|именины|name day|
 láidotuvės (E4)|похороны|funeral|

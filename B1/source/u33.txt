@@ -246,6 +246,8 @@ __{Читаем вслух: ещё раз||Read aloud: once more}__
 - **Šuo laukia savininko. Kas liko, tas liko.**
 - **Emigruoti ar likti? Daug jaunų žmonių emigruoja.**
 
+{Слова к тексту: **priimti, priima, priėmė** принять; **pažinoti, pažįsta, pažinojo** знать (кого-то); **paklausti, paklausia, paklausė** спросить; **pasakyti, pasako, pasakė** сказать.||Words for the text: **priimti, priima, priėmė** to make (a decision); **pažinoti, pažįsta, pažinojo** to know (a person); **paklausti, paklausia, paklausė** to ask; **pasakyti, pasako, pasakė** to say.}
+
 EX 3 1 {Послушайте рассказ. Запишите||Listen to the story. Write down}: {где вырос, профессия, сколько лет за границей, женат ли, чего хочет||where he grew up, his job, how many years abroad, whether he is married, what he wants}.
 
 EX 4 1 {Найдите лишнее слово||Find the odd one out}
