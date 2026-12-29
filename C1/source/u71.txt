@@ -136,7 +136,7 @@ tar̃miškai|на диалекте|in dialect|
 juokìngai|смешно|in a funny way|
 linksmaĩ|весело|cheerfully|
 šiur̃kščiai|грубо|rudely|
-labuĩ|всего лишь|no more than|
+lãbui|на благо, ради (+ родительный)|for the good of (+ genitive)|
 dėl juõko|для смеха|for a laugh|
 ikì ãšarų|до слёз|to tears|
 be prõto|безумно|madly, like mad|
@@ -241,7 +241,7 @@ __{Диалог 6. Упрямец||Dialogue 6. The stubborn one}__
 
 - **Vyras užsispyrė kaip ožys: neis pas gydytoją.**
 - **O kas jam?**
-- **Sako, niekai, labui koja.**
+- **Sako, niekai, tik koja.**
 - **Skauda?**
 - **Taip skauda, kad net nebamba.**
 - **Oi. Tada kviesk greitąją.**
@@ -283,7 +283,7 @@ __{Читаем вслух: слова вместе||Read aloud: words together}
 - **Humoristinis žurnalas. Humoristinė laida. Humoristiniai eilėraščiai. Pašaipus žvilgsnis. Pašaipi šypsena. Pašaipūs komentarai. Sąmojingas atsakymas. Sąmojinga kalba. Sąmojingi žmonės. Kandus klausimas. Kandi pastaba. Kandūs juokai. Sarkastiškas tonas. Sarkastiška replika. Sarkastiški laiškai. Absurdiškas sapnas. Absurdiška taisyklė. Absurdiški reikalavimai. Komiškas vaidmuo. Komiška opera. Komiškos istorijos. Satyrinis romanas. Satyrinė laida. Satyriniai eilėraščiai.**
 - **Anekdotiškas atvejis. Anekdotiška istorija. Anekdotiški skaičiai. Irzlus klientas. Irzli pardavėja. Irzlūs keleiviai. Šnekus taksistas. Šneki kirpėja. Šnekūs dzūkai. Padorus žmogus. Padori kaina. Padorūs drabužiai. Nepadorus gestas. Nepadori daina. Nepadorūs juokai. Šiurkštus audinys. Šiurkšti kalba. Šiurkščios rankos. Bjaurus oras. Bjauri istorija. Bjaurūs žodžiai. Išdykęs vaikas. Išdykusi katė. Išdykę vaikai. Suglumęs turistas. Suglumusi mokytoja. Suglumę turistai.**
 - **Žemaitiškas humoras. Žemaitiška daina. Žemaitiški blynai. Aukštaitiškas alus. Aukštaitiška tarmė. Aukštaitiškos dainos. Dzūkiškas kaimas. Dzūkiška banda. Dzūkiški grybai. Suvalkietiškas taupumas. Suvalkietiška dešra. Suvalkietiški anekdotai. Regioninis laikraštis. Regioninė televizija. Regioniniai skirtumai. Kaimietiškas namas. Kaimietiška duona. Kaimietiški pietūs. Miestietiškas gyvenimas. Miestietiška mada. Miestietiškos manieros.**
-- **Šneka tarmiškai. Dainuoja tarmiškai. Tarmiškai supranta. Kalba žemaitiškai. Žemaitiškai tyli. Rašo žemaitiškai. Šmaikščiai atsakė. Šmaikščiai rašo. Kalba šmaikščiai. Juokingai atrodo. Juokingai šoka. Juokingai mažas. Linksmai gyvena. Linksmai mojo. Linksmai vakaravo. Šiurkščiai pastūmė. Šiurkščiai atsakė. Nekalbėk šiurkščiai. Labui vienas. Labui du bilietai. Tik labui juokelis. Dėl juoko atėjo. Dėl juoko paklausė. Parašė dėl juoko.**
+- **Šneka tarmiškai. Dainuoja tarmiškai. Tarmiškai supranta. Kalba žemaitiškai. Žemaitiškai tyli. Rašo žemaitiškai. Šmaikščiai atsakė. Šmaikščiai rašo. Kalba šmaikščiai. Juokingai atrodo. Juokingai šoka. Juokingai mažas. Linksmai gyvena. Linksmai mojo. Linksmai vakaravo. Šiurkščiai pastūmė. Šiurkščiai atsakė. Nekalbėk šiurkščiai. Vaikų labui. Šeimos labui. Tavo labui. Dėl juoko atėjo. Dėl juoko paklausė. Parašė dėl juoko.**
 - **Juokėsi iki ašarų. Nuobodu iki ašarų. Prajuokino iki ašarų. Myli be proto. Pavydi be proto. Brangu be proto. Baisiai pavargau. Baisiai šnekus. Baisiai gražu. Siaubingai šalta. Siaubingai vėluoja. Siaubingai skauda. Velniškai gudrus. Velniškai skanu. Velniškai sunku. Pasiutusiai lyja. Pasiutusiai šoko. Pasiutusiai greitas. Nežmoniškai karšta. Nežmoniškai pavargęs. Nežmoniškai ilgas. Eik velniop! Viskas velniop. Siuntė velniop.**
 - **Moka pūsti miglą. Gana pūsti miglą! Mėgsta pūsti miglą į akis. Baik kabinti makaronus! Moka kabinti makaronus. Bando kabinti makaronus. Pataikė pirštu į dangų. Vėl pirštu į dangų. Spėja kaip pirštu į dangų. Štai kur šuo pakastas! Čia ir šuo pakastas. Kur čia šuo pakastas? Gausi ožio ragą! Liko ožio ragas. Ne premija, o ožio ragas. Įsimylėjo iki ausų. Paraudo iki ausų. Darbo iki ausų. Mums jis – devintas vanduo. Devintas vanduo, o ne giminė. Devintas vanduo nuo kisieliaus.**
 
@@ -329,7 +329,7 @@ EX 5 1 {Верно или неверно? Диалоги и текст||True or 
 |---|---|---|
 | **bent** | {хотя бы||at least} | **Bent nusišypsok!** |
 | **nebent** | {разве что, если только не||unless, except perhaps} | **Neisiu, nebent paprašytum.** |
-| **labui** | {всего лишь||no more than} | **Atėjo labui trys žmonės.** |
+| **labui** | {на благо, ради; стоит после родительного||for the good of, for the sake of; stands after the genitive} | **Aš tai sakau tavo labui.** |
 
 ### {Глаголы на **-uoti**||Verbs in **-uoti**}
 
@@ -395,7 +395,7 @@ EX 12 4 {Составьте фразу||Put the words in order}
 
 1. **ašaros / taip / riedėjo / juokėmės / net / kad**
 2. **nebent / neisiu / paprašytum**
-3. **labui / žmonės / atėjo / trys**
+3. **labui / sakau / tavo / tai / aš**
 4. **pakastas / kur / štai / šuo**
 5. **klausimų / turiu / begalę**
 
@@ -405,7 +405,7 @@ EX 13 4 {Скажите по-литовски||Say it in Lithuanian}
 2. {Была такая тишина, что мы слышали часы.||It was so quiet that we heard the clock.}
 3. {Не пойду, разве что ты попросишь.||I will not go unless you ask me.}
 4. {Хотя бы улыбнись!||At least smile!}
-5. {Пришло всего три человека.||No more than three people came.}
+5. {Я говорю это для твоего блага.||I am saying this for your own good.}
 6. {Не вешай мне лапшу на уши!||Stop pulling my leg!}
 
 EX 14 4 {Найдите и исправьте ошибку||Find and correct the mistake}
@@ -481,7 +481,7 @@ EX 16 5 {Юмористическая зарисовка||A humorous sketch}. {�
 | {Упражнение||Exercise} | {Текст||Text} |
 |---|---|
 | 3 | **Vasarą nuvažiavau į mažą kaimą įrašyti nykstančios šnektos. Močiutė Barbora kalbėjo dvi valandas, aš kvatojau iki ašarų, o vakare pamačiau, kad įrašas tuščias. Kitą rytą grįžau ir prašau pakartoti. Ji pažiūrėjo į mane ir gražia bendrine kalba atsakė: „Vaikeli, tokių niekų du kartus nepasakoja.“ Taip suglumau, kad net neįrašiau to vienintelio sakinio.** |
-| 11 | 1 **Taip juokėmės, kad net ašaros riedėjo.** · 2 **Neisiu, nebent paprašytum.** · 3 **Atėjo labui trys žmonės.** · 4 **Štai kur šuo pakastas.** · 5 **Turiu begalę klausimų.** |
+| 11 | 1 **Taip juokėmės, kad net ašaros riedėjo.** · 2 **Neisiu, nebent paprašytum.** · 3 **Aš tai sakau tavo labui.** · 4 **Štai kur šuo pakastas.** · 5 **Turiu begalę klausimų.** |
 | {Тест||Test} 1 | **Visa salė kvatojo iki ašarų.** |
 | {Тест||Test} 2 | **Gana kabinti makaronus!** |
 
@@ -501,8 +501,8 @@ EX 16 5 {Юмористическая зарисовка||A humorous sketch}. {�
 | 8 | 1 **žaliuoja** · 2 **Vasarojome** · 3 **Vakaruojame** · 4 **raudonuoja** |
 | 9 | 1 **kikena** · 2 **apsimetė** · 3 **liežuvavo** · 4 **rieda** · 5 **bamba** · 6 **išsižiojo** |
 | 10 | 1 **niekų** · 2 **ožys** · 3 **liežuvį** · 4 **patyčių** · 5 **suvalkiečius** · 6 **sąmoju** |
-| 12 | 1 **Taip juokėmės, kad net ašaros riedėjo.** · 2 **Neisiu, nebent paprašytum.** · 3 **Atėjo labui trys žmonės.** · 4 **Štai kur šuo pakastas.** · 5 **Turiu begalę klausimų.** |
-| 13 | 1 **Taip juokėmės, kad net ašaros riedėjo.** · 2 **Buvo tokia tyla, kad girdėjome laikrodį.** · 3 **Neisiu, nebent paprašytum.** · 4 **Bent nusišypsok!** · 5 **Atėjo labui trys žmonės.** · 6 **Baik kabinti makaronus!** |
+| 12 | 1 **Taip juokėmės, kad net ašaros riedėjo.** · 2 **Neisiu, nebent paprašytum.** · 3 **Aš tai sakau tavo labui.** · 4 **Štai kur šuo pakastas.** · 5 **Turiu begalę klausimų.** |
+| 13 | 1 **Taip juokėmės, kad net ašaros riedėjo.** · 2 **Buvo tokia tyla, kad girdėjome laikrodį.** · 3 **Neisiu, nebent paprašytum.** · 4 **Bent nusišypsok!** · 5 **Aš tai sakau tavo labui.** · 6 **Baik kabinti makaronus!** |
 | 14 | 1 **Taip juokėmės, kad riedėjo ašaros.** · 2 **Turiu aibę klausimų.** · 3 **Jis užsispyręs kaip ožys.** · 4 **Neisiu, nebent paprašytum.** · 5 **Vakar mes vakaravome iki dvylikos.** |
 | {Тест||Test} | 1) {до слёз||to tears} · 2) {что его обманывают, вешают лапшу||that someone is pulling his leg} · 3) {чепуха||nonsense} · 4) **pagyrūnas** · 5) **Taip** · 6) **Bent** · 7) **Toks** · 8) **nebent** · 9) **minčių** · 10) **žaliuoja** · 11) **niekų** · 12) **apsimetė** · 13) **Štai kur šuo pakastas.** · 14) **Juokėmės iki ašarų.** · 15) **nešini** · 16) **lydi** · 17) **teko** · 18) **Mudvi** · 19) **stogu** · 20) **ką** |
 
