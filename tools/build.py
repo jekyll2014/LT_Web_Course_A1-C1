@@ -1,6 +1,8 @@
 """One bilingual source (<level>/source) -> two markdown editions (<level>/ru, <level>/en). usage: python build.py [u05 cp2 ...]
-{ru||en}, @ru/@en/@end, WORDS..ENDWORDS, EX n rung {title}."""
-import re,sys,pathlib
+{ru||en}, @ru/@en/@end, WORDS..ENDWORDS, EX n rung {title}; the format is checked first (course_format.py),
+a unit with an error is not written, exit code 1."""
+import os,re,sys,pathlib
+import course_format
 BASE=pathlib.Path(__file__).resolve().parents[1]
 LEVELS=[('A1',16),('A2',32),('B1',48),('B2',64),('C1',72)]   # last unit of each level
 def root(u):   # folder of the level that unit or checkpoint u belongs to
@@ -37,9 +39,16 @@ def ed(src,L):
     if i: s=re.sub(r'(?m)^(Words for the text: )(.*)$',names,s)
     return re.sub(r'\n{3,}','\n\n',s).strip()+'\n'
 if __name__=='__main__':
+    bad=0
     for u in(sys.argv[1:] or sorted(p.stem for p in BASE.glob('*/source/*.txt'))):
         src=open(root(u)/'source'/f'{u}.txt',encoding='utf-8').read()
-        for L in('ru','en'):
-            s=ed(src,L); assert '||' not in s and '{' not in s,(u,L,re.findall(r'.*(?:\|\||\{).*',s)[:3])
-            open(root(u)/L/f'{u}.md','w',encoding='utf-8',newline='\n').write(s)
-            print(u,L,len(s))
+        found=course_format.validate(src,u)
+        for n,problem in found: print(f'{u}:{n}: {problem}')
+        if any(not p.startswith(course_format.WARN) for _,p in found): bad+=1; print(u,'NOT BUILT'); continue
+        new={L:ed(src,L) for L in('ru','en')}
+        for L,s in new.items(): assert '||' not in s and '{' not in s,(u,L,re.findall(r'.*(?:\|\||\{).*',s)[:3])
+        for L,s in new.items():
+            f=root(u)/L/f'{u}.md'; t=f.with_suffix('.md.tmp')
+            with open(t,'w',encoding='utf-8',newline='\n') as o: o.write(s)
+            os.replace(t,f); print(u,L,len(s))
+    if bad: sys.exit(f'{bad} not built')
