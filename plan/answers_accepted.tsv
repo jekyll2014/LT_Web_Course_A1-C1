@@ -1,0 +1,30 @@
+unit	exercise	item	rule	reason
+u06	9	5	hint	the dictionary has no such form of the word (reflexive verb)
+u23	test	17	hint	the dictionary has no such form of the word (reflexive verb)
+u31	test	20	hint	comparative of the adverb asked for
+u46	test	9	hint	the dictionary has no such form of the word
+u38	test	15	hint	pronominal form of the ordinal asked for
+u40	test	18	hint	pronominal form of the ordinal asked for
+u41	10	6	hint	the dictionary has no such form of the word (pronominal participle)
+u49	test	10	hint	the hint asks for the negative form
+u60	7	1	hint	the hint names the person, the verb is given above
+u60	7	4	hint	the hint names the person, the verb is given above
+u60	8	2	hint	the dictionary has no such form of the word (half-participle in -te)
+u60	8	3	hint	the dictionary has no such form of the word (half-participle in -te)
+u11	6	4	choice	false alarm of the checker: kine is the locative of kinas
+u11	14	3	mistake	false alarm of the checker: kine is the locative of kinas
+u17	14	3	mistake	false alarm of the checker: dative after dėkoti
+u21	14	2	mistake	false alarm of the checker: past of skustis
+u25	6	2	choice	false alarm of the checker: dative after alergiška
+u52	6	1	choice	false alarm of the checker: accusative with an infinitive after reikia
+u67	6	1	choice	false alarm of the checker: instrumental of description
+u67	6	2	choice	false alarm of the checker: the options are whole phrases
+u67	14	1	mistake	false alarm of the checker: instrumental of description
+u67	test	5	choice	false alarm of the checker: the options are whole phrases
+u70	6	2	choice	false alarm of the checker: nešinas with the instrumental
+u70	6	3	choice	false alarm of the checker: vedinas with the instrumental
+u70	6	6	choice	false alarm of the checker: sėkmė is the subject
+u70	14	1	mistake	false alarm of the checker: nešinas with the instrumental
+u70	14	2	mistake	false alarm of the checker: nešinas with the instrumental
+u70	14	4	mistake	false alarm of the checker: sėkmė is the subject
+u70	test	5	choice	false alarm of the checker: nešinas with the instrumental
