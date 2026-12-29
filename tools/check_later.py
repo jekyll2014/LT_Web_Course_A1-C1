@@ -1,8 +1,8 @@
 """Checker for units 21+ and checkpoints 6+: word forms come from the dictionary database, each grammatical slot opens in the unit that teaches it.
-usage: python -X utf8 check_later.py u21 [u22 cp6 ...] [--books folder]"""
-import re,sys,glob,sqlite3,collections,pathlib,unicodedata as U
+usage: python -X utf8 check_later.py [u21 cp6 ...] [--books folder]     no names: all units from u21, all checkpoints from cp6"""
+import bisect,functools,re,sys,glob,sqlite3,collections,pathlib,unicodedata as U
 from build import ed,root,BASE
-DB=BASE.parent/'tutor_model'/'lookup_backup_20261223_prerefill.sqlite'
+from paths import LOOKUP as DB
 c=sqlite3.connect(f'file:{DB.as_posix()}?mode=ro',uri=True,timeout=60)
 strip=lambda s:U.normalize('NFC',''.join(x for x in U.normalize('NFD',s) if x not in '\u0300\u0301\u0303'))
 W=r'[^\W\d_]+'
@@ -176,11 +176,14 @@ def forms(g,n):
     return r|{'ne'+x for x in r}|{x+y for x in ('n',) for y in r if y[0]=='e'}
 def early(w,n):   # known lemma, slot not taught yet
     return sorted({s for (i,s) in c.execute('select lemma_id,slot from form where form=?',(w,))})[:3]
+STEPS=sorted({int(x) for x in re.findall(r'\bn>=(\d+)',pathlib.Path(__file__).read_text(encoding='utf-8'))})   # the units in which forms() changes
+@functools.lru_cache(None)
+def forms_at(g,step):return forms(g,step)
 def check(u):
     n=num(u);cp=u[:2]=='cp';F=collections.defaultdict(set);mine=[g for g in G if g[0]==n and not cp]
     for g in G:
         if g[0]<=n:
-            for f in forms(g,n):F[f].add(g)
+            for f in forms_at(g,([0]+STEPS)[bisect.bisect_right(STEPS,n)]):F[f].add(g)
     nf=set().union(*({a for a,s,p in lemforms(x)}|{x}|rnoun(x,n) for x in NAMES))|set('ką ko kam kuo viską visko šešis penkis septynis du dvi tris keturis aštuonis devynis keturias penkias šešias septynias aštuonias devynias vieną jį ją juos jas skanu'.split())
     for k,v in EXTRA.items():nf|=set(v.split()) if k<=n else set()
     for gl in re.findall(r'Слова к тексту: (.*?)\|\|',src[u]):
@@ -234,7 +237,7 @@ SENTS={}
 if __name__=='__main__':
     a=sys.argv[1:];books=None
     if '--books' in a:i=a.index('--books');books=a[i+1];a=a[:i]
-    for u in a:check(u)
+    for u in a or sorted((x for x in src if num(x)>20),key=lambda x:(num(x),x[0]=='c')):check(u)
     if books:
         k=lambda x:' '+' '.join(re.findall(r'\w+',x.lower()))+' '
         txt={f:k(open(f,encoding='utf-8',errors='replace').read()) for f in glob.glob(books+'/*.txt')}

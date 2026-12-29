@@ -24,6 +24,7 @@ from pathlib import Path
 
 import course_format as cf
 from build import BASE, root
+from paths import TUTOR
 
 FAILS = ('not a form of the hint', 'not an option', 'other words', 'answer flagged')
 WORD = re.compile(r'[^\W\d_]+(?:-[^\W\d_]+)*')
@@ -211,7 +212,7 @@ def main():
     sys.stdout.reconfigure(encoding='utf-8')
     ap = argparse.ArgumentParser()
     ap.add_argument('units', nargs='*')
-    ap.add_argument('--tutor', type=Path, default=BASE.parent / 'tutor_model')
+    ap.add_argument('--tutor', type=Path, default=TUTOR)
     args = ap.parse_args()
     names = args.units or sorted(p.stem for p in BASE.glob('*/source/u*.txt'))
     with ProcessPoolExecutor(8) as pool:

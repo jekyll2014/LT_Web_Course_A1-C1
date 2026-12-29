@@ -16,6 +16,7 @@ import sqlite3
 import sys
 import unicodedata
 from pathlib import Path
+from paths import LOOKUP
 
 BOOK = Path(__file__).resolve().parents[1]
 MARKS = {'\u0300', '\u0301', '\u0303'}
@@ -128,7 +129,7 @@ def rules(verbs):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--db', default=BOOK.parent / 'tutor_model' / 'lookup.sqlite')
+    ap.add_argument('--db', default=LOOKUP)
     ap.add_argument('--book', type=Path, default=BOOK, help=argparse.SUPPRESS)
     a = ap.parse_args()
     if not Path(a.db).exists():

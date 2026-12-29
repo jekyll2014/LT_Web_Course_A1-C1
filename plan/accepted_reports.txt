@@ -1,0 +1,247 @@
+checker	unit	text	state	reason
+check_keys	cp1	en CP KEY A 5 1 **Marta** · 2 **Klaipėda** · 3) 17 · 4) 43 · 5) 6 12 35 90 · 6 true · 7 true · 8 false	open
+check_keys	cp1	ru CP KEY A 5 1 **Marta** · 2 **Klaipėda** · 3) 17 · 4) 43 · 5) 6 12 35 90 · 6 верно · 7 верно · 8 неверно	open
+check_keys	u03	en ORDER 5 dirba / bet / jis / nestudijuoja => Jis dirba, bet nestudijuoja. Jis nestudijuoja, bet dirba.	open
+check_keys	u03	ru ORDER 5 dirba / bet / jis / nestudijuoja => Jis dirba, bet nestudijuoja. Jis nestudijuoja, bet dirba.	open
+check_keys	u07	en COUNT 10 5 0 **dvi knygos, keturi raktai, šešios kėdės, devyni sąsiuviniai, du vaikinai, aštuonios lovo	open
+check_keys	u07	ru COUNT 10 5 0 **dvi knygos, keturi raktai, šešios kėdės, devyni sąsiuviniai, du vaikinai, aštuonios lovo	open
+check_keys	u28	en ORDER 5 slaptažodį / tačiau / pamiršau / prisiminiau pamiršau => Pamiršau slaptažodį, tačiau prisiminiau.	open
+check_keys	u28	ru ORDER 5 slaptažodį / tačiau / pamiršau / prisiminiau pamiršau => Pamiršau slaptažodį, tačiau prisiminiau.	open
+check_later	cp10	prefixed: pastatytas	open
+check_later	cp11	prefixed: išsiuntė	open
+check_later	cp11	prefixed: pasakė	open
+check_later	cp12	? ilgaausis ['m.sg.nom', 'sg.nom'] | ilgaausis	open
+check_later	cp14	prefixed: paklausė	open
+check_later	cp15	prefixed: pasiūlė	open
+check_later	cp17	prefixed: pažinau	open
+check_later	cp18	prefixed: paklausė	open
+check_later	cp9	prefixed: užrašyti	open
+check_later	u21	? nesiatkelia [] | Jis neatsikelia / nesiatkelia laiku.	open
+check_later	u25	? kame [] | kur? kame?	open
+check_later	u25	no stress mark: nebe-	open
+check_later	u26	? kame [] | kur? kame?	open
+check_later	u26	? kuriam ['m.sg.dat'] | kiek laiko? kuriam laikui?	open
+check_later	u26	not recycled: nebe-	open
+check_later	u27	already taught: kol 22	open
+check_later	u30	? kame [] | kur? kame?	open
+check_later	u31	? kame [] | kur? kame?	open
+check_later	u32	? kame [] | kur? kame?	open
+check_later	u33	no stress mark: tebe-	open
+check_later	u33	prefixed: nepažinojo	open
+check_later	u33	prefixed: paklausti	open
+check_later	u33	prefixed: pasakiau	open
+check_later	u33	prefixed: pavalgyti	open
+check_later	u33	prefixed: priėmėme	open
+check_later	u33	prefixed: suskambėjo	open
+check_later	u34	? geruolis ['sg.nom'] | gudrus → gudruolis, geras → geruolis	open
+check_later	u34	? ūsuotas ['comp.m.sg.voc', 'comp.pron.m.sg.voc', 'f.pl.acc'] | barzda → barzdotas, ūsai → ūsuotas	open
+check_later	u34	prefixed: pasakyti	open
+check_later	u34	prefixed: pasakė	open
+check_later	u35	? ei [] | ei-ti → eidamas	open
+check_later	u35	prefixed: pakartokite	open
+check_later	u35	prefixed: pasakė	open
+check_later	u36	prefixed: nuplauk	open
+check_later	u36	prefixed: pasakė	open
+check_later	u36	prefixed: perdažytos	open
+check_later	u36	prefixed: sutaiso	open
+check_later	u36	prefixed: sutaisyta	open
+check_later	u36	prefixed: sutaisytas	open
+check_later	u36	prefixed: sutaisė	open
+check_later	u37	? pa [] | pa-	open
+check_later	u37	prefixed: paklausė	open
+check_later	u37	prefixed: pasakyk	open
+check_later	u37	prefixed: pasakė	open
+check_later	u38	prefixed: pasakyta	open
+check_later	u39	prefixed: pastatytas	open
+check_later	u40	prefixed: paklausė	open
+check_later	u40	prefixed: pasakė	open
+check_later	u41	prefixed: paklauskime	open
+check_later	u41	prefixed: paprašė	open
+check_later	u41	prefixed: pasakė	open
+check_later	u41	prefixed: paskolino	open
+check_later	u42	? kame [] | kur? kame?	open
+check_later	u42	prefixed: paklausk	open
+check_later	u42	prefixed: paprašyk	open
+check_later	u43	prefixed: nepamenu	open
+check_later	u43	prefixed: pabandyti	open
+check_later	u43	prefixed: pasiūlė	open
+check_later	u43	prefixed: uždrausta	open
+check_later	u43	prefixed: užrašyk	open
+check_later	u44	prefixed: paklausk	open
+check_later	u44	prefixed: paklausyk	open
+check_later	u44	prefixed: paprašyk	open
+check_later	u44	prefixed: pasakyk	open
+check_later	u44	prefixed: pasakė	open
+check_later	u45	prefixed: paduok	open
+check_later	u45	prefixed: pamaišyk	open
+check_later	u45	prefixed: paprašiau	open
+check_later	u45	prefixed: pasakyk	open
+check_later	u45	prefixed: pasūdykite	open
+check_later	u45	prefixed: sudėkite	open
+check_later	u45	prefixed: sukapokite	open
+check_later	u45	prefixed: sutarkuokite	open
+check_later	u45	prefixed: užeina	open
+check_later	u48	already taught: vis 46	open
+check_later	u48	prefixed: išsiuntė	open
+check_later	u48	prefixed: pabėga	open
+check_later	u48	prefixed: paklaus	open
+check_later	u48	prefixed: paklausė	open
+check_later	u48	prefixed: pasakiau	open
+check_later	u48	prefixed: pasakyk	open
+check_later	u48	prefixed: pasakyčiau	open
+check_later	u48	prefixed: pasakęs	open
+check_later	u48	prefixed: paėmiau	open
+check_later	u48	prefixed: įlipau	open
+check_later	u49	prefixed: paklausei	open
+check_later	u49	prefixed: paklausiau	open
+check_later	u49	prefixed: paklausė	open
+check_later	u49	prefixed: pardavė	open
+check_later	u49	prefixed: pasakei	open
+check_later	u49	prefixed: pasakyti	open
+check_later	u49	prefixed: pasakė	open
+check_later	u49	prefixed: pasiūlė	open
+check_later	u50	prefixed: paklausta	open
+check_later	u50	prefixed: parduodama	open
+check_later	u50	prefixed: parduota	open
+check_later	u50	prefixed: pasakyti	open
+check_later	u50	prefixed: pasakė	open
+check_later	u51	prefixed: išsiųstas	open
+check_later	u51	prefixed: išsiųsti	open
+check_later	u51	prefixed: neišsiuntė	open
+check_later	u51	prefixed: paklausė	open
+check_later	u51	prefixed: parduotas	open
+check_later	u51	prefixed: pasakytas	open
+check_later	u51	prefixed: pasakė	open
+check_later	u52	prefixed: apaugę	open
+check_later	u52	prefixed: pasakė	open
+check_later	u52	prefixed: pasiūlė	open
+check_later	u53	prefixed: nubėgo	open
+check_later	u53	prefixed: paklausė	open
+check_later	u53	prefixed: pasakė	open
+check_later	u54	prefixed: paklausė	open
+check_later	u55	prefixed: paklausk	open
+check_later	u55	prefixed: pamažu	open
+check_later	u55	prefixed: sužaidė	open
+check_later	u56	prefixed: padėkos	open
+check_later	u56	prefixed: pagroti	open
+check_later	u56	prefixed: paklausė	open
+check_later	u56	prefixed: pasiūlė	open
+check_later	u56	prefixed: paskubėk	open
+check_later	u56	prefixed: paskubėkime	open
+check_later	u57	prefixed: išplaukė	open
+check_later	u57	prefixed: ištirpo	open
+check_later	u57	prefixed: ištirpsta	open
+check_later	u57	prefixed: paklausė	open
+check_later	u57	prefixed: paskubėk	open
+check_later	u57	prefixed: pasnigo	open
+check_later	u58	prefixed: paieškos	open
+check_later	u58	prefixed: paklausė	open
+check_later	u58	prefixed: sustiprink	open
+check_later	u59	prefixed: paskubėk	open
+check_later	u60	prefixed: ištirpo	open
+check_later	u60	prefixed: nuvargę	open
+check_later	u60	prefixed: įkrito	open
+check_later	u62	prefixed: paklausti	open
+check_later	u65	prefixed: paklaustas	open
+check_later	u66	prefixed: pagros	open
+check_later	u66	prefixed: pažinau	open
+check_later	u66	prefixed: pažino	open
+check_later	u67	prefixed: paklausė	open
+check_later	u68	prefixed: nepasakė	open
+check_later	u68	prefixed: paieškos	open
+check_later	u68	prefixed: pasakė	open
+check_later	u69	prefixed: paklausk	open
+check_later	u69	prefixed: paklausti	open
+check_later	u69	prefixed: paklausė	open
+check_later	u69	prefixed: supakavo	open
+check_later	u70	prefixed: ištroškę	open
+check_later	u70	prefixed: nesuvaldė	open
+check_later	u70	prefixed: paklausk	open
+check_later	u70	prefixed: paklausė	open
+check_later	u70	prefixed: pasakyk	open
+check_later	u71	prefixed: paklausė	open
+check_later	u71	prefixed: pasakė	open
+check_later	u71	prefixed: sugavo	open
+check_later	u72	prefixed: pasakė	open
+check_stress	u05	senẽlė disagree: senélė	open
+check_stress	u11	daininiñkė disagree: daininínkė	open
+check_stress	u13	geriáusias disagree: gẽriausias	open
+check_stress	u13	gerèsnis disagree: gẽresnis	open
+check_stress	u16	gãli disagree: galì	open
+check_stress	u18	turìstė disagree: turístė	open
+check_stress	u20	iñdai disagree: ìndai	open
+check_stress	u21	praũsėsi retraction expected: stress on pra-	open
+check_stress	u21	šukúotis disagree: šukuõtis	open
+check_stress	u23	kreĩptis disagree: kreiptìs	open
+check_stress	u31	baĩgtis disagree: baigtìs	open
+check_stress	u41	apgiñti disagree: apgìnti	open
+check_stress	u43	apklaũsė root differs: apklaũsė kláusė (u12)	open
+check_stress	u45	mažùtis disagree: mažutis	open
+check_stress	u46	advẽntas disagree: adveñtas	open
+check_stress	u52	partreñkė retraction expected: stress on par-	open
+check_stress	u53	atskleĩdė retraction expected: stress on at-	open
+check_stress	u54	apskuñdė retraction expected: stress on ap-	open
+check_stress	u54	pažeĩdė retraction expected: stress on pa-	open
+check_stress	u55	nuplaũkė retraction expected: nuplaũkė stress on nu-	open
+check_stress	u56	pasẽno root differs: pasẽno sèno (u56)	open
+check_stress	u56	sèno root differs: sèno pasẽno (u56)	open
+check_stress	u58	braižýti disagree: bráižyti	open
+check_stress	u60	kūlė̃ disagree: kū́lė	open
+check_stress	u60	pasėjà disagree: pasė́ja	open
+check_stress	u60	pašė́rė root differs: šėrė̃ (u60)	open
+check_stress	u60	sėjà disagree: sė́ja	open
+check_stress	u60	šėrė̃ disagree: šė́rė	open
+check_stress	u62	priglaũdė retraction expected: priglaũdė stress on pri-	open
+check_stress	u65	įžvel̃gė retraction expected: stress on į-	open
+check_stress	u66	priblõškė disagree: prìbloškė	open
+check_stress	u71	pašiẽpė retraction expected: stress on pa-	open
+check_stress	u72	aprė́pti disagree: aprė̃pti	open
+check_stress	u72	apžvel̃gė retraction expected: stress on ap-	open
+check_stress	u72	išbraũkė retraction expected: išbraũkė stress on iš-	open
+check_units	cp4	UNKNOWN: arba | Mielas Lukai! Rugpjūtį turėsiu atostogas. Su vyru planuojame kelionę p	open
+check_units	cp5	UNKNOWN: nebrangi | Miela Ona! Vakar su draugais buvome Trakuose. Išvažiavome prieš pietus	open
+check_units	cp5	UNKNOWN: trakai | Trakai	open
+check_units	cp5	UNKNOWN: trakuose | Miela Ona! Vakar su draugais buvome Trakuose. Išvažiavome prieš pietus	open
+check_units	u05	UNKNOWN: dž | dž	open
+check_units	u05	UNKNOWN: nevedęs | Ne, aš dar nevedęs.	open
+check_units	u05	UNKNOWN: sėdame | Mes sėdime / sėdame namie.	open
+check_units	u06	UNKNOWN: aštunta | aštunta valanda	open
+check_units	u06	UNKNOWN: kame | kur? kame?	open
+check_units	u07	UNKNOWN: dž | d → dž	open
+check_units	u08	UNKNOWN: mokau | mokau-si	open
+check_units	u08	UNKNOWN: skaitame | Mes skaitome / skaitame.	open
+check_units	u09	UNKNOWN: dž | dž	open
+check_units	u10	UNKNOWN: dž | dž	open
+check_units	u11	UNKNOWN: dž | dž	open
+check_units	u11	UNKNOWN: patiko | man patiko	open
+check_units	u13	UNKNOWN: arba | Tada žiūrėk ant fotelio. Arba ant lovos.	open
+check_units	u13	UNKNOWN: dž | dž	open
+check_units	u13	UNKNOWN: jų | jų	open
+check_units	u13	UNKNOWN: na | Na gerai. Koks namas geriausias?	open
+check_units	u13	UNKNOWN: naujausias | naujesnis, naujausias	open
+check_units	u13	UNKNOWN: nepatogi | Gerai. Koridorius siauras, didelė lempa čia nepatogi.	open
+check_units	u14	UNKNOWN: arba | Lukas serga. Vakar jis buvo miške ir žaidė futbolą, buvo šalta. Šiandi	open
+check_units	u14	UNKNOWN: jų | Taip, jiems reikia šampūno. Jų plaukai gražūs!	open
+check_units	u14	UNKNOWN: kam | Kam reikia rankšluosčio? – Man! Rankšluostis yra ant kėdės, muilas ir 	open
+check_units	u14	UNKNOWN: tai | Tai peršalimas. Jums reikia gulėti ir gerti daug arbatos. Čia receptas	open
+check_units	u15	UNKNOWN: arba | Lietuvoje yra keturi metų laikai. Pavasaris yra kovas, balandis ir geg	open
+check_units	u15	UNKNOWN: dž | dž	open
+check_units	u15	UNKNOWN: kokį | kokį? kokią?	open
+check_units	u16	UNKNOWN: arba | Metų laikai: pavasaris, vasara, ruduo ir žiema. Mėnesiai: sausis, vasa	open
+check_units	u16	UNKNOWN: sveikatos | Taip. Linkime sveikatos ir daug švenčių.	open
+check_units	u17	UNKNOWN: arba | Taip, beveik kiekvieną dieną skambinu pusseserei arba pusbroliui.	open
+check_units	u17	UNKNOWN: oi | Oi, atsiprašau! Skambinu uošviui.	open
+check_units	u18	UNKNOWN: jų | Vilnius yra Lietuvos sostinė. Šiandien turistai apžiūri miestą. Jų gid	open
+check_units	u18	UNKNOWN: kame | kur? kame?	open
+check_units	u18	UNKNOWN: kelinta | kelintas? kelinta?	open
+check_units	u18	UNKNOWN: kelintas | kelintas? kelinta?	open
+check_units	u18	UNKNOWN: kuriame | kuriame aukšte?	open
+check_units	u18	UNKNOWN: patiko | Kieno istorija įdomi? – Gidės istorija. Ekskursija man patiko.	open
+check_units	u19	UNKNOWN: at | at-	open
+check_units	u19	UNKNOWN: atsiprašome | Atsiprašome, vėluojame! Greitkelyje kamštis.	open
+check_units	u19	UNKNOWN: nu | nu-	open
+check_units	u19	UNKNOWN: par | par-	open
+check_units	u19	UNKNOWN: pri | pri-	open
+check_units	u20	UNKNOWN: par | iš-, į-, par-, per-	open
+course_format	u28	warning: the step result counts 15 items, the step has 14	open
+course_format	u70	warning: a question with Ar ends with a full stop	open
