@@ -41,7 +41,7 @@ terasà|терраса|terrace|
 komodà|комод|chest of drawers|
 čiáupas|кран|tap|
 kriáuklė|раковина|sink, washbasin|
-rozètė|розетка|socket|
+kištùkinis lìzdas|розетка|socket|
 spynà|замок (дверной)|lock|
 židinỹs|камин|fireplace|
 tvorà|забор|fence|
@@ -109,7 +109,7 @@ __{Диалог 2. Смотрим квартиру||Dialogue 2. Viewing the flat
 - **Geras. Kriauklę ir čiaupą keitėme vasarą, po remonto.**
 - **Ar yra sandėliukas?**
 - **Yra rūsys. Laiptinė švari, spyna nauja.**
-- **Puiku. Ar galiu tikrinti internetą ir rozetes?**
+- **Puiku. Ar galiu tikrinti internetą ir kištukinį lizdą?**
 
 __{Диалог 3. Какая квартира нужна?||Dialogue 3. What kind of flat do you need?}__
 
@@ -149,7 +149,7 @@ __{Диалог 6. Соседи шумят||Dialogue 6. Noisy neighbours}__
 
 __{Текст. Emma ищет квартиру||Text. Emma looks for a flat}__
 
-**Emma ieško buto. Jai reikia šviesaus kambario, geros virtuvės ir ramaus kvartalo. Ji nenori didelio ir modernaus buto, bet nori mažo balkono. Kasdien ji skaito skelbimus internete. Pirmas butas buvo miesto pakraštyje: pigus, bet susisiekimas blogas. Antras buvo centre, daugiabutyje: gražus ir modernus, bet nuoma labai brangi, o plotas tik dvidešimt kvadratinių metrų. Ankšta! Trečias butas buvo triukšmingas, nes šalia didelė sankryža. Ketvirtas butas yra seno medinio namo antrame aukšte. Šeimininkė atidaro kambarį: sena komoda, naujas čiužinys, židinys. Rūsyje yra vietos dviračiui. „Virtuvė bendra, – sako šeimininkė, – bet vonia atskira.“ Už tvoros sodas, tylu. Emma tikrina čiaupą, kriauklę, rozetes, spyną. Viskas gerai! Jos susitaria dėl kainos, pasirašo sutartį, ir Emma moka užstatą. Šeštadienį ji persikelia. Beje, namas saugus, o kaimynai malonūs.**
+**Emma ieško buto. Jai reikia šviesaus kambario, geros virtuvės ir ramaus kvartalo. Ji nenori didelio ir modernaus buto, bet nori mažo balkono. Kasdien ji skaito skelbimus internete. Pirmas butas buvo miesto pakraštyje: pigus, bet susisiekimas blogas. Antras buvo centre, daugiabutyje: gražus ir modernus, bet nuoma labai brangi, o plotas tik dvidešimt kvadratinių metrų. Ankšta! Trečias butas buvo triukšmingas, nes šalia didelė sankryža. Ketvirtas butas yra seno medinio namo antrame aukšte. Šeimininkė atidaro kambarį: sena komoda, naujas čiužinys, židinys. Rūsyje yra vietos dviračiui. „Virtuvė bendra, – sako šeimininkė, – bet vonia atskira.“ Už tvoros sodas, tylu. Emma tikrina čiaupą, kriauklę, kištukinį lizdą, spyną. Viskas gerai! Jos susitaria dėl kainos, pasirašo sutartį, ir Emma moka užstatą. Šeštadienį ji persikelia. Beje, namas saugus, o kaimynai malonūs.**
 
 __{Читаем вслух: какой? какого?||Read aloud: what kind? of what kind?}__
 
@@ -172,7 +172,7 @@ __{Читаем вслух: ещё раз||Read aloud: once more}__
 - **Čiužinys naujas. Be gero čiužinio neužmigsiu!**
 - **Sandėliukas mažas, sandėliuke dviračiai. Reikia didelio sandėliuko!**
 - **Terasa erdvi, terasoje stalas ir kėdės. Tvora aplink terasą.**
-- **Kur rozetė? – Rozetė prie lango, bet reikia dar vienos rozetės ir naujos spynos.**
+- **Kur kištukinis lizdas? – Kištukinis lizdas prie lango, bet reikia dar vieno kištukinio lizdo ir naujos spynos.**
 - **Kriauklė sena, čiaupas senas, vonia taip pat. Reikia remonto!**
 - **Remontas brangus. Remontuosime tik virtuvę ir bendrą koridorių.**
 - **Židinys šiltas: prie židinio jauku. Šildymas geras, elektra pigi.**
@@ -201,7 +201,7 @@ __{Читаем вслух: ещё раз||Read aloud: once more}__
 - **Kaimynai susitaria dėl bendros tvoros. Mes susitarėme dėl mokesčio.**
 - **Taupau elektrą, taupau dujas, nes mokestis didelis. Domiuosi, kaip taupyti!**
 - **Mūsų daugiabutis modernus, bet be židinio. Šis daugiabutis triukšmingas, o triukšmas man nepatinka.**
-- **Reikia keisti rozetę ir čiužinį. Beje, tinkamas čiužinys brangus. Remontuokime seną lovą!.**
+- **Reikia keisti kištukinį lizdą ir čiužinį. Beje, tinkamas čiužinys brangus. Remontuokime seną lovą!.**
 - **Beje, šeimininkas išnuomos ir garažą. Bendras kiemas, bendra terasa.**
 
 EX 3 1 {Послушайте объявление. Запишите||Listen to the advert. Write down}: {сколько комнат, какая площадь, какой этаж, сколько стоит, что рядом||how many rooms, floor space, which floor, the price, what is nearby}.
@@ -358,7 +358,7 @@ EX 16 5 {Моё объявление||My advert}. {Напишите объявл
 | 1 | {Послушайте||Listen}. {Какую квартиру ищет Лукас?||What kind of flat is Lukas looking for?} | 1 | {Слова||Words} |
 | 2 | {Послушайте||Listen}. {Что платит квартирант?||What does the tenant pay for?} | 1 | {Слова||Words} |
 | 3 | {Что значит **laiptinė**?||What does **laiptinė** mean?} | 1 | {Слова||Words} |
-| 4 | {Из него течёт вода||Water comes out of it}: **čiaupas / rozetė / spyna** | 1 | {Слова||Words} |
+| 4 | {Из него течёт вода||Water comes out of it}: **čiaupas / kištukinis lizdas / spyna** | 1 | {Слова||Words} |
 | 5 | **Noriu jauki / jaukios svetainės.** | 2 | {Родительный||Genitive} |
 | 6 | **Čia nėra seno / senas židinio.** | 2 | {Родительный||Genitive} |
 | 7 | **Turiu erdvų / erdvaus kambarį.** | 2 | {Винительный||Accusative} |

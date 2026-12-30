@@ -215,3 +215,4 @@ check_units	u19	UNKNOWN: par | par-	fine	A prefix in a rule.
 check_units	u19	UNKNOWN: pri | pri-	fine	A prefix in a rule.
 check_units	u20	UNKNOWN: par | iš-, į-, par-, per-	fine	A prefix in a rule.
 course_format	u70	warning: a question with Ar ends with a full stop	fine	"Ar tik" is the wrong choice in this exercise, so the full stop is right.
+check_answers	u22	test 4 order other words Water comes out of it: **čiaupas / kištukinis lizdas / spyna** => čiaupas	fine	The key is right. The checker takes the choice with a two-word option for a word order task.
