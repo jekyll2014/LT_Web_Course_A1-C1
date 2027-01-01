@@ -1,6 +1,6 @@
-"""All checks of the course with one exit code.   python -X utf8 tools/check_all.py     (about 1 minute; build first)
+"""All checks of the course with one exit code.   python -X utf8 tools/check_all.py     (3 to 6 minutes; build first)
 
-Runs course_format, check_keys, check_words, terms, check_stress and check_answers, cuts their reports into single
+Runs course_format, check_keys, check_words, terms, check_stress, check_answers and check_grammar, cuts their reports into single
 lines (checker, unit, text), without the counts that change with every edit, and compares them with plan/accepted_reports.txt. Exit code 1: a line that is not there, or a check
 that broke. Lines that are no longer reported are listed too.
 
@@ -64,7 +64,7 @@ def cut(checker, out):
         elif checker == 'check_keys':
             if m := re.match(r'(en|ru) (\w+) (.*)', line):
                 found += [(m[2], f'{m[1]} {m[3]}')]
-        elif checker == 'check_answers':
+        elif checker in ('check_answers', 'check_grammar'):
             if line.count('\t') >= 4:
                 name, *rest = line.split('\t')
                 found.append((name, ' '.join(rest)))
@@ -97,6 +97,7 @@ def main():
     with ThreadPoolExecutor(6) as pool:
         done = list(pool.map(run, jobs))
     done.append(run(('check_answers',)))                             # uses all cores itself
+    done.append(run(('check_grammar',)))
     now = {(c, u, t) for c, some, _ in done for u, t in some}
     broken = [b for *_, b in done if b]
     listed = {}

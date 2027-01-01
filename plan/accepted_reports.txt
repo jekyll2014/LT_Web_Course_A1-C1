@@ -1,5 +1,130 @@
 checker	unit	text	state	reason
 check_answers	u22	test 4 order other words Water comes out of it: **čiaupas / kištukinis lizdas / spyna** => čiaupas	fine	The key is right. The checker takes the choice with a two-word option for a word order task.
+check_grammar	cp12	agreement devintą devinto Pradžia devintą vakaro.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	cp13	agreement penktą penkto Pirmą savaitę Rasa nedarė nieko, ką būtų galima parodyti valdybai: penktą ryto ji įlipdavo į pirmą autobusą, atsisėsdavo gale ir važiuodavo iki galutinės stotelės.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	cp15	agreement kito kiti Tada ir prasidėjo: vienas po kito kaimynai ėmė vaikštinėti palei tvorą, žvilgčioti, kol galų gale vienas šūktelėjo: „Tai kaip čia darai?“ Šiandien jos ūkio tyrimo rezultatai skelbiami moksliniuose žurnaluose, bet Austėjai svarbiau kas kita: trys kaimynai nustojo tręšti.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	cp16	loc:sėdėti didvyrį didvyrėje/didvyriame/didvyryje Paminklas vaizduoja sėdintį didvyrį.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	cp17	agreement styginių styginis Pirmasis koncertas – lapkričio dvyliktąją: gros styginių kvartetas.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	cp17	gov:rašyti recenzentai recenzentus/recenzentams Kaip vėliau rašė recenzentai, ne tiek svarbus pats filmas, kiek veidai: mačiau juos žiūrint, ir to pakako.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	cp17	prep:su filmo filmu Išliko fasadas balkšvomis kolonomis ir pokreivė afiša su filmo, kurio pabaigos niekas nepamatė, pavadinimu.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	cp18	agreement nešina nešinu Tarmių tyrėja Goda Varnaitė trejus metus klajojo po pietryčių Lietuvą, nešina diktofonu ir maišu saldainių.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	cp4	prep_missing:į rugpjūtį į rugpjūtį Lukas atvažiuos rugpjūtį.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	cp7	gov:gerbti direktoriau direktorių Gerbiamas direktoriau, rašau dėl darbo jūsų įmonėje.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	cp8	prep_missing:į birželį į birželį Jie grįš birželį.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	cp9	agreement ramaus ramus Dėdė ramaus būdo, bet drąsus.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u06	agreement geri gerą Ar kasdien geri kavą?	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u06	pred:nom vakare vakarė Kas yra vakare?	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u13	agreement didžiausias didžiausiame O mano garažas didžiausias kaime!	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u14	prep:šalia garažas garažo Vidury kiemo yra sodas, šalia garažas.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u16	agreement brangūs brangi Ta suknelė graži, o tas sijonas ir ši striukė brangūs.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u17	person:1sg tyli tyliu Aš tyli ir rimta, nes turiu problemą.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u18	agreement aštuntame aštuntas Šeštame aukšte gyvena turistas, septintame gyvena gidė, aštuntame biuras.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u22	prep:šalia didelė didelės/didelio Trečias butas buvo triukšmingas, nes šalia didelė sankryža.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u24	agreement Rankinė Rankinės – Rankinė odos, piniginė taip pat odos.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u24	agreement sunkus sunkiai Beje, ar šis švarkas ne per sunkus vasarai?	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u25	agreement alergiška alergiškiems Aš alergiška antibiotikams!	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u25	agreement alergiška alergiškiems Eglė alergiška antibiotikams, todėl gydymas paprastas: arbata su medumi, daug vaisių ir lova.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u25	agreement alergiška alergiškiems Eglė alergiška antibiotikams.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u25	agreement alergiška alergiškoms Esu alergiškas katėms, o žmona alergiška braškėms ir žuvims.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u25	agreement alergiškas alergiškiems Mano sūnus alergiškas šunims ir braškėms.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u26	agreement alergiškas alergiškiems Berniukui skauda kaklą ir skrandį, jis alergiškas antibiotikams.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u26	gov:dirbti mokytoja mokytoją Ji dirba mokytoja.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u27	agreement gausi gausią Ar gausi stipendiją?	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u27	agreement gausiu gausų O paskui gausiu diplomą!	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u29	gov:gerbti direktoriau direktorių Miesto gyventojai rašė laiškus: „Gerbiamas direktoriau, kadangi vagystė buvo naktį, reikia oficialaus leidimo šunims miegoti namie.“ Įstaigos tarnautojas išjungė telefoną, nes skambutis po skambučio.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u30	agreement didžiausia didžiausiame Operos salė didžiausia mieste.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u30	agreement septintą septinto Rungtynės prasidės septintą vakaro didelėje sporto salėje.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u30	agreement tinklinio tinklines Mano sūnus lanko tinklinio treniruotes.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u31	agreement geriausias geriausiame Mūsų viešbutis geriausias mieste.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u31	agreement vienviečiame vienvietė – Nakvynė vienviečiame kambaryje pigesnė.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u32	agreement ketvirtą ketvirtos Gruodžio dvidešimt ketvirtą Kūčios, o po jų Kalėdos.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u32	agreement kitų kitus Mini ir kitų vardus.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u32	agreement vienuoliktą vienuolikti Vasario šešioliktą ir kovo vienuoliktą lietuviai mini nepriklausomybę.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u32	agreement visų visa Kūčios yra šeimos šventė, Joninės yra visų šventė.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u32	gov:laimėti senelė senelę Mūsų šeimoje visada laimi senelė!	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u34	agreement vienodo vienodas Tomas ir Matas vienodo charakterio.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u35	agreement visi viso Mūsų klasėje visi skirtingo būdo.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u37	agreement kitoje kitos Vienoje pusėje jūra, kitoje marios.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u37	agreement plastikinę plastikinė Mama plastikinę plytelę priklijavo lipnia juosta!	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u37	gov:matyti jūra jūrą Viršus platus, nuo viršaus matyti jūra.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u37	gov:vadintis Raganų Raganomis Pasakyk, kodėl kalnas vadinasi Raganų?	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u37	gov:žinoti amatininkas amatininką Jis žinomas amatininkas.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u38	agreement svarbu svarba Kandidatas arba kandidatė, svarbu programa.	open	"svarbu" before a noun in the nominative: svarbi, svarbus would be the usual form. For a teacher.
+check_grammar	u38	loc:gyventi vietą vietoje/vietoj Norėčiau deklaruoti gyvenamąją vietą.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u39	agreement svarbiausia svarbiausi O aš manau, kad svarbiausia galingi draugai.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u39	agreement vienuoliktą vienuolikta 1988 metais gimė Sąjūdis, o 1990 metų kovo vienuoliktą valstybė buvo atkurta.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u39	gov:siekti jūrą jūros Didžioji Kunigaikštystė siekė Juodąją jūrą.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u39	loc:gyventi vietą vietoje/vietoj Jos priimamajame visada pilna: vienam reikia deklaracijos, nes keičia gyvenamąją vietą, antras deklaruoja pajamas, kitam reikia pašalpos arba lengvatos, trečias, skubus ir piktas, reikalauja išsamios informacijos raštu.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u40	prep_missing:į rankas į rankas Plaukite rankas dėl infekcijų!	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u41	agreement nuotoliniu nuotolinis Mokymas nuotoliniu būdu.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u41	agreement svarbu svarba Aktyvus, judrus vaikas atsparus ligoms; liesas ar ne, svarbu energija.	open	"svarbu" before a noun in the nominative: svarbi, svarbus would be the usual form. For a teacher.
+check_grammar	u41	agreement vakarinius vakarinių Universitetas kviečia į vakarinius lietuvių kalbos kursus.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u41	prep_missing:į birželį į birželį Egzaminas vyko birželį.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u42	agreement Kiekvieno Kiekviena Kiekvieno nuomonė svarbi, supratimas ir tikėjimas savimi taip pat.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u42	prep:su asistente asistentu Jeigu negalite atvykti, susisiekite su asistente Rūta.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u42	prep_missing:į birželį į birželį Egzaminas vyko birželį.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u43	agreement svarbu svarbo Antras: ambicingas ekonomistas, kuriam svarbu darbo užmokestis į rankas ir premija.	open	"svarbu" before a noun in the nominative: svarbi, svarbus would be the usual form. For a teacher.
+check_grammar	u43	agreement tūkstantį ? Apklausėme tūkstantį šalies gyventojų: kam išleidžiate daugiausia?	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u43	gov:nešti aš mane/mus/mudu Pirkinius nešu aš.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u44	agreement Grynieji Grynajame Grynieji voke, kortele neatsiskaitome, nesiskoliname, nieko išsimokėtinai.“ „O kas kontroliuoja?“ „Aš pervesiu pinigus, o vaikai apklaus mane.“ Duomenys po mėnesio: kainos svyruoja, pajamos krinta, bet jie sutaupė tiek, kiek norėjo.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u44	agreement plonais ploni Detektyvai plonais viršeliais.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u45	prep:per kvapas kvapą Kas čia per kvapas?	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u47	agreement Penktą Penkto Penktą ryto miškas dar tamsus, bet jau ne tylus.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u48	agreement pirmosios pirmi Balandžio pirmosios pokštai.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u48	prep:be vienuolika vienuolikos Atėjau be penkiolikos vienuolika, šlapias, purvinas ir nelaimingas.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u49	agreement pirma pirmas Visų pirma saugumas.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u49	neg ne gąsdina negąsdina Gera vadovė motyvuoja, o ne gąsdina.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u49	neg ne prarado neprarado Vos ne prarado viltį net Jonas, žmogus išsiblaškęs, bet geras.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u49	person:3 darau daro – Dabar pati darau kopėčias.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u51	gov:kalbėti tu tave Penkias minutes kalbi tu, penkias aš.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u51	gov:nugalėti knyga knygą Nuobodulį nugali knyga.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u51	gov:nustatyti muitai muitus „Buvo nustatyti nauji muitai, įvestas mokestis, degalai apmokestinti, parama panaikinta.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u51	person:3 liūdžiu liūdi Ir aš jos liūdžiu.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u52	gov:sukti dešinėn dešinę Pravažiuokite kryžkelę ir sukite dešinėn.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u52	gov:sukti dešinėn dešinę Žiedinėje sankryžoje sukite dešinėn.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u52	gov:sukti kairėn kairę Pervažiuokite tiltą ir sukite kairėn.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u53	agreement nešališka nešališkų O nešališka vaikų radijo laida pasiteiravo, ką Kęstas mėgsta valgyti.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u53	gov:girdėti niekas nieką – Pamiršau užrakinti vartus.“ Salėje pasidarė tylu: tokio atsakymo per dvidešimt darbo metų nebuvo girdėjęs niekas.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u54	agreement devintą devinto Kur buvote antradienį devintą vakaro?	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u55	person:3 gynėsi gynės Advokatas gynėsi motyvu: „Nėra motyvo, nėra nusikaltimo!“ Tyrėja, kuri bylą tyrė ir ištyrė, atnešė įrodymą: pirštų atspaudas ant seifo.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u56	agreement pirmos pirmoms Nuo sausio pirmos jaunoms šeimoms, auginančioms du ir daugiau vaikų, skiriama nauja būsto išmoka.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u56	agreement sveiko sveika Dar giliau!“ Kaulas gijo, čiurna sveiko.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u57	prep:per košė košę O kas čia per košė?	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u59	prep:su Rimo Rimu Kampe, žemai, palikta neliesta plyta su Rimo pradėta dažyti dėme.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u60	person:1sg tolo tolau Aš tik iš tolo žvilgtelėsiu.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u61	agreement devintos devinto Tu ir tavo brolis po devintos vakaro.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u62	agreement aukštų aukšti Kadaise name buvo du aukštų aljansai, kaimyninė laiptinė norėjo išstoti, užėmė rūsį, prijungė sandėliuką.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u62	agreement pirma pirmas Kas mėnesį siuntė perlaidą, puoselėjo viltį grįžti, bet pirma karas, paskui sienos.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u62	agreement visi visa Dabar visi kalba angliškai.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u62	agreement visus visu Pagarsėjo toks Zenius, diktatorius ir komunistas, kuris kankino visus trimitu.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u62	gov:dirbti slaugytoja slaugytoją Bergene gyvenau dešimt metų, dirbau slaugytoja.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u64	gov:daryti tėvai tėvus Kita vertus, juos vis tiek daro tėvai.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u64	gov:gerbti pranešėjau pranešėją Gerbiamas pranešėjau, nukrypote nuo temos.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u65	loc:gyventi Bažnyčios Bažnyčiose Prosenelė gyveno Bažnyčios, senelė – Lenino, mama – Laisvės gatvėje.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u66	agreement animaciniame animacinis Tas šuo animaciniame filme.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u66	agreement šeštą šešto Kas gi nemėgsta būgnų šeštą ryto?	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u67	agreement Septintą Septinto Septintą ryto ant laiptų gėrė kavą šlavėjas, vidurdienį valgė bandeles gimnazistai, penktą kažkas kažko laukė su tulpėmis ir nesulaukė, o sutemus trys senutės aptarė visą miestą.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u67	agreement apvaliais apvali Prieš jus – tarpukario vila apvaliais langais ir plokščiu stogu.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u67	agreement raudonu raudonas Tai namas raudonu stogu ir plačiais langais.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u67	agreement šiaudiniu šiaudinė Parduodama rąstinė troba šiaudiniu stogu.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u67	gov:leisti vandenį vandeniui – Stogas visada leido vandenį, vestibiulis tamsus, kolonos per storos.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u68	agreement Keturiolika ? Keturiolika soneto eilučių.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u68	agreement šeštą šešto Ketvirtadienį šeštą vakaro miesto bibliotekoje – literatūrinis vakaras.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u69	person:3 užsiauginau užsiaugino Pats užsiauginau pomidorą.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u69	prep:iš jį jos/jo/josios Tomas, niekada neturėjęs rankose atsuktuvo, dvi savaites iš lėto jį ardė ir pagal seną vadovėlį sudėjo.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u70	agreement nešina nešinomis Ji atėjo nešina gėlėmis.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u70	agreement nešini nešinomis Diena po dienos ėjome nešini kuprinėmis.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u70	agreement vedina vedinu Keliautoja atėjo vedina šunimi.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u70	gov:lydėti gandai gandus Ją lydi gandai.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u70	gov:lydėti sėkmė sėkmę Tegu jus lydi sėkmė!	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u70	gov:lydėti sėkmė sėkmę Tegu tave lydi sėkmė!	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u71	agreement Gausi Gausaus Gausi ožio ragą!	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u71	agreement kiekvienas kiekvieną Aukštaitis dainuoja, dzūkas pasakoja apie grybus, suvalkietis, savaime suprantama, apie pinigus, ir kiekvienas truputį pašiepia kaimyną.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u71	agreement nešina nešinu Vos vos švito, kai išsirengėme: žygeivis Vytas, nešinas miegmaišiu, piligrimė Ona, nešina žibintuvėliu, ir aš, vedinas vaiku.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u71	agreement nešinas nešinu Vos vos švito, kai išsirengėme: žygeivis Vytas, nešinas miegmaišiu, piligrimė Ona, nešina žibintuvėliu, ir aš, vedinas vaiku.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u71	agreement vedinas vedinu Vos vos švito, kai išsirengėme: žygeivis Vytas, nešinas miegmaišiu, piligrimė Ona, nešina žibintuvėliu, ir aš, vedinas vaiku.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u71	person:3 dairomės dairosi Kas žingsnis dairomės.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
+check_grammar	u71	prep:po spėlionės ? Spėlionė po spėlionės, nuojauta nujautė, kad klaidžiojame.	fine	Read on 1 January 2027: the sentence is right, a false alarm of the checker.
 check_keys	cp1	en CP KEY A 5 1 **Marta** · 2 **Klaipėda** · 3) 17 · 4) 43 · 5) 6 12 35 90 · 6 true · 7 true · 8 false	fine	The key matches the listening text. The checker cannot read the mixed numbering.
 check_keys	cp1	ru CP KEY A 5 1 **Marta** · 2 **Klaipėda** · 3) 17 · 4) 43 · 5) 6 12 35 90 · 6 верно · 7 верно · 8 неверно	fine	The key matches the listening text. The checker cannot read the mixed numbering.
 check_keys	u03	en ORDER 5 dirba / bet / jis / nestudijuoja => Jis dirba, bet nestudijuoja. Jis nestudijuoja, bet dirba.	fine	Both word orders are right and both are in the key.
