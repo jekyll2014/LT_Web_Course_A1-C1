@@ -35,3 +35,22 @@ def test_gaps():
     assert field['data-a'] == 'laišką|laiškus|laišką (laiškus)' and field['data-x'] == '7' and field['aria-label'] == 'Gap 1'
     assert page.li.get_text() == 'Rašau  draugui.' and box.button.get_text() == 'Check'
     assert s.gaps(page, [], key, '7', {'gap': 'Gap', 'check': 'Check'}) is None
+
+
+def test_polish():
+    known = s.latin('**Aš esu** Marta. – Я Марта. (**iš** Latvijos)')
+    page = soup('<section class="ex"><ol><li><b lang="lt">Aš esu</b> Marta.</li><li><b lang="lt">Aš esu</b> or that.</li></ol></section>'
+                '<table><thead><tr><th></th><th>I</th></tr></thead><tbody><tr><td>aš</td><td>-u</td></tr><tr><td></td><td>x</td></tr></tbody></table>'
+                '<table><thead><tr><th>LT</th></tr></thead><tbody><tr><td>namas</td></tr></tbody></table>')
+    text = page.get_text()
+    s.polish(page, known)
+    assert [x.get_text() for x in page.find_all('span', lang='lt')] == [' Marta.']
+    assert [x.get_text() for x in page.find_all('th', scope='row')] == ['aš'] and page.get_text() == text
+
+
+def test_colours_for_old_browsers():
+    css = (pathlib.Path(s.__file__).parent / 'site_assets/book.css').read_text(encoding='utf-8')
+    plain, new = css.split('@supports(color:light-dark(#fff,#000)){', 1)
+    assert ':light-dark(' not in plain
+    for name in __import__('re').findall(r'(--\w+):light-dark', new):
+        assert f'{name}:#' in plain, name

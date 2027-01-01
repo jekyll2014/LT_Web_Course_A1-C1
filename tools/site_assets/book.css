@@ -1,13 +1,15 @@
 @font-face{font-family:"Noto Sans";src:url(fonts/noto-sans.woff2) format("woff2");font-weight:400 700;font-display:swap}
 @font-face{font-family:"Noto Serif";src:url(fonts/noto-serif-bold.woff2) format("woff2");font-weight:700;font-display:swap}
-:root{color-scheme:light dark;--bg:light-dark(#fff,#1b0d10);--ink:light-dark(#24161a,#f3e6e2);--dim:light-dark(#6b565b,#bda5a5);--red:#8d1527;--line:light-dark(#dccfcf,#4a2a30);--edge:light-dark(#8d1527,#c4485a);--link:light-dark(#8d1527,#ff9d9d);--lt:light-dark(#1f5b3a,#93d6ae);--soft:light-dark(#f8eeee,#2a151a);--soft2:light-dark(#edf4ef,#1c2a21);--side:clamp(16px,2.5vw,48px)}
+:root{color-scheme:light dark;--bg:#fff;--ink:#24161a;--dim:#6b565b;--red:#8d1527;--line:#dccfcf;--edge:#8d1527;--link:#8d1527;--lt:#1f5b3a;--soft:#f8eeee;--soft2:#edf4ef;--focus:#8a5a00;--side:clamp(16px,2.5vw,48px)}
+/* browsers without light-dark() keep the light colours above */
+@supports(color:light-dark(#fff,#000)){:root{--focus:light-dark(#8a5a00,#e0a530);--bg:light-dark(#fff,#1b0d10);--ink:light-dark(#24161a,#f3e6e2);--dim:light-dark(#6b565b,#bda5a5);--line:light-dark(#dccfcf,#4a2a30);--edge:light-dark(#8d1527,#c4485a);--link:light-dark(#8d1527,#ff9d9d);--lt:light-dark(#1f5b3a,#93d6ae);--soft:light-dark(#f8eeee,#2a151a);--soft2:light-dark(#edf4ef,#1c2a21)}}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 :root[data-mode=light]{color-scheme:light}:root[data-mode=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{--bar:61px;scroll-padding-top:calc(var(--bar) + 12px)}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Noto Sans",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{line-height:1.2;text-wrap:balance}h1,h2{font-family:"Noto Serif",Georgia,serif}.skip{position:absolute;left:-999px;top:8px;z-index:5}.skip:focus{left:8px}
-a{color:var(--link)}:is(a,button,summary,input):focus-visible{outline:3px solid #c98a00;outline-offset:2px}
+a{color:var(--link)}:is(a,button,summary,input):focus-visible{outline:3px solid var(--focus);outline-offset:2px}header :focus-visible{outline-color:#fff}
 button{font:inherit;cursor:pointer}[hidden]{display:none!important}
 .btn{flex:none;min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:8px 14px;background:var(--soft);color:var(--link);border:0;border-radius:4px;font-size:15px;text-decoration:none;white-space:nowrap}
 .btn:hover{text-decoration:underline}.btn[aria-expanded=true]{background:var(--red);color:#fff}.btn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
@@ -34,9 +36,9 @@ header h1{font-size:clamp(32px,6vw,52px);margin:0 0 12px}header p{margin:0 0 24p
 #side>a[aria-current]{border-color:var(--edge);background:var(--soft);color:var(--link);font-weight:600}#side .set,#menu{display:none}
 main#text{flex:1}article{padding:8px var(--side) 72px}article h1{font-size:clamp(28px,4vw,40px);margin:24px 0 16px}article h2{scroll-margin-top:0;font-size:26px;margin:56px 0 12px}article h3{font-size:18px;font-weight:700;margin:28px 0 8px}
 article>:is(p,ul,ol,h1,h2,h3){max-width:75ch}article h1{max-width:28ch}
-[lang=lt]{font-weight:600;color:var(--lt)}.t [lang=lt],.ex li [lang=lt],.dlg [lang=lt],#key [lang=lt]{font-weight:400;color:inherit}td.t [lang=lt],#key [lang=lt]{font-weight:500;color:var(--lt)}
+[lang=lt]{font-weight:600;color:var(--lt)}.t [lang=lt],.ex li [lang=lt],.dlg [lang=lt],#key [lang=lt]{font-weight:400;color:inherit}tbody :is(td,th).t [lang=lt],#key [lang=lt]{font-weight:500;color:var(--lt)}
 .scroll{overflow-x:auto}table{border-collapse:collapse;min-width:min(100%,640px);margin:8px 0 20px;font-size:16px}
-th,td{text-align:start;vertical-align:top;padding:7px 24px 7px 0;border-bottom:1px solid var(--line)}th{font-size:14px;color:var(--dim)}.q{display:block;font-size:14px;font-weight:400;color:var(--dim)}h3 [lang=lt]{color:inherit;font-weight:inherit}td .name[lang=lt]{color:inherit;font-weight:600}.nb{white-space:nowrap}:is(th,.t th) [lang=lt]{font-weight:600;color:var(--lt)}
+th,td{text-align:start;vertical-align:top;padding:7px 24px 7px 0;border-bottom:1px solid var(--line)}th{font-size:14px;color:var(--dim)}tbody th{font-size:inherit;font-weight:inherit;color:inherit}.q{display:block;font-size:14px;font-weight:400;color:var(--dim)}h3 [lang=lt]{color:inherit;font-weight:inherit}tbody :is(td,th) .name[lang=lt]{color:inherit;font-weight:600}.nb{white-space:nowrap}thead :is(th,.t th) [lang=lt]{font-weight:600;color:var(--lt)}
 li{margin:4px 0}summary{cursor:pointer}
 .groups{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr));gap:0 48px;align-items:start}.groups table{min-width:100%}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,460px),1fr));gap:20px;align-items:start;margin:20px 0}

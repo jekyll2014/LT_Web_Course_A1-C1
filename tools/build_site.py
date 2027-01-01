@@ -2,10 +2,11 @@
 
 python -X utf8 tools/build_site.py      -> site/ru|en/unit-N.html, checkpoint-N.html, index.html (contents), tables.html; it also opens from disk
 The .md files stay the source of truth; never edit site/ by hand.
+site/ is replaced only when every page is written: a build that stops leaves it as it was (the new files are in site.tmp/).
 """
-import hashlib, html, json, pathlib, re, shutil
+import hashlib, html, json, pathlib, re, shutil, subprocess
 import markdown
-from site_layout import fold, index, lithuanian, plain, shape
+from site_layout import fold, index, latin, lithuanian, plain, shape
 from site_tables import T as TABLES, connect, label as labels, plan as table_plan, tables_page
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -16,14 +17,14 @@ TITLE = "Литовский · Lithuanian A1–C1"
 T = {
     "ru": dict(title="Литовский с нуля до C1", lead="72 урока и 18 контрольных работ. Объяснения на русском.",
                meta="Учебник литовского языка для говорящих по-русски, уровни A1–C1. 72 урока с диалогами, грамматикой, упражнениями, тестами и ответами, 18 контрольных работ. Выберите урок в оглавлении, чтобы открыть его. Красное поле с узором тканого пояса.",
-               unit="Урок", exercise="Упражнение", check="Проверить", show="Показать ответ", gap="Пропуск", letters="проверьте буквы", lt="Литовские буквы", skip="К тексту урока", nopage="Такой страницы нет.", sections="Разделы", search="Поиск", find="Слово или тема грамматики", none="Ничего не найдено.", found="Найдено", go_on="Продолжить", finish="Отметить пройденным", finished="Пройдено", of="из", cp="Контрольная", contents="Оглавление", hide="Скрыть", name="Русский", about="Об учебнике и cookie", ok="Понятно", more="Подробнее",
+               unit="Урок", exercise="Упражнение", check="Проверить", show="Показать ответ", gap="Пропуск", letters="проверьте буквы", lt="Литовские буквы", skip="К тексту урока", nopage="Такой страницы нет.", sections="Разделы", search="Поиск", find="Слово или тема грамматики", none="Ничего не найдено.", found="Найдено", go_on="Продолжить", finish="Отметить пройденным", finished="Пройдено", of="из", cp="Контрольная", contents="Оглавление", hide="Скрыть", name="Русский", about="Об учебнике и cookie", version="Версия", ok="Понятно", more="Подробнее",
                note="Это бесплатный независимый учебник, созданный с помощью ИИ, поэтому в нём могут быть ошибки. Файлы cookie сохраняют только ваш выбор языка, темы и панели ответов, а также пройденные уроки.", light="Светлая тема", dark="Тёмная тема", prev="Назад", next="Дальше",
                fail="Урок не загрузился. Обновите страницу.", start="Начать с урока 1", answers="Ответы", wait="Загружаю…",
                script="Показать текст аудио", heard="Послушайте|Диктант", texts="Тексты для чтения вслух",
                goal=["Первые разговоры", "Повседневная жизнь", "Самостоятельное общение", "Работа и общество", "Свободное владение"]),
     "en": dict(title="Lithuanian from zero to C1", lead="72 units and 18 checkpoints. Explained in English.",
                meta="A Lithuanian textbook for English speakers, levels A1 to C1. 72 units with dialogues, grammar, exercises, tests and answers, plus 18 checkpoints. Pick a unit in the contents to open it. Red ground with a woven sash pattern.",
-               unit="Unit", exercise="Exercise", check="Check", show="Show the answer", gap="Gap", letters="check the letters", lt="Lithuanian letters", skip="Skip to the text", nopage="There is no such page.", sections="Sections", search="Search", find="A word or a grammar topic", none="Nothing found.", found="Found", go_on="Continue", finish="Mark as finished", finished="Finished", of="of", cp="Checkpoint", contents="Contents", hide="Hide", name="English", about="About the book and cookies", ok="Got it", more="Read more",
+               unit="Unit", exercise="Exercise", check="Check", show="Show the answer", gap="Gap", letters="check the letters", lt="Lithuanian letters", skip="Skip to the text", nopage="There is no such page.", sections="Sections", search="Search", find="A word or a grammar topic", none="Nothing found.", found="Found", go_on="Continue", finish="Mark as finished", finished="Finished", of="of", cp="Checkpoint", contents="Contents", hide="Hide", name="English", about="About the book and cookies", version="Version", ok="Got it", more="Read more",
                note="This is a free, independent textbook made with the help of AI, so it may contain mistakes. Cookies only save your choice of language, theme and answers panel, and the units you have finished.", light="Light theme", dark="Dark theme", prev="Previous", next="Next",
                fail="This unit did not load. Reload the page.", start="Start with unit 1", answers="Answers", wait="Loading…",
                script="Show the audio text", heard="Listen\\b|Dictation", texts="Texts to read aloud",
@@ -132,13 +133,22 @@ def notice(t, about):
     return f'<div id="note" role="region" aria-label="{t["about"]}" hidden><p>{t["note"]}</p><a href="{about}">{t["more"]}</a><button>{t["ok"]}</button></div>'
 
 
+def version():
+    """(text for version.txt and the contents page) the last commit that changed the book or its tools; "+" when something is not
+    committed. site/ itself does not count, so a build of committed sources gives the same version before and after site/ is committed."""
+    parts = [*LEVELS, "plan", "tools", "requirements.txt"]
+    git = lambda *a: subprocess.run(["git", "-C", str(ROOT), *a, "--", *parts], capture_output=True, text=True, check=True).stdout.strip()
+    commit, date = git("log", "-1", "--format=%h %cs").split()
+    return commit + ("+" if git("status", "--porcelain") else ""), date
+
+
 def main():
-    out, plan, names = ROOT / "site", order(), {}
+    out, plan, names = ROOT / "site.tmp", order(), {}
+    commit, date = version()
     legal = re.split(r"(?m)^\[(en|ru)\]\n", (ROOT / "tools/site_disclaimer.txt").read_text(encoding="utf-8"))
     legal = {ed: markdown.markdown(x.replace("{email}", f"[{EMAIL}](mailto:{EMAIL})")) for ed, x in zip(legal[1::2], legal[2::2])}
-    out.mkdir(exist_ok=True)
-    for f in out.iterdir():                    # the folder itself stays: it may be open in another program
-        shutil.rmtree(f) if f.is_dir() else f.unlink()
+    shutil.rmtree(out, ignore_errors=True)
+    out.mkdir()
     for f in ("book.css", "book.js", "icon.svg"):
         shutil.copy(ASSETS / f, out / f)
     shutil.copytree(ASSETS / "fonts", out / "fonts")
@@ -154,7 +164,7 @@ def main():
         ui, found, tasks, checks, fields = {k: t[k] for k in SEEN}, [], 0, 0, 0
         for i, (lv, name) in enumerate(plan):
             uid, here = name.replace("u0", "u"), f"{label(name)}. {names[ed, name]}"
-            body, key, n, k = shape(*convert(md[ed, name], t), t, lithuanian(md["ru", name], md["en", name]))
+            body, key, n, k = shape(*convert(md[ed, name], t), t, lithuanian(md["ru", name], md["en", name]), latin(md["ru", name]))
             body = connect(body, md[ed, name], linked.get(name, []), ed, store)
             tasks, checks, fields = tasks + n, checks + k, fields + body.count('class="gap"')
             found += [[plain(a), b, fold(a + " " + b), u, s] for a, b, u, s in index(body, uid)]
@@ -198,7 +208,7 @@ def main():
 {(ASSETS / "sash.svg").read_text(encoding="utf-8")}</header>
 <main id="toc"><div class="find" role="search"><label for="q">{t["search"]}</label><input id="q" type="search" autocomplete="off" placeholder="{t["find"]}"><div id="hits"></div></div>
 <p class="all"><a href="tables.html">{tb["title"]} →</a></p>
-{levels}</main><footer id="about"><h2>{t["about"]}</h2>{legal[ed]}</footer>
+{levels}</main><footer id="about"><h2>{t["about"]}</h2>{legal[ed]}<p class="foot">{t["version"]} {commit}, {date}</p></footer>
 {notice(t, "#about")}"""
         write(f"{ed}/index.html", page(ed, "", t["title"], t["meta"], s, {"lang": ed, "ui": ui, "search": "search.js?v=" + hashlib.sha256(rows.encode()).hexdigest()[:8]}))
         print(ed, len(plan), "pages;", tasks, "exercises,", checks, "answer blocks,", fields, "input fields,", len(found), "search rows;", t["n"], "audio texts")
@@ -218,6 +228,14 @@ location.replace(l+'/'+(h[3]?(h[2]==='u'?'unit-':'checkpoint-')+h[3]+'.html'+(h[
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
           + "".join(f"<url><loc>{BASE}/{ed}/{u}</loc>{alt(u)}</url>\n" for ed in T for u in urls) + "</urlset>\n")
     write("robots.txt", f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n")
+    write("version.txt", f"{commit} {date}\n")
+    site = ROOT / "site"
+    site.mkdir(exist_ok=True)
+    for f in site.iterdir():                   # the folder itself stays: it may be open in another program
+        shutil.rmtree(f) if f.is_dir() else f.unlink()
+    for f in list(out.iterdir()):
+        shutil.move(f, site / f.name)
+    out.rmdir()
 
 
 main()

@@ -10,6 +10,8 @@ Because the content was created with AI, it may contain mistakes. It is provided
 **Rights holders.** If you believe any material here infringes your rights, contact us at {email} and we will review it and remove it promptly if needed.
 
 **Cookies.** The book saves only your choices in this browser: language, light or dark theme, whether the answers panel is open, which units you have finished and opened last, and that you have closed the notice. They are kept for one year and are not used for advertising or tracking.
+
+**Fonts.** Noto Sans and Noto Serif, [SIL Open Font License 1.1](../fonts/OFL.txt).
 [ru]
 **Об учебнике.** Это бесплатный независимый учебник. Его тексты, объяснения и упражнения созданы с помощью ИИ.
 
@@ -22,3 +24,5 @@ Because the content was created with AI, it may contain mistakes. It is provided
 **Правообладателям.** Если вы считаете, что какой-либо материал здесь нарушает ваши права, напишите нам на {email} — мы рассмотрим обращение и при необходимости оперативно удалим материал.
 
 **Файлы cookie.** Учебник сохраняет в этом браузере только ваш выбор: язык, светлую или тёмную тему, открыта ли панель ответов, какие уроки вы прошли и какой открывали последним, и то, что вы закрыли уведомление. Эти данные хранятся один год и не используются для рекламы или отслеживания.
+
+**Шрифты.** Noto Sans и Noto Serif, [SIL Open Font License 1.1](../fonts/OFL.txt).

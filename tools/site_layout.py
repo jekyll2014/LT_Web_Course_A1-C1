@@ -32,6 +32,28 @@ def is_lt(text, words):
     return bool(w) and sum(x in words for x in w) * 2 > len(w)
 
 
+def latin(ru_md):
+    """Words in Latin letters in the Russian edition: Lithuanian, or a name."""
+    return set(WORD.findall(CYR.sub(" ", ru_md.lower())))
+
+
+def polish(soup, known):
+    """For screen readers: the language of names and words beside the bold Lithuanian of a line, and row headers in tables with an empty corner."""
+    for li in soup.select(".ex li, .dlg li"):
+        nodes = [n for n in li.children if isinstance(n, NavigableString) and WORD.search(n)]
+        if li.find("b", lang="lt", recursive=False) and all(w in known for n in nodes for w in WORD.findall(n.lower())):
+            for n in nodes:
+                span = soup.new_tag("span", lang="lt")
+                n.wrap(span)
+    for table in soup.find_all("table"):
+        corner = table.find("th")
+        if corner and not corner.get_text(strip=True) and table.tbody:
+            for tr in table.tbody.find_all("tr", recursive=False):
+                first = tr.find("td", recursive=False)
+                if first and first.get_text(strip=True):
+                    first.name, first["scope"] = "th", "row"
+
+
 def mark(soup, lt):
     words, hints = lt
     for b in soup.find_all("strong"):
@@ -101,7 +123,7 @@ def gaps(B, lists, answer, x, t):
     return BeautifulSoup(f'<div class="try" data-x="{x}"><button type="button" class="btn">{t["check"]}</button><output></output></div>', "html.parser") if n else None
 
 
-def shape(body, key, t, lt):
+def shape(body, key, t, lt, known=frozenset()):
     """HTML of the page and of the answers -> (page, answers, count of exercises, count with an answer)."""
     B, K = BeautifulSoup(body, "html.parser"), BeautifulSoup(key, "html.parser")
     mark(B, lt), mark(K, lt)
@@ -211,6 +233,7 @@ def shape(body, key, t, lt):
             done += 1
     for i, h in enumerate(heads):
         h["id"] = f"s{i}"
+    polish(B, known)
     return str(B), str(K), total, done
 
 
