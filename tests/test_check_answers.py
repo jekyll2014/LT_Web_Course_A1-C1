@@ -1,6 +1,6 @@
-"""python -m pytest tools/test_check_answers.py    the shapes of items that check_answers.py reads (no dictionary needed)"""
+"""python -m pytest tests/test_check_answers.py    the shapes of items that check_answers.py reads (no dictionary needed)"""
 import pathlib, sys
-sys.path.insert(0, str(pathlib.Path(__file__).parent))
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / 'tools'))
 import check_answers as c
 from build import BASE
 

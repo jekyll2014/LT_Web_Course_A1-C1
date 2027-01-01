@@ -1,6 +1,6 @@
 """All checks of the course with one exit code.   python -X utf8 tools/check_all.py     (about 1 minute; build first)
 
-Runs course_format, check_keys, check_units, check_later, terms, check_stress and check_answers, cuts their reports into single
+Runs course_format, check_keys, check_words, terms, check_stress and check_answers, cuts their reports into single
 lines (checker, unit, text), without the counts that change with every edit, and compares them with plan/accepted_reports.txt. Exit code 1: a line that is not there, or a check
 that broke. Lines that are no longer reported are listed too.
 
@@ -47,18 +47,18 @@ def cut(checker, out):
         line = line.rstrip()
         if not line.strip():
             continue
-        if checker in ('check_units', 'check_later'):
+        if checker == 'check_words':
             if line.startswith('== '):
                 unit = line.split()[1]
                 continue
             text = line.strip()
-            if text.startswith(('same LT True cyr in EN []', 'latin in RU', 'not used')):      # information, it changes with every edit
+            if text.startswith('not used'):      # information, it changes with every edit
                 continue
             if text.startswith('prefixed: '):
                 found += [(unit, f'prefixed: {w}') for w in text.split()[1:]]
                 continue
             for t in expand(text):
-                ending = re.match(r'(?:UNKNOWN:|\?) (\w+) .*\|.*-\1\b', t)                      # "-esnis" as an ending, not a word
+                ending = re.match(r'\? (\w+) .*\|.*-\1\b', t)                      # "-esnis" as an ending, not a word
                 if not ending:
                     found.append((unit, t))
         elif checker == 'check_keys':
@@ -89,11 +89,11 @@ def main():
     a = ap.parse_args()
     started = time.time()
     print(used() if LOOKUP.exists() else sys.exit(f'{LOOKUP}: no such dictionary'))
-    late = sorted((p.stem for p in BASE.glob('*/source/*.txt') if p.stem[0] == 'u' and p.stem > 'u20' or p.stem[:2] == 'cp' and int(p.stem[2:]) > 5),
-                  key=lambda s: int(s[1:]) if s[0] == 'u' else 4 * int(s[2:]))
-    size = -(-len(late) // 6)                                        # neighbours share most word forms: one process for each stretch
-    jobs = [('check_later', *late[i:i + size]) for i in range(0, len(late), size)]
-    jobs += [(c,) for c in ('course_format', 'check_keys', 'check_units', 'terms', 'check_stress')]
+    number = lambda s: int(s[1:]) if s[0] == 'u' else 4 * int(s[2:])
+    units = sorted((p.stem for p in BASE.glob('*/source/*.txt') if number(p.stem) > 4), key=number)
+    size = -(-len(units) // 6)                                        # neighbours share most word forms: one process for each stretch
+    jobs = [('check_words', *units[i:i + size]) for i in range(0, len(units), size)]
+    jobs += [(c,) for c in ('course_format', 'check_keys', 'terms', 'check_stress')]
     with ThreadPoolExecutor(6) as pool:
         done = list(pool.map(run, jobs))
     done.append(run(('check_answers',)))                             # uses all cores itself

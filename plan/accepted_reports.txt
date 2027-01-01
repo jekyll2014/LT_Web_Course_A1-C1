@@ -1,4 +1,5 @@
 checker	unit	text	state	reason
+check_answers	u22	test 4 order other words Water comes out of it: **čiaupas / kištukinis lizdas / spyna** => čiaupas	fine	The key is right. The checker takes the choice with a two-word option for a word order task.
 check_keys	cp1	en CP KEY A 5 1 **Marta** · 2 **Klaipėda** · 3) 17 · 4) 43 · 5) 6 12 35 90 · 6 true · 7 true · 8 false	fine	The key matches the listening text. The checker cannot read the mixed numbering.
 check_keys	cp1	ru CP KEY A 5 1 **Marta** · 2 **Klaipėda** · 3) 17 · 4) 43 · 5) 6 12 35 90 · 6 верно · 7 верно · 8 неверно	fine	The key matches the listening text. The checker cannot read the mixed numbering.
 check_keys	u03	en ORDER 5 dirba / bet / jis / nestudijuoja => Jis dirba, bet nestudijuoja. Jis nestudijuoja, bet dirba.	fine	Both word orders are right and both are in the key.
@@ -7,159 +8,9 @@ check_keys	u07	en COUNT 10 5 0 **dvi knygos, keturi raktai, šešios kėdės, de
 check_keys	u07	ru COUNT 10 5 0 **dvi knygos, keturi raktai, šešios kėdės, devyni sąsiuviniai, du vaikinai, aštuonios lovo	fine	The exercise and the key both have six numbers on one line.
 check_keys	u28	en ORDER 5 slaptažodį / tačiau / pamiršau / prisiminiau pamiršau => Pamiršau slaptažodį, tačiau prisiminiau.	fine	"Start with pamiršau" is an instruction, the checker counted it as a word.
 check_keys	u28	ru ORDER 5 slaptažodį / tačiau / pamiršau / prisiminiau pamiršau => Pamiršau slaptažodį, tačiau prisiminiau.	fine	"Start with pamiršau" is an instruction, the checker counted it as a word.
-check_later	cp10	prefixed: pastatytas	fine	Clear from the simple verb, which is taught earlier.
-check_later	cp11	prefixed: išsiuntė	fine	Clear from the simple verb, which is taught earlier.
-check_later	cp11	prefixed: pasakė	fine	Translated in the word note of unit 33.
-check_later	cp12	? ilgaausis ['m.sg.nom', 'sg.nom'] | ilgaausis	fine	Translated in unit 47.
-check_later	cp14	prefixed: paklausė	fine	Translated in the word note of unit 33.
-check_later	cp15	prefixed: pasiūlė	fine	Clear from the simple verb, which is taught earlier.
-check_later	cp17	prefixed: pažinau	fine	Translated in unit 33.
-check_later	cp18	prefixed: paklausė	fine	Translated in the word note of unit 33.
-check_later	cp9	prefixed: užrašyti	fine	Clear from the simple verb, which is taught earlier.
-check_later	u21	? nesiatkelia [] | Jis neatsikelia / nesiatkelia laiku.	fine	The wrong choice in a test item, on purpose.
-check_later	u25	? kame [] | kur? kame?	fine	A question word in the table of cases, translated or known there.
-check_later	u25	no stress mark: nebe-	fine	A prefix, it has no stress of its own.
-check_later	u26	? kame [] | kur? kame?	fine	A question word in the table of cases, translated or known there.
-check_later	u26	? kuriam ['m.sg.dat'] | kiek laiko? kuriam laikui?	fine	Translated right beside it.
-check_later	u26	not recycled: nebe-	fine	The prefix is not repeated in unit 26 but comes back in later units.
-check_later	u27	already taught: kol 22	fine	Unit 22 has kol kas "for now", unit 27 has kol "while". Different words.
-check_later	u30	? kame [] | kur? kame?	fine	A question word in the table of cases, translated or known there.
-check_later	u31	? kame [] | kur? kame?	fine	A question word in the table of cases, translated or known there.
-check_later	u32	? kame [] | kur? kame?	fine	A question word in the table of cases, translated or known there.
-check_later	u33	no stress mark: tebe-	fine	A prefix, it has no stress of its own.
-check_later	u33	prefixed: pavalgyti	fine	Clear from the simple verb, which is taught earlier.
-check_later	u33	prefixed: suskambėjo	fine	Clear from the simple verb, which is taught earlier.
-check_later	u34	? geruolis ['sg.nom'] | gudrus → gudruolis, geras → geruolis	fine	An example of the suffix, the base word is beside it.
-check_later	u34	? ūsuotas ['comp.m.sg.voc', 'comp.pron.m.sg.voc', 'f.pl.acc'] | barzda → barzdotas, ūsai → ūsuotas	fine	An example of the suffix, the base word is beside it.
-check_later	u34	prefixed: pasakyti	fine	Translated in the word note of unit 33.
-check_later	u34	prefixed: pasakė	fine	Translated in the word note of unit 33.
-check_later	u35	? ei [] | ei-ti → eidamas	fine	The stem of ei-ti in a rule.
-check_later	u35	prefixed: pakartokite	fine	Clear from the simple verb, which is taught earlier.
-check_later	u35	prefixed: pasakė	fine	Translated in the word note of unit 33.
-check_later	u36	prefixed: nuplauk	fine	Clear from the simple verb, which is taught earlier.
-check_later	u36	prefixed: pasakė	fine	Translated in the word note of unit 33.
-check_later	u36	prefixed: perdažytos	fine	Clear from the simple verb, which is taught earlier.
-check_later	u36	prefixed: sutaiso	fine	Clear from the simple verb, which is taught earlier.
-check_later	u36	prefixed: sutaisyta	fine	Clear from the simple verb, which is taught earlier.
-check_later	u36	prefixed: sutaisytas	fine	Clear from the simple verb, which is taught earlier.
-check_later	u36	prefixed: sutaisė	fine	Clear from the simple verb, which is taught earlier.
-check_later	u37	? pa [] | pa-	fine	The prefix pa- in a rule.
-check_later	u37	prefixed: paklausė	fine	Translated in the word note of unit 33.
-check_later	u37	prefixed: pasakyk	fine	Translated in the word note of unit 33.
-check_later	u37	prefixed: pasakė	fine	Translated in the word note of unit 33.
-check_later	u38	prefixed: pasakyta	fine	Translated in the word note of unit 33.
-check_later	u39	prefixed: pastatytas	fine	Clear from the simple verb, which is taught earlier.
-check_later	u40	prefixed: paklausė	fine	Translated in the word note of unit 33.
-check_later	u40	prefixed: pasakė	fine	Translated in the word note of unit 33.
-check_later	u41	prefixed: paklauskime	fine	Translated in the word note of unit 33.
-check_later	u41	prefixed: paprašė	fine	Clear from the simple verb, which is taught earlier.
-check_later	u41	prefixed: pasakė	fine	Translated in the word note of unit 33.
-check_later	u41	prefixed: paskolino	fine	Clear from the simple verb, which is taught earlier.
-check_later	u42	? kame [] | kur? kame?	fine	A question word in the table of cases, translated or known there.
-check_later	u42	prefixed: paklausk	fine	Translated in the word note of unit 33.
-check_later	u42	prefixed: paprašyk	fine	Clear from the simple verb, which is taught earlier.
-check_later	u43	prefixed: nepamenu	fine	Translated in the word note of this unit.
-check_later	u43	prefixed: pabandyti	fine	Clear from the simple verb, which is taught earlier.
-check_later	u43	prefixed: pasiūlė	fine	Clear from the simple verb, which is taught earlier.
-check_later	u43	prefixed: uždrausta	fine	Translated in unit 39.
-check_later	u43	prefixed: užrašyk	fine	Clear from the simple verb, which is taught earlier.
-check_later	u44	prefixed: paklausk	fine	Translated in the word note of unit 33.
-check_later	u44	prefixed: paklausyk	fine	Clear from the simple verb, which is taught earlier.
-check_later	u44	prefixed: paprašyk	fine	Clear from the simple verb, which is taught earlier.
-check_later	u44	prefixed: pasakyk	fine	Translated in the word note of unit 33.
-check_later	u44	prefixed: pasakė	fine	Translated in the word note of unit 33.
-check_later	u45	prefixed: paduok	fine	Clear from the simple verb, which is taught earlier.
-check_later	u45	prefixed: pamaišyk	fine	Clear from the simple verb, which is taught earlier.
-check_later	u45	prefixed: paprašiau	fine	Clear from the simple verb, which is taught earlier.
-check_later	u45	prefixed: pasakyk	fine	Translated in the word note of unit 33.
-check_later	u45	prefixed: pasūdykite	fine	Clear from the simple verb, which is taught earlier.
-check_later	u45	prefixed: sudėkite	fine	Clear from the simple verb, which is taught earlier.
-check_later	u45	prefixed: sukapokite	fine	Clear from the simple verb, which is taught earlier.
-check_later	u45	prefixed: sutarkuokite	fine	Clear from the simple verb, which is taught earlier.
-check_later	u48	already taught: vis 46	fine	Unit 46 has vis dėlto and vis tiek. Vis in unit 48 is a different use.
-check_later	u48	prefixed: išsiuntė	fine	Clear from the simple verb, which is taught earlier.
-check_later	u48	prefixed: pabėga	fine	Clear from the simple verb, which is taught earlier.
-check_later	u48	prefixed: paklaus	fine	Translated in the word note of unit 33.
-check_later	u48	prefixed: paklausė	fine	Translated in the word note of unit 33.
-check_later	u48	prefixed: pasakiau	fine	Translated in the word note of unit 33.
-check_later	u48	prefixed: pasakyk	fine	Translated in the word note of unit 33.
-check_later	u48	prefixed: pasakyčiau	fine	Translated in the word note of unit 33.
-check_later	u48	prefixed: pasakęs	fine	Translated in the word note of unit 33.
-check_later	u48	prefixed: paėmiau	fine	Translated in unit 38.
-check_later	u48	prefixed: įlipau	fine	Clear from the simple verb, which is taught earlier.
-check_later	u49	prefixed: paklausei	fine	Translated in the word note of unit 33.
-check_later	u49	prefixed: paklausiau	fine	Translated in the word note of unit 33.
-check_later	u49	prefixed: paklausė	fine	Translated in the word note of unit 33.
-check_later	u49	prefixed: pardavė	fine	Translated in unit 37.
-check_later	u49	prefixed: pasakei	fine	Translated in the word note of unit 33.
-check_later	u49	prefixed: pasakyti	fine	Translated in the word note of unit 33.
-check_later	u49	prefixed: pasakė	fine	Translated in the word note of unit 33.
-check_later	u49	prefixed: pasiūlė	fine	Clear from the simple verb, which is taught earlier.
-check_later	u50	prefixed: paklausta	fine	Translated in the word note of unit 33.
-check_later	u50	prefixed: parduodama	fine	Translated in unit 37.
-check_later	u50	prefixed: parduota	fine	Translated in unit 37.
-check_later	u50	prefixed: pasakyti	fine	Translated in the word note of unit 33.
-check_later	u50	prefixed: pasakė	fine	Translated in the word note of unit 33.
-check_later	u51	prefixed: išsiųstas	fine	Clear from the simple verb, which is taught earlier.
-check_later	u51	prefixed: išsiųsti	fine	Clear from the simple verb, which is taught earlier.
-check_later	u51	prefixed: neišsiuntė	fine	Clear from the simple verb, which is taught earlier.
-check_later	u51	prefixed: paklausė	fine	Translated in the word note of unit 33.
-check_later	u51	prefixed: parduotas	fine	Translated in unit 37.
-check_later	u51	prefixed: pasakytas	fine	Translated in the word note of unit 33.
-check_later	u51	prefixed: pasakė	fine	Translated in the word note of unit 33.
-check_later	u52	prefixed: apaugę	fine	Clear from the simple verb, which is taught earlier.
-check_later	u52	prefixed: pasakė	fine	Translated in the word note of unit 33.
-check_later	u52	prefixed: pasiūlė	fine	Clear from the simple verb, which is taught earlier.
-check_later	u53	prefixed: nubėgo	fine	Clear from the simple verb, which is taught earlier.
-check_later	u53	prefixed: paklausė	fine	Translated in the word note of unit 33.
-check_later	u53	prefixed: pasakė	fine	Translated in the word note of unit 33.
-check_later	u54	prefixed: paklausė	fine	Translated in the word note of unit 33.
-check_later	u55	prefixed: paklausk	fine	Translated in the word note of unit 33.
-check_later	u55	prefixed: sužaidė	fine	Clear from the simple verb, which is taught earlier.
-check_later	u56	prefixed: padėkos	fine	Clear from the simple verb, which is taught earlier.
-check_later	u56	prefixed: pagroti	fine	Clear from the simple verb, which is taught earlier.
-check_later	u56	prefixed: paklausė	fine	Translated in the word note of unit 33.
-check_later	u56	prefixed: pasiūlė	fine	Clear from the simple verb, which is taught earlier.
-check_later	u56	prefixed: paskubėk	fine	Clear from the simple verb, which is taught earlier.
-check_later	u56	prefixed: paskubėkime	fine	Clear from the simple verb, which is taught earlier.
-check_later	u57	prefixed: išplaukė	fine	Translated in unit 37.
-check_later	u57	prefixed: ištirpo	fine	Clear from the simple verb, which is taught earlier.
-check_later	u57	prefixed: ištirpsta	fine	Clear from the simple verb, which is taught earlier.
-check_later	u57	prefixed: paklausė	fine	Translated in the word note of unit 33.
-check_later	u57	prefixed: paskubėk	fine	Clear from the simple verb, which is taught earlier.
-check_later	u57	prefixed: pasnigo	fine	Clear from the simple verb, which is taught earlier.
-check_later	u58	prefixed: paklausė	fine	Translated in the word note of unit 33.
-check_later	u58	prefixed: sustiprink	fine	Clear from the simple verb, which is taught earlier.
-check_later	u59	prefixed: paskubėk	fine	Clear from the simple verb, which is taught earlier.
-check_later	u60	prefixed: ištirpo	fine	Clear from the simple verb, which is taught earlier.
-check_later	u60	prefixed: nuvargę	fine	Clear from the simple verb, which is taught earlier.
-check_later	u60	prefixed: įkrito	fine	Translated in unit 49.
-check_later	u62	prefixed: paklausti	fine	Translated in the word note of unit 33.
-check_later	u65	prefixed: paklaustas	fine	Translated in the word note of unit 33.
-check_later	u66	prefixed: pagros	fine	Clear from the simple verb, which is taught earlier.
-check_later	u66	prefixed: pažinau	fine	Translated in unit 33.
-check_later	u66	prefixed: pažino	fine	Translated in unit 33.
-check_later	u67	prefixed: paklausė	fine	Translated in the word note of unit 33.
-check_later	u68	prefixed: nepasakė	fine	Translated in unit 54.
-check_later	u68	prefixed: paieškos	fine	Translated in the word note of unit 58.
-check_later	u68	prefixed: pasakė	fine	Translated in unit 54.
-check_later	u69	prefixed: paklausk	fine	Translated in the word note of unit 33.
-check_later	u69	prefixed: paklausti	fine	Translated in the word note of unit 33.
-check_later	u69	prefixed: paklausė	fine	Translated in the word note of unit 33.
-check_later	u69	prefixed: supakavo	fine	Clear from the simple verb, which is taught earlier.
-check_later	u70	prefixed: ištroškę	fine	Ištroškęs is a word of this unit.
-check_later	u70	prefixed: nesuvaldė	fine	Translated in unit 51.
-check_later	u70	prefixed: paklausk	fine	Translated in the word note of unit 33.
-check_later	u70	prefixed: paklausė	fine	Translated in the word note of unit 33.
-check_later	u70	prefixed: pasakyk	fine	Translated in unit 54.
-check_later	u71	prefixed: paklausė	fine	Translated in the word note of unit 33.
-check_later	u71	prefixed: pasakė	fine	Translated in unit 54.
-check_later	u72	prefixed: pasakė	fine	Translated in unit 54.
-check_stress	u05	senẽlė disagree: senélė	fine	Dictionaries: senẽlė.
 check_stress	u11	daininiñkė disagree: daininínkė	fine	Dictionaries: daininiñkė.
 check_stress	u13	geriáusias disagree: gẽriausias	fine	Dictionaries: geriáusias.
 check_stress	u13	gerèsnis disagree: gẽresnis	fine	Dictionaries: gerèsnis.
-check_stress	u16	gãli disagree: galì	fine	The 3rd person is gãli; galì is "you can".
 check_stress	u18	turìstė disagree: turístė	fine	Dictionaries: turìstė.
 check_stress	u20	iñdai disagree: ìndai	fine	Dictionaries: iñdai.
 check_stress	u21	praũsėsi retraction expected: stress on pra-	fine	Praustis has no prefix, "pra" is part of the root. Dictionaries: praũsėsi.
@@ -169,50 +20,166 @@ check_stress	u31	baĩgtis disagree: baigtìs	fine	The verb is baĩgtis; baigtìs
 check_stress	u45	mažùtis disagree: mažutis	fine	Dictionaries: mažùtis.
 check_stress	u58	braižýti disagree: bráižyti	fine	One accepted set of forms is braižýti, braĩžo, braĩžė. The other set (bráižyti) also exists.
 check_stress	u72	aprė́pti disagree: aprė̃pti	fine	One accepted set of forms is aprė́pti, aprė́pia. The other set (aprė̃pti) also exists.
-check_units	cp4	UNKNOWN: arba | Mielas Lukai! Rugpjūtį turėsiu atostogas. Su vyru planuojame kelionę p	fine	Translated in unit 13.
-check_units	cp5	UNKNOWN: nebrangi | Miela Ona! Vakar su draugais buvome Trakuose. Išvažiavome prieš pietus	fine	ne- + brangi, known from unit 9.
-check_units	cp5	UNKNOWN: trakai | Trakai	fine	A town, explained below the text.
-check_units	cp5	UNKNOWN: trakuose | Miela Ona! Vakar su draugais buvome Trakuose. Išvažiavome prieš pietus	fine	A town, explained below the text.
-check_units	u05	UNKNOWN: dž | dž	fine	A letter pair, not a word.
-check_units	u05	UNKNOWN: nevedęs | Ne, aš dar nevedęs.	fine	ne- + vedęs, a word of this unit.
-check_units	u05	UNKNOWN: sėdame | Mes sėdime / sėdame namie.	fine	The wrong choice in a test item, on purpose.
-check_units	u06	UNKNOWN: aštunta | aštunta valanda	fine	Part of the table on telling the time.
-check_units	u06	UNKNOWN: kame | kur? kame?	fine	A question word in the table of cases, translated or known there.
-check_units	u07	UNKNOWN: dž | d → dž	fine	A letter pair, not a word.
-check_units	u08	UNKNOWN: mokau | mokau-si	fine	Part of mokau-si in a rule.
-check_units	u08	UNKNOWN: skaitame | Mes skaitome / skaitame.	fine	The wrong choice in an exercise, on purpose.
-check_units	u09	UNKNOWN: dž | dž	fine	A letter pair, not a word.
-check_units	u10	UNKNOWN: dž | dž	fine	A letter pair, not a word.
-check_units	u11	UNKNOWN: dž | dž	fine	A letter pair, not a word.
-check_units	u11	UNKNOWN: patiko | man patiko	fine	"Man patiko" is taught as a phrase in unit 11.
-check_units	u13	UNKNOWN: arba | Tada žiūrėk ant fotelio. Arba ant lovos.	fine	Translated in unit 13.
-check_units	u13	UNKNOWN: dž | dž	fine	A letter pair, not a word.
-check_units	u13	UNKNOWN: jų | jų	fine	Translated in unit 13.
-check_units	u13	UNKNOWN: na | Na gerai. Koks namas geriausias?	fine	Translated in the note below the dialogue.
-check_units	u13	UNKNOWN: naujausias | naujesnis, naujausias	fine	The superlative of naujas, asked for in the exercise.
-check_units	u13	UNKNOWN: nepatogi | Gerai. Koridorius siauras, didelė lempa čia nepatogi.	fine	ne- + patogi, a word of this unit.
-check_units	u14	UNKNOWN: arba | Lukas serga. Vakar jis buvo miške ir žaidė futbolą, buvo šalta. Šiandi	fine	Translated in unit 13.
-check_units	u14	UNKNOWN: jų | Taip, jiems reikia šampūno. Jų plaukai gražūs!	fine	Translated in unit 13.
-check_units	u14	UNKNOWN: kam | Kam reikia rankšluosčio? – Man! Rankšluostis yra ant kėdės, muilas ir 	fine	The question word of this unit's grammar, translated there.
-check_units	u14	UNKNOWN: tai | Tai peršalimas. Jums reikia gulėti ir gerti daug arbatos. Čia receptas	fine	Translated in the note below the dialogue.
-check_units	u15	UNKNOWN: arba | Lietuvoje yra keturi metų laikai. Pavasaris yra kovas, balandis ir geg	fine	Translated in unit 13.
-check_units	u15	UNKNOWN: dž | dž	fine	A letter pair, not a word.
-check_units	u15	UNKNOWN: kokį | kokį? kokią?	fine	Translated right beside it.
-check_units	u16	UNKNOWN: arba | Metų laikai: pavasaris, vasara, ruduo ir žiema. Mėnesiai: sausis, vasa	fine	Translated in unit 13.
-check_units	u16	UNKNOWN: sveikatos | Taip. Linkime sveikatos ir daug švenčių.	fine	Explained in the grammar of this unit: linkiu + genitive.
-check_units	u17	UNKNOWN: arba | Taip, beveik kiekvieną dieną skambinu pusseserei arba pusbroliui.	fine	Translated in unit 13.
-check_units	u17	UNKNOWN: oi | Oi, atsiprašau! Skambinu uošviui.	fine	An exclamation.
-check_units	u18	UNKNOWN: jų | Vilnius yra Lietuvos sostinė. Šiandien turistai apžiūri miestą. Jų gid	fine	Translated in unit 13.
-check_units	u18	UNKNOWN: kame | kur? kame?	fine	A question word in the table of cases, translated or known there.
-check_units	u18	UNKNOWN: kelinta | kelintas? kelinta?	fine	Translated right beside it.
-check_units	u18	UNKNOWN: kelintas | kelintas? kelinta?	fine	Translated right beside it.
-check_units	u18	UNKNOWN: kuriame | kuriame aukšte?	fine	Translated right beside it.
-check_units	u18	UNKNOWN: patiko | Kieno istorija įdomi? – Gidės istorija. Ekskursija man patiko.	fine	"Man patiko" is taught as a phrase in unit 11.
-check_units	u19	UNKNOWN: at | at-	fine	A prefix in a rule.
-check_units	u19	UNKNOWN: atsiprašome | Atsiprašome, vėluojame! Greitkelyje kamštis.	fine	The "we" form of atsiprašau from unit 1.
-check_units	u19	UNKNOWN: nu | nu-	fine	A prefix in a rule.
-check_units	u19	UNKNOWN: par | par-	fine	A prefix in a rule.
-check_units	u19	UNKNOWN: pri | pri-	fine	A prefix in a rule.
-check_units	u20	UNKNOWN: par | iš-, į-, par-, per-	fine	A prefix in a rule.
+check_words	cp10	prefixed: pastatytas	fine	Clear from the simple verb, which is taught earlier.
+check_words	cp11	prefixed: išsiuntė	fine	Clear from the simple verb, which is taught earlier.
+check_words	cp11	prefixed: pasakė	fine	Translated in the word note of unit 33.
+check_words	cp12	? ilgaausis ['m.sg.nom', 'sg.nom'] | ilgaausis	fine	Translated in unit 47.
+check_words	cp14	prefixed: paklausė	fine	Translated in the word note of unit 33.
+check_words	cp15	prefixed: pasiūlė	fine	Clear from the simple verb, which is taught earlier.
+check_words	cp17	prefixed: pažinau	fine	Translated in unit 33.
+check_words	cp18	prefixed: paklausė	fine	Translated in the word note of unit 33.
+check_words	cp9	prefixed: užrašyti	fine	Clear from the simple verb, which is taught earlier.
+check_words	u05	? dž [] | dž	fine	The letter pair dž in the pronunciation or spelling section.
+check_words	u05	? sėdame ['pres.1pl'] | Mes sėdime / sėdame namie.	fine	The wrong choice of an exercise, wrong on purpose.
+check_words	u07	? dž [] | d → dž	fine	The letter pair dž in the pronunciation or spelling section.
+check_words	u08	? mokau ['pres.1sg'] | mokau-si	fine	Part of mokau-si, shown with a hyphen.
+check_words	u08	? skaitame [] | Mes skaitome / skaitame.	fine	The wrong choice of an exercise, wrong on purpose.
+check_words	u09	? dž [] | dž	fine	The letter pair dž in the pronunciation or spelling section.
+check_words	u10	? dž [] | dž	fine	The letter pair dž in the pronunciation or spelling section.
+check_words	u11	? dž [] | dž	fine	The letter pair dž in the pronunciation or spelling section.
+check_words	u13	? dž [] | dž	fine	The letter pair dž in the pronunciation or spelling section.
+check_words	u15	? dž [] | dž	fine	The letter pair dž in the pronunciation or spelling section.
+check_words	u16	? būs [] | Jis bus / būs užimtas.	fine	The wrong choice of an exercise, wrong on purpose.
+check_words	u16	? sveikatos ['pl.nom', 'pl.voc', 'sg.gen'] | Taip. Linkime sveikatos ir daug švenčių.	fine	Linkiu with the genitive, taught as a phrase.
+check_words	u16	already taught: gal 10	fine	Unit 10 teaches the phrase gal galėtumėte, this unit the word gal.
+check_words	u16	few: būtinai 4	fine	Used less often than the rule asks; comes back in later units.
+check_words	u18	already taught: aukštas 7	fine	Two words: áukštas (high) in unit 7, aũkštas (floor) here.
+check_words	u19	? at [] | at-	fine	A verb prefix in a list of prefixes.
+check_words	u19	? nu [] | nu-	fine	A verb prefix in a list of prefixes.
+check_words	u19	? par [] | par-	fine	A verb prefix in a list of prefixes.
+check_words	u19	? pri [] | pri-	fine	A verb prefix in a list of prefixes.
+check_words	u20	? par [] | iš-, į-, par-, per-	fine	A verb prefix in a list of prefixes.
+check_words	u21	? nesiatkelia [] | Jis neatsikelia / nesiatkelia laiku.	fine	The wrong choice in a test item, on purpose.
+check_words	u25	no stress mark: nebe-	fine	A prefix, it has no stress of its own.
+check_words	u26	? kuriam ['m.sg.dat'] | kiek laiko? kuriam laikui?	fine	Translated right beside it.
+check_words	u26	not recycled: nebe-	fine	The prefix is not repeated in unit 26 but comes back in later units.
+check_words	u27	already taught: kol 22	fine	Unit 22 has kol kas "for now", unit 27 has kol "while". Different words.
+check_words	u33	no stress mark: tebe-	fine	A prefix, it has no stress of its own.
+check_words	u33	prefixed: pavalgyti	fine	Clear from the simple verb, which is taught earlier.
+check_words	u33	prefixed: suskambėjo	fine	Clear from the simple verb, which is taught earlier.
+check_words	u34	? geruolis ['sg.nom'] | gudrus → gudruolis, geras → geruolis	fine	An example of the suffix, the base word is beside it.
+check_words	u34	? ūsuotas ['comp.m.sg.voc', 'comp.pron.m.sg.voc', 'f.pl.acc'] | barzda → barzdotas, ūsai → ūsuotas	fine	An example of the suffix, the base word is beside it.
+check_words	u34	prefixed: pasakyti	fine	Translated in the word note of unit 33.
+check_words	u34	prefixed: pasakė	fine	Translated in the word note of unit 33.
+check_words	u35	? ei [] | ei-ti → eidamas	fine	The stem of ei-ti in a rule.
+check_words	u35	prefixed: pakartokite	fine	Clear from the simple verb, which is taught earlier.
+check_words	u35	prefixed: pasakė	fine	Translated in the word note of unit 33.
+check_words	u36	prefixed: nuplauk	fine	Clear from the simple verb, which is taught earlier.
+check_words	u36	prefixed: pasakė	fine	Translated in the word note of unit 33.
+check_words	u36	prefixed: perdažytos	fine	Clear from the simple verb, which is taught earlier.
+check_words	u36	prefixed: sutaiso	fine	Clear from the simple verb, which is taught earlier.
+check_words	u36	prefixed: sutaisyta	fine	Clear from the simple verb, which is taught earlier.
+check_words	u36	prefixed: sutaisytas	fine	Clear from the simple verb, which is taught earlier.
+check_words	u36	prefixed: sutaisė	fine	Clear from the simple verb, which is taught earlier.
+check_words	u37	? pa [] | pa-	fine	The prefix pa- in a rule.
+check_words	u37	prefixed: paklausė	fine	Translated in the word note of unit 33.
+check_words	u37	prefixed: pasakyk	fine	Translated in the word note of unit 33.
+check_words	u37	prefixed: pasakė	fine	Translated in the word note of unit 33.
+check_words	u38	prefixed: pasakyta	fine	Translated in the word note of unit 33.
+check_words	u39	prefixed: pastatytas	fine	Clear from the simple verb, which is taught earlier.
+check_words	u40	prefixed: paklausė	fine	Translated in the word note of unit 33.
+check_words	u40	prefixed: pasakė	fine	Translated in the word note of unit 33.
+check_words	u41	prefixed: paklauskime	fine	Translated in the word note of unit 33.
+check_words	u41	prefixed: paprašė	fine	Clear from the simple verb, which is taught earlier.
+check_words	u41	prefixed: pasakė	fine	Translated in the word note of unit 33.
+check_words	u41	prefixed: paskolino	fine	Clear from the simple verb, which is taught earlier.
+check_words	u42	prefixed: paklausk	fine	Translated in the word note of unit 33.
+check_words	u42	prefixed: paprašyk	fine	Clear from the simple verb, which is taught earlier.
+check_words	u43	prefixed: nepamenu	fine	Translated in the word note of this unit.
+check_words	u43	prefixed: pabandyti	fine	Clear from the simple verb, which is taught earlier.
+check_words	u43	prefixed: pasiūlė	fine	Clear from the simple verb, which is taught earlier.
+check_words	u43	prefixed: uždrausta	fine	Translated in unit 39.
+check_words	u43	prefixed: užrašyk	fine	Clear from the simple verb, which is taught earlier.
+check_words	u44	prefixed: paklausk	fine	Translated in the word note of unit 33.
+check_words	u44	prefixed: paklausyk	fine	Clear from the simple verb, which is taught earlier.
+check_words	u44	prefixed: paprašyk	fine	Clear from the simple verb, which is taught earlier.
+check_words	u44	prefixed: pasakyk	fine	Translated in the word note of unit 33.
+check_words	u44	prefixed: pasakė	fine	Translated in the word note of unit 33.
+check_words	u45	prefixed: paduok	fine	Clear from the simple verb, which is taught earlier.
+check_words	u45	prefixed: pamaišyk	fine	Clear from the simple verb, which is taught earlier.
+check_words	u45	prefixed: paprašiau	fine	Clear from the simple verb, which is taught earlier.
+check_words	u45	prefixed: pasakyk	fine	Translated in the word note of unit 33.
+check_words	u45	prefixed: pasūdykite	fine	Clear from the simple verb, which is taught earlier.
+check_words	u45	prefixed: sudėkite	fine	Clear from the simple verb, which is taught earlier.
+check_words	u45	prefixed: sukapokite	fine	Clear from the simple verb, which is taught earlier.
+check_words	u45	prefixed: sutarkuokite	fine	Clear from the simple verb, which is taught earlier.
+check_words	u48	already taught: vis 46	fine	Unit 46 has vis dėlto and vis tiek. Vis in unit 48 is a different use.
+check_words	u48	prefixed: išsiuntė	fine	Clear from the simple verb, which is taught earlier.
+check_words	u48	prefixed: pabėga	fine	Clear from the simple verb, which is taught earlier.
+check_words	u48	prefixed: paklaus	fine	Translated in the word note of unit 33.
+check_words	u48	prefixed: paklausė	fine	Translated in the word note of unit 33.
+check_words	u48	prefixed: pasakiau	fine	Translated in the word note of unit 33.
+check_words	u48	prefixed: pasakyk	fine	Translated in the word note of unit 33.
+check_words	u48	prefixed: pasakyčiau	fine	Translated in the word note of unit 33.
+check_words	u48	prefixed: pasakęs	fine	Translated in the word note of unit 33.
+check_words	u48	prefixed: paėmiau	fine	Translated in unit 38.
+check_words	u48	prefixed: įlipau	fine	Clear from the simple verb, which is taught earlier.
+check_words	u49	prefixed: paklausei	fine	Translated in the word note of unit 33.
+check_words	u49	prefixed: paklausiau	fine	Translated in the word note of unit 33.
+check_words	u49	prefixed: paklausė	fine	Translated in the word note of unit 33.
+check_words	u49	prefixed: pardavė	fine	Translated in unit 37.
+check_words	u49	prefixed: pasakei	fine	Translated in the word note of unit 33.
+check_words	u49	prefixed: pasakyti	fine	Translated in the word note of unit 33.
+check_words	u49	prefixed: pasakė	fine	Translated in the word note of unit 33.
+check_words	u49	prefixed: pasiūlė	fine	Clear from the simple verb, which is taught earlier.
+check_words	u50	prefixed: paklausta	fine	Translated in the word note of unit 33.
+check_words	u50	prefixed: parduodama	fine	Translated in unit 37.
+check_words	u50	prefixed: parduota	fine	Translated in unit 37.
+check_words	u50	prefixed: pasakyti	fine	Translated in the word note of unit 33.
+check_words	u50	prefixed: pasakė	fine	Translated in the word note of unit 33.
+check_words	u51	prefixed: išsiųstas	fine	Clear from the simple verb, which is taught earlier.
+check_words	u51	prefixed: išsiųsti	fine	Clear from the simple verb, which is taught earlier.
+check_words	u51	prefixed: neišsiuntė	fine	Clear from the simple verb, which is taught earlier.
+check_words	u51	prefixed: paklausė	fine	Translated in the word note of unit 33.
+check_words	u51	prefixed: parduotas	fine	Translated in unit 37.
+check_words	u51	prefixed: pasakytas	fine	Translated in the word note of unit 33.
+check_words	u51	prefixed: pasakė	fine	Translated in the word note of unit 33.
+check_words	u52	prefixed: apaugę	fine	Clear from the simple verb, which is taught earlier.
+check_words	u52	prefixed: pasakė	fine	Translated in the word note of unit 33.
+check_words	u52	prefixed: pasiūlė	fine	Clear from the simple verb, which is taught earlier.
+check_words	u53	prefixed: nubėgo	fine	Clear from the simple verb, which is taught earlier.
+check_words	u53	prefixed: paklausė	fine	Translated in the word note of unit 33.
+check_words	u53	prefixed: pasakė	fine	Translated in the word note of unit 33.
+check_words	u54	prefixed: paklausė	fine	Translated in the word note of unit 33.
+check_words	u55	prefixed: paklausk	fine	Translated in the word note of unit 33.
+check_words	u55	prefixed: sužaidė	fine	Clear from the simple verb, which is taught earlier.
+check_words	u56	prefixed: padėkos	fine	Clear from the simple verb, which is taught earlier.
+check_words	u56	prefixed: pagroti	fine	Clear from the simple verb, which is taught earlier.
+check_words	u56	prefixed: paklausė	fine	Translated in the word note of unit 33.
+check_words	u56	prefixed: pasiūlė	fine	Clear from the simple verb, which is taught earlier.
+check_words	u56	prefixed: paskubėk	fine	Clear from the simple verb, which is taught earlier.
+check_words	u56	prefixed: paskubėkime	fine	Clear from the simple verb, which is taught earlier.
+check_words	u57	prefixed: išplaukė	fine	Translated in unit 37.
+check_words	u57	prefixed: ištirpo	fine	Clear from the simple verb, which is taught earlier.
+check_words	u57	prefixed: ištirpsta	fine	Clear from the simple verb, which is taught earlier.
+check_words	u57	prefixed: paklausė	fine	Translated in the word note of unit 33.
+check_words	u57	prefixed: paskubėk	fine	Clear from the simple verb, which is taught earlier.
+check_words	u57	prefixed: pasnigo	fine	Clear from the simple verb, which is taught earlier.
+check_words	u58	prefixed: paklausė	fine	Translated in the word note of unit 33.
+check_words	u58	prefixed: sustiprink	fine	Clear from the simple verb, which is taught earlier.
+check_words	u59	prefixed: paskubėk	fine	Clear from the simple verb, which is taught earlier.
+check_words	u60	prefixed: ištirpo	fine	Clear from the simple verb, which is taught earlier.
+check_words	u60	prefixed: nuvargę	fine	Clear from the simple verb, which is taught earlier.
+check_words	u60	prefixed: įkrito	fine	Translated in unit 49.
+check_words	u62	prefixed: paklausti	fine	Translated in the word note of unit 33.
+check_words	u65	prefixed: paklaustas	fine	Translated in the word note of unit 33.
+check_words	u66	prefixed: pagros	fine	Clear from the simple verb, which is taught earlier.
+check_words	u66	prefixed: pažinau	fine	Translated in unit 33.
+check_words	u66	prefixed: pažino	fine	Translated in unit 33.
+check_words	u67	prefixed: paklausė	fine	Translated in the word note of unit 33.
+check_words	u68	prefixed: nepasakė	fine	Translated in unit 54.
+check_words	u68	prefixed: paieškos	fine	Translated in the word note of unit 58.
+check_words	u68	prefixed: pasakė	fine	Translated in unit 54.
+check_words	u69	prefixed: paklausk	fine	Translated in the word note of unit 33.
+check_words	u69	prefixed: paklausti	fine	Translated in the word note of unit 33.
+check_words	u69	prefixed: paklausė	fine	Translated in the word note of unit 33.
+check_words	u69	prefixed: supakavo	fine	Clear from the simple verb, which is taught earlier.
+check_words	u70	prefixed: ištroškę	fine	Ištroškęs is a word of this unit.
+check_words	u70	prefixed: nesuvaldė	fine	Translated in unit 51.
+check_words	u70	prefixed: paklausk	fine	Translated in the word note of unit 33.
+check_words	u70	prefixed: paklausė	fine	Translated in the word note of unit 33.
+check_words	u70	prefixed: pasakyk	fine	Translated in unit 54.
+check_words	u71	prefixed: paklausė	fine	Translated in the word note of unit 33.
+check_words	u71	prefixed: pasakė	fine	Translated in unit 54.
+check_words	u72	prefixed: pasakė	fine	Translated in unit 54.
 course_format	u70	warning: a question with Ar ends with a full stop	fine	"Ar tik" is the wrong choice in this exercise, so the full stop is right.
-check_answers	u22	test 4 order other words Water comes out of it: **čiaupas / kištukinis lizdas / spyna** => čiaupas	fine	The key is right. The checker takes the choice with a two-word option for a word order task.

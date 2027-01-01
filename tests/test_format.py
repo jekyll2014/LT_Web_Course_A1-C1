@@ -1,7 +1,7 @@
-"""python -m pytest tools/test_course_format.py    every rule of course_format.validate finds its mistake in a real unit"""
+"""python -m pytest tests/test_format.py    every rule of course_format.validate finds its mistake in a real unit"""
 import pathlib, sys
 import pytest
-sys.path.insert(0, str(pathlib.Path(__file__).parent))
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / 'tools'))
 import course_format as f
 from build import BASE, ed
 

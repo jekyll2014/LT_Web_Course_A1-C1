@@ -38,11 +38,11 @@ def main():
             if a and len(a)!=len(b):say(tag,'COUNT',no,len(a),len(b),key.get(str(no),'')[:90]);continue
             for j in a:
                 if j not in b:continue
-                q,s=B(a[j]),B(b[j])
+                q,s=B(a[j]) or a[j]*(i==14),B(b[j])   # a sentence with a mistake is printed without bold; the mistake can be a comma
                 if i==4 and s and s not in q:say(tag,'ODD',j,q,'=>',s)
                 if i==6 and s and '/' in q and not set(W(s))<=set(W(q)):say(tag,'CHOICE',j,q,'=>',s)
                 if i==12 and W(q)!=W(s.split('(')[0]):say(tag,'ORDER',j,q,'=>',s)
-                if i==14 and W(q)==W(s) and re.sub(r'\W','',q)==re.sub(r'\W','',s):say(tag,'NO MISTAKE',j,q,'=>',s)
+                if i==14 and W(q)==W(s) and q.strip(' .')==s.strip(' .'):say(tag,'NO MISTAKE',j,q,'=>',s)
     for f in sorted(glob.glob(str(R/'*/*/cp*.md'))):
         p=pathlib.Path(f)
         if p.parent.name not in('en','ru'):continue

@@ -18,7 +18,6 @@ u03	22	padavė́jas	padavė́ja	head	none
 u03	23	kirpė́jas	kirpė́ja	head	none	
 u03	24	programúotojas	programúotoja	head	none	
 u03	25	inžiniẽrius	inžiniẽrė	head	none	
-u05	22	senẽlė	senẽlė	head	disagree	senélė
 u05	35	kienõ?	kienõ?	head	lemma missing	
 u05	43	mẽtai	mẽtų	head	lemma missing	
 u05	44	kíek?	kíek?	head	lemma missing	
@@ -26,6 +25,9 @@ u05	45	mán	táu	f.sg.nom	none
 u05	46	jám	jái	f.sg.nom	none	
 u05	49	neturė́ti	neturė́ti	head	lemma missing	
 u05	49	neturė́ti	netùri	pres.3	lemma missing	
+u05	50	mylė́ti	mýli	pres.3	uncertain	mýli
+u05	51	sėdė́ti	sė́di	pres.3	uncertain	sė́di
+u05	52	stovė́ti	stóvi	pres.3	uncertain	stóvi
 u05	54	žiūrė́ti	žiū̃ri	pres.3	uncertain	žiūrì
 u06	31	kadà?	kadà?	head	lemma missing	
 u06	45	pusryčiáuti	pusryčiáuja	pres.3	none	
@@ -39,6 +41,7 @@ u06	52	mókausi	mókaisi	head	lemma missing
 u06	52	mókausi	mókosi	head	lemma missing	
 u07	42	sẽnas	senà	head	lemma missing	
 u07	53	báltas	baltà	f.sg.nom	none	
+u07	54	júodas	juodà	f.sg.nom	uncertain	juodà
 u07	59	dvì	kẽturios	f.sg.nom	none	
 u07	59	dvì	peñkios	f.sg.nom	none	
 u07	59	dvì	šẽšios	f.sg.nom	none	
@@ -47,6 +50,7 @@ u07	59	dvì	aštuõnios	f.sg.nom	none
 u07	59	dvì	devýnios	f.sg.nom	none	
 u07	60	kokiẽ	kokiẽ	head	lemma missing	
 u07	60	kokiẽ	kókios	head	lemma missing	
+u08	43	matýti	mãto	pres.3	uncertain	mãto
 u08	45	skaitýti	skaĩto	pres.3	uncertain	skaĩto
 u08	47	pir̃kti	per̃ka	pres.3	none	
 u08	58	šviẽžias	šviežià	f.sg.nom	uncertain	šviežià
@@ -59,12 +63,17 @@ u10	41	grynaĩsiais	grynaĩsiais	head	lemma missing
 u10	49	norė́čiau	norė́čiau	head	lemma missing	
 u10	56	sūrùs	sūrì	f.sg.nom	uncertain	sūrì
 u10	57	rūgštùs	rūgštì	f.sg.nom	uncertain	rūgštì
+u10	58	kartùs	kartì	f.sg.nom	uncertain	kartì
+u10	61	álkanas	álkana	f.sg.nom	uncertain	álkana
+u11	13	norė́ti	nóri	pres.3	uncertain	nóri
+u11	13	norė́ti	norė́jo	past.3	uncertain	norė́jo
 u11	20	keliáuti	keliáuja	pres.3	none	
 u11	20	keliáuti	keliãvo	past.3	none	
 u11	23	klausýti	klaũso	pres.3	uncertain	klaũso
 u11	23	klausýti	klaũsė	past.3	uncertain	klaũsė
 u11	25	susitìkti	susitiñka	pres.3	uncertain	susitiñka
 u11	25	susitìkti	susitìko	past.3	uncertain	susitìko
+u11	26	lankýti	lañko	pres.3	uncertain	lañko
 u11	27	tvarkýti	tvar̃ko	pres.3	uncertain	tvar̃ko
 u11	28	bėgióti	bėgiója	pres.3	uncertain	bėgiója
 u11	58	pavar̃gęs	pavar̃gusi	head	lemma missing	
@@ -81,12 +90,12 @@ u12	42	sustóti	sustója	pres.3	uncertain	sustója
 u12	42	sustóti	sustójo	past.3	uncertain	sustójo
 u12	44	kláusti	kláusė	past.3	uncertain	kláusė
 u12	46	išlìpti	išlìpa	pres.3	none	
+u12	47	rūkýti	rū̃ko	pres.3	uncertain	rū̃ko
 u12	59	atidarýta	atidarýta	head	lemma missing	
 u12	60	uždarýta	uždarýta	head	lemma missing	
 u12	61	draũdžiama	draũdžiama	head	lemma missing	
 u12	62	dė̃mesio!	dė̃mesio!	head	lemma missing	
 u13	54	gerèsnis	gerèsnis	head	disagree	gẽresnis
-u13	54	gerèsnis	gerèsnė	head	lemma missing	
 u13	55	geriáusias	geriáusias	head	disagree	gẽriausias
 u13	55	geriáusias	geriáusia	head	lemma missing	
 u13	56	didèsnis	didèsnė	head	lemma missing	
@@ -108,7 +117,10 @@ u15	38	lýti	lìjo	past.3	none
 u15	39	snìgti	snìgo	past.3	uncertain	snìgo
 u15	51	bãtas	bãtai	head	lemma missing	
 u15	58	vėsùs	vėsì	f.sg.nom	none	
-u16	44	galė́ti	gãli	pres.3	disagree	galì
+u16	40	švę̃sti	šveñtė	past.3	none	
+u16	44	galė́ti	gãli	pres.3	uncertain	galì
+u16	44	galė́ti	galė́jo	past.3	uncertain	galė́jo
+u16	49	sakýti	sãkė	past.3	uncertain	sãkė
 u17	11	gimináitis	gimináitė	pres.3	lemma missing	
 u17	14	anū̃kas	anū̃kė	head	none	
 u17	15	úošvis	úošvė	head	none	
@@ -125,7 +137,7 @@ u17	42	priklausýti	priklaũso	pres.3	uncertain	priklaũso
 u17	42	priklausýti	priklaũsė	past.3	uncertain	priklaũsė
 u17	46	bendráuti	bendráuja	pres.3	uncertain	bendráuja
 u17	46	bendráuti	bendrãvo	past.3	uncertain	bendrãvo
-u17	50	protìngas	protìnga	f.sg.nom	none	
+u17	50	protìngas	protìnga	f.sg.nom	uncertain	protìnga
 u17	55	darbštùs	darbštì	f.sg.nom	uncertain	darbštì
 u17	56	kiekvíenas	kiekvienà	f.sg.nom	none	
 u17	57	kìtas	kità	f.sg.nom	none	
@@ -137,6 +149,7 @@ u18	51	statýti	stãto	pres.3	uncertain	stãto
 u18	52	apžiūrė́ti	apžiū̃ri	pres.3	uncertain	apžiū̃ri
 u18	53	váikščioti	váikščioja	pres.3	uncertain	váikščioja
 u18	53	váikščioti	váikščiojo	past.3	uncertain	váikščiojo
+u18	54	ràsti	rãdo	past.3	uncertain	rãdo
 u18	55	lìpti	lìpa	pres.3	none	
 u18	55	lìpti	lìpo	past.3	none	
 u18	59	nuostabùs	nuostabì	f.sg.nom	uncertain	nuostabì
@@ -160,6 +173,7 @@ u19	23	privažiúoti	privažiúoja	pres.3	uncertain	privažiúoja
 u19	23	privažiúoti	privažiãvo	past.3	none	
 u19	34	keleĩvis	keleĩvė	head	none	
 u19	35	kontroliẽrius	kontroliẽrė	head	none	
+u19	62	greĩtas	greità	f.sg.nom	uncertain	greità
 u20	12	išvìrti	ìšvirė	past.3	none	
 u20	13	kèpti	kẽpa	pres.3	none	
 u20	13	kèpti	kẽpė	past.3	none	
@@ -167,6 +181,7 @@ u20	14	iškèpti	ìškepa	pres.3	none
 u20	14	iškèpti	ìškepė	past.3	none	
 u20	15	pjáustyti	pjáustė	past.3	uncertain	pjáustė
 u20	16	supjáustyti	supjáustė	past.3	uncertain	supjáustė
+u20	17	maišýti	maĩšo	pres.3	uncertain	maĩšo
 u20	25	padarýti	pãdaro	pres.3	uncertain	pãdaro
 u20	25	padarýti	padãrė	past.3	uncertain	padãrė
 u20	26	pagamìnti	pagamìna	pres.3	uncertain	pagamìna
@@ -176,7 +191,7 @@ u20	28	išpláuti	išplóvė	past.3	none
 u20	36	iñdas	iñdai	head	disagree	ìndai
 u20	47	príeskoniai	príeskoniai	head	lemma missing	
 u20	64	sótus	sóti	f.sg.nom	uncertain	sóti
-u20	65	sultìngas	sultìnga	f.sg.nom	none	
+u20	65	sultìngas	sultìnga	f.sg.nom	uncertain	sultìnga
 u21	11	atsikélti	atsìkelia	pres.3	uncertain	atsìkelia
 u21	11	atsikélti	atsikė́lė	past.3	uncertain	atsikė́lė
 u21	13	praũstis	praũsiasi	pres.3	none	
@@ -198,6 +213,7 @@ u21	19	skùstis	skùtosi	past.3	lemma missing
 u21	20	dažýtis	dãžosi	pres.3	none	
 u21	20	dažýtis	dãžėsi	past.3	none	
 u21	21	skubė́ti	skùba	pres.3	uncertain	skùba
+u21	21	skubė́ti	skubė́jo	past.3	uncertain	skubė́jo
 u21	26	kalbė́tis	kalbė́tis	head	none	
 u21	28	sė́stis	sė́stis	head	none	
 u21	28	sė́stis	sė́dasi	pres.3	none	
@@ -213,6 +229,7 @@ u21	34	atsigul̃ti	atsìgulė	past.3	none
 u21	35	užmìgti	užmiẽga	pres.3	none	
 u21	39	lýginti	lýgina	pres.3	uncertain	lýgina
 u21	39	lýginti	lýgino	past.3	uncertain	lýgino
+u21	40	valýti	vãlo	pres.3	uncertain	vãlo
 u21	41	šlúostyti	šluõstė	past.3	uncertain	šluõstė
 u22	11	išnúomoti	išnúomojo	past.3	uncertain	išnúomojo
 u22	12	išsinúomoti	išsinúomoja	pres.3	uncertain	išsinúomoja
@@ -235,6 +252,7 @@ u23	13	sugèsti	sugeñda	pres.3	uncertain	sugeñda
 u23	13	sugèsti	sugẽdo	past.3	uncertain	sugẽdo
 u23	16	kir̃pti	ker̃pa	pres.3	uncertain	ker̃pa
 u23	16	kir̃pti	kir̃po	past.3	uncertain	kir̃po
+u23	18	siū́lyti	siū́lo	pres.3	uncertain	siū́lo
 u23	20	užsirašýti	užsirãšo	pres.3	uncertain	užsirãšo
 u23	20	užsirašýti	užsirãšė	past.3	uncertain	užsirãšė
 u23	21	kreĩptis	kreĩptis	head	disagree	kreiptìs
@@ -260,7 +278,7 @@ u24	17	pasiĩmti	pasìima	pres.3	uncertain	pasìima
 u24	17	pasiĩmti	pasìėmė	past.3	uncertain	pasìėmė
 u24	18	pristatýti	pristãto	pres.3	uncertain	pristãto
 u24	18	pristatýti	pristãtė	past.3	uncertain	pristãtė
-u24	61	dryžúotas	dryžúota	f.sg.nom	none	
+u24	61	dryžúotas	dryžúota	f.sg.nom	uncertain	dryžúota
 u24	64	tóks	tokià	f.sg.nom	none	
 u25	11	susir̃gti	susir̃go	past.3	uncertain	susir̃go
 u25	16	čiáudėti	čiáudi	pres.3	none	
@@ -273,6 +291,7 @@ u25	67	nebe-	nebe-	head	no mark
 u25	69	rečiaũ	rečiaũ	head	lemma missing	
 u26	15	tàpti	tãpo	past.3	none	
 u26	17	supràsti	suprãto	past.3	uncertain	suprãto
+u26	18	manýti	mãnė	past.3	uncertain	mãnė
 u26	20	vadováuti	vadovãvo	past.3	uncertain	vadovãvo
 u26	21	pavadúoti	pavadãvo	past.3	uncertain	pavadãvo
 u26	26	darbdavỹs	darbdavė̃	head	none	
@@ -284,11 +303,14 @@ u26	33	téisininkas	téisininkė	head	none
 u26	34	ū́kininkas	ū́kininkė	head	none	
 u26	44	vir̃švalandis	vir̃švalandis	head	lemma missing	
 u26	59	punktualùs	punktualì	f.sg.nom	uncertain	punktualì
-u26	60	nuotolìnis	nuotolìnė	f.sg.nom	none	
+u26	60	nuotolìnis	nuotolìnė	f.sg.nom	uncertain	nuotolìnė
 u26	61	naktìnis	naktìnė	f.sg.nom	none	
 u26	66	pàts	patì	f.sg.nom	none	
 u26	68	màžiau	màžiau	head	lemma missing	
+u27	14	išmókti	išmóko	past.3	uncertain	išmóko
 u27	16	lankstýti	lañksto	pres.3	uncertain	lañksto
+u27	21	bijóti	bìjo	pres.3	uncertain	bìjo
+u27	25	laikýti	laĩko	pres.3	uncertain	laĩko
 u27	30	mokinỹs	mokinė̃	head	none	
 u27	65	anksčiaũ	anksčiaũ	head	lemma missing	
 u28	11	pranèšti	pràneša	pres.3	uncertain	pràneša
@@ -304,6 +326,7 @@ u28	19	pamèsti	pàmetė	past.3	uncertain	pàmetė
 u28	22	pérduoti	pérduoda	pres.3	uncertain	pérduoda
 u28	36	tarnáutojas	tarnáutoja	head	lemma missing	
 u28	52	polìcininkas	polìcininkė	head	none	
+u29	12	žydė́ti	žýdi	pres.3	uncertain	žýdi
 u29	13	sáugoti	sáugo	pres.3	none	
 u29	16	šálti	šą̃la	pres.3	none	
 u29	16	šálti	šãlo	past.3	none	
@@ -316,6 +339,8 @@ u30	11	laimė́ti	laĩmi	pres.3	uncertain	laĩmi
 u30	14	slidinė́ti	slidinė́ja	pres.3	uncertain	slidinė́ja
 u30	14	slidinė́ti	slidinė́jo	past.3	uncertain	slidinė́jo
 u30	18	plóti	plója	pres.3	uncertain	plója
+u30	19	stebė́ti	stebė́jo	past.3	uncertain	stebė́jo
+u30	23	naršýti	nar̃šo	pres.3	uncertain	nar̃šo
 u30	23	naršýti	nar̃šė	past.3	uncertain	nar̃šė
 u30	25	nusipir̃kti	nusìperka	pres.3	none	
 u30	25	nusipir̃kti	nusipir̃ko	past.3	uncertain	nusipir̃ko
@@ -347,7 +372,7 @@ u31	24	baĩgtis	baĩgiasi	pres.3	lemma missing
 u31	24	baĩgtis	baĩgėsi	past.3	lemma missing	
 u31	30	administrãtorius	administrãtorė	head	none	
 u31	45	užsieniẽtis	užsieniẽtė	pres.3	lemma missing	
-u31	60	tarptautìnis	tarptautìnė	f.sg.nom	none	
+u31	60	tarptautìnis	tarptautìnė	f.sg.nom	uncertain	tarptautìnė
 u31	63	vìsas	vìsa	f.sg.nom	none	
 u31	64	tólimas	tolimà	f.sg.nom	none	
 u31	67	kurìs	kurì	f.sg.nom	none	
@@ -442,7 +467,7 @@ u35	66	aukštaĩtis	aukštaĩtė	pres.3	lemma missing
 u35	67	dzū̃kas	dzū̃kė	head	none	
 u35	69	dvikal̃bis	dvikal̃bė	f.sg.nom	none	
 u35	71	sklandùs	sklandì	f.sg.nom	uncertain	sklandì
-u35	72	tar̃miškas	tar̃miška	f.sg.nom	none	
+u35	72	tar̃miškas	tar̃miška	f.sg.nom	uncertain	tar̃miška
 u35	73	báltiškas	báltiška	f.sg.nom	none	
 u36	11	grę̃žti	grę̃žė	past.3	uncertain	grę̃žė
 u36	12	įkálti	į̃kala	pres.3	none	
@@ -463,7 +488,7 @@ u36	25	ìlginti	ìlgino	past.3	none
 u36	27	grãžinti	grãžino	past.3	uncertain	grãžino
 u36	30	paklóti	paklójo	past.3	uncertain	paklójo
 u36	65	mūrìnis	mūrìnė	f.sg.nom	none	
-u36	67	atsargìnis	atsargìnė	f.sg.nom	none	
+u36	67	atsargìnis	atsargìnė	f.sg.nom	uncertain	atsargìnė
 u36	68	virtùvinis	virtùvinė	f.sg.nom	none	
 u36	70	saũsas	sausà	head	lemma missing	
 u36	72	kreĩvas	kreivà	f.sg.nom	uncertain	kreivà
@@ -472,6 +497,7 @@ u37	12	grožė́tis	grõžisi	pres.3	uncertain	grõžisi
 u37	13	žavė́tis	žavė́tis	head	none	
 u37	15	irklúoti	irklúoja	pres.3	uncertain	irklúoja
 u37	15	irklúoti	irklãvo	past.3	uncertain	irklãvo
+u37	17	pasùkti	pasùko	past.3	uncertain	pasùko
 u37	18	vingiúoti	vingiúoja	pres.3	none	
 u37	18	vingiúoti	vingiãvo	past.3	none	
 u37	21	pérnakvoti	pérnakvoja	pres.3	uncertain	pérnakvoja
@@ -484,22 +510,23 @@ u37	26	pailsė́ti	pailsė́jo	past.3	uncertain	pailsė́jo
 u37	28	sugriáuti	sugriáuna	pres.3	none	
 u37	28	sugriáuti	sugrióvė	past.3	none	
 u37	62	amatiniñkas	amatiniñkė	head	none	
-u37	73	vaizdìngas	vaizdìnga	f.sg.nom	none	
-u37	76	kalvótas	kalvóta	f.sg.nom	none	
-u37	77	smėlė́tas	smėlė́ta	f.sg.nom	none	
+u37	73	vaizdìngas	vaizdìnga	f.sg.nom	uncertain	vaizdìnga
+u37	76	kalvótas	kalvóta	f.sg.nom	uncertain	kalvóta
+u37	77	smėlė́tas	smėlė́ta	f.sg.nom	uncertain	smėlė́ta
 u37	78	skaidrùs	skaidrì	f.sg.nom	uncertain	skaidrì
 u37	80	statùs	statì	f.sg.nom	none	
-u37	82	pietìnis	pietìnė	f.sg.nom	none	
-u37	83	šiaurìnis	šiaurìnė	f.sg.nom	none	
+u37	82	pietìnis	pietìnė	f.sg.nom	uncertain	pietìnė
+u37	83	šiaurìnis	šiaurìnė	f.sg.nom	uncertain	šiaurìnė
 u38	12	registrúotis	registrúojasi	pres.3	none	
 u38	19	reikaláuti	reikalãvo	past.3	uncertain	reikalãvo
 u38	22	aptarnáuti	aptarnãvo	past.3	uncertain	aptarnãvo
 u38	34	prezideñtas	prezideñtė	head	none	
 u38	35	minìstras	minìstrė	head	none	
-u38	36	mèras	mèrė	head	none	
+u38	36	mèras	mèrė	head	lemma missing	
 u38	43	piliẽtis	piliẽtė	pres.3	lemma missing	
 u38	45	valdiniñkas	valdiniñkė	head	none	
 u38	55	notãras	notãrė	head	none	
+u38	81	slãptas	slaptà	f.sg.nom	uncertain	slaptà
 u38	82	pilnamẽtis	pilnamẽtė	pres.3	lemma missing	
 u38	88	internetù	internetù	head	lemma missing	
 u38	89	viẽtoje	viẽtoje	head	lemma missing	
@@ -513,6 +540,8 @@ u39	16	príešintis	príešinosi	past.3	none
 u39	17	valdýti	val̃do	pres.3	uncertain	val̃do
 u39	18	pasitráukti	pasitráukia	pres.3	uncertain	pasitráukia
 u39	18	pasitráukti	pasitráukė	past.3	uncertain	pasitráukė
+u39	22	nugalė́ti	nùgali	pres.3	uncertain	nùgali
+u39	22	nugalė́ti	nugalė́jo	past.3	uncertain	nugalė́jo
 u39	23	susiviẽnyti	susiviẽnija	pres.3	uncertain	susiviẽnija
 u39	23	susiviẽnyti	susiviẽnijo	past.3	uncertain	susiviẽnijo
 u39	54	valstiẽtis	valstiẽtė	pres.3	lemma missing	
@@ -520,7 +549,7 @@ u39	58	tremtinỹs	tremtinė̃	head	none
 u39	61	istòrikas	istòrikė	head	none	
 u39	62	narỹs	narė̃	head	none	
 u39	78	polìtinis	polìtinė	f.sg.nom	none	
-u39	83	galìngas	galìnga	f.sg.nom	none	
+u39	83	galìngas	galìnga	f.sg.nom	uncertain	galìnga
 u39	86	vienìngas	vienìnga	f.sg.nom	none	
 u39	88	metù	metù	head	lemma missing	
 u39	94	ámžiams	ámžiams	head	lemma missing	
@@ -548,7 +577,7 @@ u40	71	sveikuõlis	sveikuõlė	head	none
 u40	75	sėslùs	sėslì	head	lemma missing	
 u40	76	subalansúotas	subalansúotas	head	lemma missing	
 u40	76	subalansúotas	subalansúota	head	lemma missing	
-u40	83	saikìngas	saikìnga	f.sg.nom	none	
+u40	83	saikìngas	saikìnga	f.sg.nom	uncertain	saikìnga
 u40	84	atsparùs	atsparì	f.sg.nom	uncertain	atsparì
 u41	11	stóti	stója	pres.3	none	
 u41	15	vértinti	vértina	pres.3	uncertain	vértina
@@ -561,8 +590,8 @@ u41	18	nusirašýti	nusirãšo	pres.3	uncertain	nusirãšo
 u41	18	nusirašýti	nusirãšė	past.3	uncertain	nusirãšė
 u41	20	praktikúotis	praktikúojasi	pres.3	none	
 u41	20	praktikúotis	praktikãvosi	past.3	none	
-u41	21	susikaùpti	susikaũpia	pres.3	uncertain	susikaũpia
-u41	21	susikaùpti	susìkaupė	past.3	uncertain	susìkaupė
+u41	21	susikaũpti	susikaũpia	pres.3	uncertain	susikaũpia
+u41	21	susikaũpti	susìkaupė	past.3	uncertain	susìkaupė
 u41	22	diskutúoti	diskutãvo	past.3	none	
 u41	23	apgìnti	àpgina	pres.3	uncertain	àpgina
 u41	23	apgìnti	apgýnė	past.3	none	
@@ -573,14 +602,13 @@ u41	30	klausýtis	klaũsėsi	past.3	none
 u41	74	bakaláuras	bakaláurė	head	none	
 u41	75	magìstras	magìstrė	head	none	
 u41	76	dė́stytojas	dė́stytoja	head	none	
-u41	80	moksleĩvis	moksleĩvė	head	none	
 u41	81	abiturieñtas	abiturieñtė	head	none	
 u41	82	bendraklãsis	bendraklãsė	head	none	
 u41	83	kursiõkas	kursiõkė	head	lemma missing	
 u41	87	prãktinis	prãktinė	f.sg.nom	uncertain	prãktinė
 u41	89	privatùs	privatì	f.sg.nom	uncertain	privatì
 u41	91	reiklùs	reiklì	f.sg.nom	uncertain	reiklì
-u41	94	paskutìnis	paskutìnė	f.sg.nom	none	
+u41	94	paskutìnis	paskutìnė	f.sg.nom	uncertain	paskutìnė
 u42	11	tobulė́ti	tobulė́jo	past.3	uncertain	tobulė́jo
 u42	12	kandidatúoti	kandidatúoja	pres.3	uncertain	kandidatúoja
 u42	12	kandidatúoti	kandidatãvo	past.3	uncertain	kandidatãvo
@@ -590,6 +618,7 @@ u42	16	prisistatýti	prisistãtė	past.3	none
 u42	17	organizúoti	organizúoja	pres.3	uncertain	organizúoja
 u42	17	organizúoti	organizãvo	past.3	uncertain	organizãvo
 u42	18	įvértinti	įvértina	pres.3	uncertain	įvértina
+u42	18	įvértinti	įvértino	past.3	uncertain	įvértino
 u42	19	susisíekti	susisíekia	pres.3	uncertain	susisíekia
 u42	19	susisíekti	susisíekė	past.3	uncertain	susisíekė
 u42	21	atsisakýti	atsisãko	pres.3	uncertain	atsisãko
@@ -612,7 +641,7 @@ u42	45	apsaugìnis	apsaugìnė	head	none
 u42	79	lankstùs	lankstì	f.sg.nom	none	
 u42	80	išsilãvinęs	išsilãvinusi	head	lemma missing	
 u42	82	motyvúotas	motyvúota	f.sg.nom	none	
-u42	84	pareigìngas	pareigìnga	f.sg.nom	none	
+u42	84	pareigìngas	pareigìnga	f.sg.nom	uncertain	pareigìnga
 u42	89	bū́simas	bū́simas	head	none	
 u42	92	profesionalùs	profesionalì	f.sg.nom	none	
 u42	93	láukiamas	laukiamà	head	lemma missing	
@@ -620,6 +649,7 @@ u43	11	sutaupýti	sutaũpo	pres.3	uncertain	sutaũpo
 u43	11	sutaupýti	sutaũpė	past.3	uncertain	sutaũpė
 u43	12	skõlintis	skõlinosi	past.3	none	
 u43	13	investúoti	investúoja	pres.3	uncertain	investúoja
+u43	15	mažė́ti	mažė́ja	pres.3	uncertain	mažė́ja
 u43	16	brángti	brángo	past.3	uncertain	brángo
 u43	17	pìgti	piñga	pres.3	uncertain	piñga
 u43	17	pìgti	pìgo	past.3	uncertain	pìgo
@@ -627,6 +657,7 @@ u43	18	krìsti	krìto	past.3	uncertain	krìto
 u43	21	mãžinti	mãžino	past.3	uncertain	mãžino
 u43	23	vir̃šyti	vir̃šija	pres.3	none	
 u43	23	vir̃šyti	vir̃šijo	past.3	none	
+u43	24	švaistýti	švaĩsto	pres.3	uncertain	švaĩsto
 u43	26	apkláusti	apkláusia	pres.3	uncertain	apkláusia
 u43	26	apkláusti	apkláusė	past.3	uncertain	apklaũsė
 u43	30	pastebė́ti	pàstebi	pres.3	uncertain	pàstebi
@@ -639,7 +670,7 @@ u43	33	pérvesti	pérvedė	past.3	uncertain	pérvedė
 u43	76	dúomenys	dúomenys	head	lemma missing	
 u43	80	taupùs	taupì	f.sg.nom	uncertain	taupì
 u43	81	išlaidùs	išlaidì	f.sg.nom	uncertain	išlaidì
-u43	82	vertìngas	vertìnga	f.sg.nom	none	
+u43	82	vertìngas	vertìnga	f.sg.nom	uncertain	vertìnga
 u43	85	pastovùs	pastovì	f.sg.nom	uncertain	pastovì
 u43	91	naudótas	naudóta	f.sg.nom	none	
 u43	104	ver̃ta	ver̃ta	head	lemma missing	
@@ -672,9 +703,9 @@ u44	65	sekė́jas	sekė́ja	head	none
 u44	69	naujíenos	naujíenos	head	lemma missing	
 u44	72	krìtikas	krìtikė	head	none	
 u44	73	gerbė́jas	gerbė́ja	head	none	
-u44	80	prieštarìngas	prieštarìnga	f.sg.nom	none	
+u44	80	prieštarìngas	prieštarìnga	f.sg.nom	uncertain	prieštarìnga
 u44	82	įtìkinamas	įtìkinama	f.sg.nom	none	
-u44	83	skaitmenìnis	skaitmenìnė	f.sg.nom	none	
+u44	83	skaitmenìnis	skaitmenìnė	f.sg.nom	uncertain	skaitmenìnė
 u44	85	išgalvótas	išgalvóta	f.sg.nom	none	
 u44	86	grõžinis	grõžinė	f.sg.nom	uncertain	grõžinė
 u44	95	kažkóks	kažkokià	f.sg.nom	none	
@@ -727,8 +758,8 @@ u45	92	rūkýtas	rūkýta	f.sg.nom	none
 u45	93	raugìntas	raugìnta	head	lemma missing	
 u45	96	skýstas	skystà	f.sg.nom	uncertain	skystà
 u45	98	stambùs	stambì	f.sg.nom	none	
-u45	99	rūgštókas	rūgštóka	f.sg.nom	none	
-u45	100	saldókas	saldóka	f.sg.nom	none	
+u45	99	rūgštókas	rūgštóka	f.sg.nom	uncertain	rūgštóka
+u45	100	saldókas	saldóka	f.sg.nom	uncertain	saldóka
 u45	101	mažùtis	mažùtis	head	disagree	mažutis
 u45	101	mažùtis	mažùtė	pres.3	lemma missing	
 u46	11	atšvę̃sti	atšveñčia	pres.3	uncertain	atšveñčia
@@ -759,8 +790,8 @@ u46	58	tìkintysis	tìkinčioji	head	none
 u46	59	katalìkas	katalìkė	head	none	
 u46	91	mìręs	mìręs	head	lemma missing	
 u46	91	mìręs	mìrusi	head	lemma missing	
-u46	92	prietarìngas	prietarìnga	f.sg.nom	none	
-u46	93	religìngas	religìnga	f.sg.nom	none	
+u46	92	prietarìngas	prietarìnga	f.sg.nom	uncertain	prietarìnga
+u46	93	religìngas	religìnga	f.sg.nom	uncertain	religìnga
 u47	11	grybáuti	grybáuja	pres.3	uncertain	grybáuja
 u47	11	grybáuti	grybãvo	past.3	uncertain	grybãvo
 u47	12	uogáuti	uogáuja	pres.3	uncertain	uogáuja
@@ -795,6 +826,7 @@ u48	16	apsirìkti	apsirìko	past.3	uncertain	apsirìko
 u48	17	apgailestáuti	apgailestáuja	pres.3	uncertain	apgailestáuja
 u48	18	téisintis	téisinosi	past.3	none	
 u48	19	káltinti	káltina	pres.3	uncertain	káltina
+u48	19	káltinti	káltino	past.3	uncertain	káltino
 u48	20	paslýsti	paslýsta	pres.3	uncertain	paslýsta
 u48	20	paslýsti	paslýdo	past.3	uncertain	paslýdo
 u48	21	susidùrti	susìduria	pres.3	uncertain	susìduria
@@ -826,7 +858,6 @@ u48	72	gaĩsrininkas	gaĩsrininkė	head	none
 u48	73	gélbėtojas	gélbėtoja	head	none	
 u48	75	liùdininkas	liùdininkė	head	none	
 u48	81	atidùs	atidì	f.sg.nom	uncertain	atidì
-u48	82	išsiblãškęs	išsiblãškęs	head	lemma missing	
 u48	82	išsiblãškęs	išsiblãškiusi	head	lemma missing	
 u48	83	bevil̃tiškas	bevil̃tiška	f.sg.nom	none	
 u48	84	gãlimas	gãlima	f.sg.nom	none	
@@ -863,6 +894,7 @@ u49	30	susidoróti	susidorójo	past.3	uncertain	susidorójo
 u49	31	nuveĩkti	nuveĩkia	pres.3	uncertain	nuveĩkia
 u49	32	pasitar̃ti	pasìtaria	pres.3	uncertain	pasìtaria
 u49	32	pasitar̃ti	pasìtarė	past.3	uncertain	pasìtarė
+u49	33	péržiūrėti	péržiūri	pres.3	uncertain	péržiūri
 u49	34	apibeñdrinti	apibeñdrina	pres.3	none	
 u49	34	apibeñdrinti	apibeñdrino	past.3	none	
 u49	35	pérsikvalifikuoti	pérsikvalifikuoja	pres.3	none	
@@ -879,12 +911,12 @@ u49	49	naujókas	naujókė	head	lemma missing
 u49	50	sénbuvis	sénbuvė	head	none	
 u49	75	mókymai	mókymai	head	lemma missing	
 u49	88	iniciatyvùs	iniciatyvì	f.sg.nom	uncertain	iniciatyvì
-u49	89	kompetentìngas	kompetentìnga	f.sg.nom	none	
+u49	89	kompetentìngas	kompetentìnga	f.sg.nom	uncertain	kompetentìnga
 u49	93	našùs	našì	f.sg.nom	uncertain	našì
-u49	94	veiksmìngas	veiksmìnga	f.sg.nom	none	
+u49	94	veiksmìngas	veiksmìnga	f.sg.nom	uncertain	veiksmìnga
 u49	95	organizúotas	organizúota	f.sg.nom	none	
 u49	97	tarnýbinis	tarnýbinė	f.sg.nom	uncertain	tarnýbinė
-u49	99	autoritetìngas	autoritetìnga	f.sg.nom	none	
+u49	99	autoritetìngas	autoritetìnga	f.sg.nom	uncertain	autoritetìnga
 u49	109	tarpùsavyje	tarpùsavyje	head	lemma missing	
 u50	13	eksportúoti	eksportúoja	pres.3	none	
 u50	13	eksportúoti	eksportãvo	past.3	none	
@@ -913,9 +945,9 @@ u50	44	vežė́jas	vežė́ja	head	none
 u50	45	pradiniñkas	pradiniñkė	head	none	
 u50	46	konkureñtas	konkureñtė	head	none	
 u50	69	startuõlis	startuõlis	head	lemma missing	
-u50	93	nuostolìngas	nuostolìnga	f.sg.nom	none	
-u50	94	pramonìnis	pramonìnė	f.sg.nom	none	
-u50	95	konkurencìngas	konkurencìnga	f.sg.nom	none	
+u50	93	nuostolìngas	nuostolìnga	f.sg.nom	uncertain	nuostolìnga
+u50	94	pramonìnis	pramonìnė	f.sg.nom	uncertain	pramonìnė
+u50	95	konkurencìngas	konkurencìnga	f.sg.nom	uncertain	konkurencìnga
 u50	100	paklausùs	paklausì	f.sg.nom	none	
 u50	101	abejótinas	abejótina	f.sg.nom	none	
 u51	12	nuliū̃dinti	nuliū̃dina	pres.3	uncertain	nuliū̃dina
@@ -934,6 +966,7 @@ u51	25	nusišypsóti	nusišỹpso	pres.3	uncertain	nusišỹpso
 u51	25	nusišypsóti	nusišypsójo	past.3	uncertain	nusišypsójo
 u51	26	susižavė́ti	susìžavi	pres.3	uncertain	susìžavi
 u51	26	susižavė́ti	susižavė́jo	past.3	uncertain	susižavė́jo
+u51	27	įsimylė́ti	įsimýli	pres.3	uncertain	įsimýli
 u51	29	bučiúoti	bučiúoja	pres.3	uncertain	bučiúoja
 u51	30	neapkę̃sti	neapkeñčia	pres.3	uncertain	neapkeñčia
 u51	30	neapkę̃sti	neàpkentė	past.3	uncertain	neàpkentė
@@ -960,7 +993,7 @@ u51	52	susitvárdyti	susitvárdo	pres.3	none
 u51	52	susitvárdyti	susitvárdė	past.3	none	
 u51	92	įsimylė́jęs	įsimylė́jusi	head	lemma missing	
 u51	94	pagarbùs	pagarbì	f.sg.nom	uncertain	pagarbì
-u51	95	supratìngas	supratìnga	f.sg.nom	none	
+u51	95	supratìngas	supratìnga	f.sg.nom	uncertain	supratìnga
 u51	97	nekantrùs	nekantrì	f.sg.nom	uncertain	nekantrì
 u51	98	skaudùs	skaudì	head	lemma missing	
 u51	100	sutrìkęs	sutrìkęs	head	none	
@@ -1015,7 +1048,7 @@ u52	76	dvìratininkas	dvìratininkė	head	none
 u52	78	architèktas	architèktė	head	none	
 u52	79	kaltiniñkas	kaltiniñkė	head	none	
 u52	90	blaivùs	blaivì	f.sg.nom	uncertain	blaivì
-u52	92	duobė́tas	duobė́ta	f.sg.nom	none	
+u52	92	duobė́tas	duobė́ta	f.sg.nom	uncertain	duobė́ta
 u52	94	daugiaaũkštis	daugiaaũkštė	pres.3	lemma missing	
 u52	95	draũdžiamas	draũdžiama	head	lemma missing	
 u52	96	léidžiamas	léidžiama	f.sg.nom	none	
@@ -1044,6 +1077,7 @@ u53	32	suklastóti	suklastója	pres.3	uncertain	suklastója
 u53	32	suklastóti	suklastójo	past.3	uncertain	suklastójo
 u53	33	mąstýti	mą̃sto	pres.3	none	
 u53	33	mąstýti	mą̃stė	past.3	none	
+u53	35	patikė́ti	pàtiki	pres.3	uncertain	pàtiki
 u53	36	pasiródyti	pasiródo	pres.3	uncertain	pasiródo
 u53	36	pasiródyti	pasiródė	past.3	uncertain	pasiródė
 u53	37	suláukti	suláukia	pres.3	uncertain	suláukia
@@ -1067,8 +1101,8 @@ u53	55	fotogrãfas	fotogrãfė	head	none
 u53	56	mókslininkas	mókslininkė	head	none	
 u53	57	stebė́tojas	stebė́toja	head	none	
 u53	96	nepàtikimas	nepàtikima	f.sg.nom	none	
-u53	97	anonìminis	anonìminė	f.sg.nom	none	
-u53	98	šãliškas	šãliška	f.sg.nom	none	
+u53	97	anonìminis	anonìminė	f.sg.nom	uncertain	anonìminė
+u53	98	šãliškas	šãliška	f.sg.nom	uncertain	šãliška
 u53	99	nešãliškas	nešãliška	f.sg.nom	none	
 u53	100	internètinis	internètinė	f.sg.nom	none	
 u53	101	artėjántis	artėjántis	head	none	
@@ -1076,13 +1110,14 @@ u53	101	artėjántis	artėjánti	pres.3	none
 u53	102	vakarýkštis	vakarýkštė	pres.3	lemma missing	
 u53	106	neįtikė́tinas	neįtikė́tina	f.sg.nom	none	
 u53	118	remiántis	remiántis	head	lemma missing	
-u53	119	seniaũ	seniaũ	head	lemma missing	
+u53	119	seniaũ	seniaũ	head	none	
 u54	11	tìrti	tìria	pres.3	none	
 u54	11	tìrti	týrė	past.3	none	
 u54	12	ištìrti	ištìria	pres.3	none	
 u54	12	ištìrti	ištýrė	past.3	none	
 u54	13	įtar̃ti	į̃tarė	past.3	uncertain	į̃tarė
 u54	14	apkáltinti	apkaltinà	pres.3	uncertain	apkaltinà
+u54	14	apkáltinti	apkáltino	past.3	uncertain	apkáltino
 u54	15	nuteĩsti	nuteĩsia	pres.3	uncertain	nuteĩsia
 u54	17	suim̃ti	sùima	pres.3	uncertain	sùima
 u54	20	ištéisinti	ištéisina	pres.3	uncertain	ištéisina
@@ -1129,7 +1164,7 @@ u54	89	narkòtikai	narkòtikai	head	lemma missing
 u54	93	paródymai	paródymai	head	lemma missing	
 u54	106	nekal̃tas	nekaltà	f.sg.nom	none	
 u54	108	įtar̃tinas	įtar̃tina	f.sg.nom	none	
-u54	110	nesąžinìngas	nesąžinìnga	f.sg.nom	none	
+u54	110	nesąžinìngas	nesąžinìnga	f.sg.nom	uncertain	nesąžinìnga
 u55	11	trenirúoti	trenirúoja	pres.3	none	
 u55	11	trenirúoti	treniràvo	past.3	none	
 u55	12	pasportúoti	pasportúoja	pres.3	none	
@@ -1173,12 +1208,14 @@ u55	39	susiláužyti	susiláužė	past.3	uncertain	susiláužė
 u55	40	sutvárstyti	sutvársto	pres.3	none	
 u55	41	operúoti	operúoja	pres.3	uncertain	operúoja
 u55	41	operúoti	operãvo	past.3	uncertain	operãvo
+u55	42	slaugýti	slaũgė	past.3	uncertain	slaũgė
 u55	43	skiẽpyti	skiẽpijo	past.3	uncertain	skiẽpijo
 u55	44	gýti	gỹja	pres.3	uncertain	gỹja
 u55	44	gýti	gìjo	past.3	uncertain	gìjo
 u55	45	išgýdyti	išgýdo	pres.3	uncertain	išgýdo
 u55	45	išgýdyti	išgýdė	past.3	uncertain	išgýdė
 u55	46	sveĩkti	sveĩksta	pres.3	uncertain	sveĩksta
+u55	46	sveĩkti	sveĩko	past.3	uncertain	sveĩko
 u55	48	užsikrė̃sti	užsikrė̃sti	head	none	
 u55	48	užsikrė̃sti	užsìkrečia	pres.3	uncertain	užsìkrečia
 u55	48	užsikrė̃sti	užsìkrėtė	past.3	uncertain	užsìkrėtė
@@ -1194,15 +1231,16 @@ u55	58	chirùrgas	chirùrgė	head	none
 u55	59	pacieñtas	pacieñtė	head	none	
 u55	61	kineziterapeũtas	kineziterapeũtė	head	lemma missing	
 u55	96	rameñtai	rameñtai	head	lemma missing	
-u55	110	skausmìngas	skausmìnga	f.sg.nom	none	
+u55	110	skausmìngas	skausmìnga	f.sg.nom	uncertain	skausmìnga
 u55	112	ùžkrečiamas	ùžkrečiama	f.sg.nom	none	
-u55	113	ištvermìngas	ištvermìnga	f.sg.nom	none	
+u55	113	ištvermìngas	ištvermìnga	f.sg.nom	uncertain	ištvermìnga
 u56	12	įvaĩkinti	įvaĩkina	pres.3	uncertain	įvaĩkina
 u56	12	įvaĩkinti	įvaĩkino	past.3	uncertain	įvaĩkino
 u56	13	užaugìnti	užaugìna	pres.3	uncertain	užaugìna
 u56	18	sénti	sẽno	past.3	uncertain	sèno
 u56	19	pasénti	pasénsta	pres.3	uncertain	pasénsta
 u56	21	var̃gti	var̃gsta	pres.3	uncertain	var̃gsta
+u56	21	var̃gti	var̃go	past.3	uncertain	var̃go
 u56	23	savanoriáuti	savanoriáuja	pres.3	none	
 u56	23	savanoriáuti	savanoriãvo	past.3	none	
 u56	25	išdalýti	išdalìja	pres.3	uncertain	išdalìja
@@ -1231,14 +1269,14 @@ u56	55	neįgalùsis	neįgalióji	head	lemma missing
 u56	58	suáugusysis	suáugusysis	head	lemma missing	
 u56	58	suáugusysis	suáugusioji	head	lemma missing	
 u56	60	aukótojas	aukótoja	head	lemma missing	
-u56	94	kasmetìnis	kasmetìnė	f.sg.nom	none	
+u56	94	kasmetìnis	kasmetìnė	f.sg.nom	uncertain	kasmetìnė
 u56	96	kur̃čias	kurčià	f.sg.nom	none	
 u56	97	prieĩnamas	prieĩnama	f.sg.nom	none	
 u56	99	pažeĩdžiamas	pažeĩdžiamas	head	none	
 u56	99	pažeĩdžiamas	pažeĩdžiama	head	lemma missing	
 u56	101	vienkartìnis	vienkartìnė	f.sg.nom	none	
 u56	102	nepakañkamas	nepakankamà	f.sg.nom	uncertain	nepakankamà
-u56	103	reikalìngas	reikalìnga	f.sg.nom	none	
+u56	103	reikalìngas	reikalìnga	f.sg.nom	uncertain	reikalìnga
 u56	107	tám	kad	head	no mark	
 u56	113	síekiant	síekiant	head	none	
 u57	11	ter̃šti	ter̃šė	past.3	uncertain	ter̃šė
@@ -1266,6 +1304,7 @@ u57	34	išmèsti	ìšmeta	pres.3	uncertain	ìšmeta
 u57	36	suriñkti	sùrenka	pres.3	uncertain	sùrenka
 u57	37	sušìlti	sušỹla	pres.3	uncertain	sušỹla
 u57	38	kìsti	kiñta	pres.3	none	
+u57	38	kìsti	kìto	past.3	uncertain	kìto
 u57	39	netèkti	neteñka	pres.3	uncertain	neteñka
 u57	39	netèkti	netẽko	past.3	uncertain	netẽko
 u57	40	priver̃sti	priver̃čia	pres.3	uncertain	priver̃čia
@@ -1275,7 +1314,7 @@ u57	44	apšil̃tinti	apšil̃tino	past.3	none
 u57	46	ekològas	ekològė	head	none	
 u57	47	aktyvìstas	aktyvìstė	head	none	
 u57	48	mìškininkas	mìškininkė	head	none	
-u57	49	medžiótojas	medžiótoja	head	lemma missing	
+u57	49	medžiótojas	medžiótoja	head	none	
 u57	50	brakoniẽrius	brakoniẽrė	head	none	
 u57	51	gam̃tininkas	gam̃tininkė	head	none	
 u57	52	žvejỹs	žvejė̃	head	none	
@@ -1285,9 +1324,9 @@ u57	110	ekològiškas	ekològiška	f.sg.nom	none
 u57	112	nỹkstantis	nỹkstantis	head	lemma missing	
 u57	112	nỹkstantis	nỹkstanti	pres.3	lemma missing	
 u57	113	ùžterštas	ùžteršta	head	lemma missing	
-u57	114	žalìngas	žalìnga	f.sg.nom	none	
+u57	114	žalìngas	žalìnga	f.sg.nom	uncertain	žalìnga
 u57	116	visúotinis	visúotinė	f.sg.nom	none	
-u57	117	daugkartìnis	daugkartìnė	f.sg.nom	none	
+u57	117	daugkartìnis	daugkartìnė	f.sg.nom	uncertain	daugkartìnė
 u58	11	išràsti	išrañda	pres.3	uncertain	išrañda
 u58	12	atràsti	atrañda	pres.3	uncertain	atrañda
 u58	13	eksperimentúoti	eksperimentãvo	past.3	uncertain	eksperimentãvo
@@ -1326,7 +1365,7 @@ u58	83	programė̃lė	programė̃lė	head	lemma missing
 u58	89	astronáutas	astronáutė	head	none	
 u58	110	genètinis	genètinė	f.sg.nom	uncertain	genètinė
 u58	112	belaĩdis	belaĩdė	f.sg.nom	none	
-u58	118	ètiškas	ètiška	f.sg.nom	none	
+u58	118	ètiškas	ètiška	f.sg.nom	uncertain	ètiška
 u58	121	sprę́stinas	sprę́stinas	head	lemma missing	
 u58	121	sprę́stinas	sprę́stina	head	lemma missing	
 u58	122	pagìrtinas	pagìrtina	head	lemma missing	
@@ -1366,7 +1405,7 @@ u59	51	profesionãlas	profesionãlė	head	none
 u59	97	ùžkulisiai	ùžkulisiai	head	lemma missing	
 u59	101	sùfleris	sùflerė	head	none	
 u59	110	slogùs	slogì	f.sg.nom	none	
-u59	112	prasmìngas	prasmìnga	f.sg.nom	none	
+u59	112	prasmìngas	prasmìnga	f.sg.nom	uncertain	prasmìnga
 u59	113	beprãsmis	beprãsmė	f.sg.nom	none	
 u59	118	neįkáinojamas	neįkáinojama	f.sg.nom	none	
 u60	14	ravė́ti	ravė́jo	past.3	none	
@@ -1407,6 +1446,7 @@ u60	49	stùktelėti	stùktelėjo	past.3	none
 u60	50	šū́ktelėti	šū́kteli	pres.3	none	
 u60	50	šū́ktelėti	šū́ktelėjo	past.3	none	
 u60	51	móstelėti	móstelėjo	past.3	none	
+u60	52	krū́ptelėti	krū́pteli	pres.3	uncertain	krū́pteli
 u60	53	žìngtelėti	žìngteli	pres.3	none	
 u60	53	žìngtelėti	žìngtelėjo	past.3	none	
 u60	54	trū́ktelėti	trū́kteli	pres.3	none	
@@ -1473,10 +1513,10 @@ u61	60	oponeñtas	oponeñtė	head	none
 u61	61	pìrmininkas	pìrmininkė	head	none	
 u61	62	į́pėdinis	į́pėdinė	head	none	
 u61	63	išdavìkas	išdavìkė	head	none	
-u61	117	įtakìngas	įtakìnga	f.sg.nom	none	
+u61	117	įtakìngas	įtakìnga	f.sg.nom	uncertain	įtakìnga
 u61	118	lẽmiamas	lemiamà	head	lemma missing	
 u61	119	kaimýninis	kaimýninė	f.sg.nom	uncertain	kaimýninė
-u61	120	kilmìngas	kilmìnga	f.sg.nom	none	
+u61	120	kilmìngas	kilmìnga	f.sg.nom	uncertain	kilmìnga
 u61	121	nuoseklùs	nuoseklì	f.sg.nom	uncertain	nuoseklì
 u61	125	giñčytinas	giñčytinas	head	none	
 u61	125	giñčytinas	giñčytina	head	lemma missing	
@@ -1541,14 +1581,14 @@ u62	57	muĩtininkas	muĩtininkė	head	none
 u62	62	baltarùsis	baltarùsė	head	none	
 u62	66	karaìmas	karaìmė	head	none	
 u62	67	ròmas	ròmė	head	lemma missing	
-u62	116	gimtàsis	gimtàsis	head	none	
 u62	116	gimtàsis	gimtóji	f.sg.nom	none	
 u62	117	kìlęs	kìlęs	head	lemma missing	
 u62	117	kìlęs	kìlusi	head	lemma missing	
-u62	121	príešiškas	príešiška	f.sg.nom	none	
-u62	122	svetìngas	svetìnga	f.sg.nom	none	
-u62	123	tolerántiškas	tolerántiška	f.sg.nom	none	
-u62	124	ilgesìngas	ilgesìnga	f.sg.nom	none	
+u62	121	príešiškas	príešiška	f.sg.nom	uncertain	príešiška
+u62	122	svetìngas	svetìnga	f.sg.nom	uncertain	svetìnga
+u62	123	tolerántiškas	tolerántiška	f.sg.nom	uncertain	tolerántiška
+u62	124	ilgesìngas	ilgesìnga	f.sg.nom	uncertain	ilgesìnga
+u62	125	sãvas	savà	f.sg.nom	uncertain	savà
 u62	127	savanõriškas	savanõriška	head	lemma missing	
 u62	129	pusañtro	pusantrõs	f.sg.nom	none	
 u63	15	atsitráukti	atsitráukia	pres.3	uncertain	atsitráukia
@@ -1573,6 +1613,7 @@ u63	32	sutáikyti	sutáiko	pres.3	uncertain	sutáiko
 u63	33	tarpininkáuti	tarpininkáuja	pres.3	uncertain	tarpininkáuja
 u63	34	kentė́ti	keñčia	pres.3	none	
 u63	35	iškentė́ti	iškeñčia	pres.3	none	
+u63	38	paláidoti	paláidojo	past.3	uncertain	paláidojo
 u63	42	karỹs	karė̃	head	lemma missing	
 u63	43	karìškis	karìškė	head	none	
 u63	44	kariniñkas	kariniñkė	head	none	
@@ -1587,11 +1628,11 @@ u63	54	taikdarỹs	taikdarė̃	head	none
 u63	57	sužeistàsis	sužeistóji	head	none	
 u63	58	gimnazìstas	gimnazìstė	head	none	
 u63	111	karìnis	karìnė	f.sg.nom	none	
-u63	113	begiñklis	begiñklė	f.sg.nom	none	
+u63	113	begiñklis	begiñklė	f.sg.nom	uncertain	begiñklė
 u63	117	konstitùcinis	konstitùcinė	f.sg.nom	uncertain	konstitùcinė
 u63	118	kibernètinis	kibernètinė	f.sg.nom	uncertain	kibernètinė
 u63	119	humanitãrinis	humanitãrinė	f.sg.nom	uncertain	humanitãrinė
-u63	120	dìdvyriškas	dìdvyriška	f.sg.nom	none	
+u63	120	dìdvyriškas	dìdvyriška	f.sg.nom	uncertain	dìdvyriška
 u63	123	bailùs	bailì	f.sg.nom	uncertain	bailì
 u63	126	solidarùs	solidarì	f.sg.nom	uncertain	solidarì
 u64	11	argumentúoti	argumentúoja	pres.3	none	
@@ -1630,6 +1671,7 @@ u64	64	įsitìkinimas	įsitìkinimas	head	none
 u64	86	pàgrįstas	pagrįstà	f.sg.nom	none	
 u64	87	nepàgrįstas	nepagrįstà	f.sg.nom	none	
 u64	88	rišlùs	rišlì	f.sg.nom	uncertain	rišlì
+u64	91	neoficialùs	neoficialì	f.sg.nom	uncertain	neoficialì
 u64	92	retòrinis	retòrinė	f.sg.nom	uncertain	retòrinė
 u64	93	įsitìkinęs	įsitìkinusi	head	lemma missing	
 u64	100	nuosaikùs	nuosaikì	f.sg.nom	uncertain	nuosaikì
@@ -1642,6 +1684,7 @@ u65	11	nugriáuti	nugrióvė	past.3	uncertain	nugrióvė
 u65	13	pérvadinti	pérvadina	pres.3	none	
 u65	13	pérvadinti	pérvadino	past.3	none	
 u65	14	pérvertinti	pérvertina	pres.3	none	
+u65	14	pérvertinti	pérvertino	past.3	none	
 u65	16	klastóti	klastójo	past.3	uncertain	klastójo
 u65	17	pasislė̃pti	pasislė̃pti	head	none	
 u65	17	pasislė̃pti	pasìslepia	pres.3	none	
@@ -1703,7 +1746,7 @@ u65	62	analìtikas	analìtikė	head	none
 u65	63	valdantỹsis	valdančióji	head	lemma missing	
 u65	111	pérmainos	pérmainos	head	lemma missing	
 u65	117	užmaršùs	užmaršì	f.sg.nom	uncertain	užmaršì
-u65	120	negarbìngas	negarbìnga	f.sg.nom	none	
+u65	120	negarbìngas	negarbìnga	f.sg.nom	uncertain	negarbìnga
 u65	121	paklusnùs	paklusnì	f.sg.nom	uncertain	paklusnì
 u65	122	nepaklusnùs	nepaklusnì	head	lemma missing	
 u65	124	beteĩsis	beteĩsė	f.sg.nom	none	
@@ -1733,6 +1776,7 @@ u66	29	susiláukti	susiláukia	pres.3	uncertain	susiláukia
 u66	29	susiláukti	susiláukė	past.3	uncertain	susiláukė
 u66	30	pelnýti	pel̃no	pres.3	none	
 u66	30	pelnýti	pel̃nė	past.3	none	
+u66	32	aidė́ti	áidi	pres.3	uncertain	áidi
 u66	33	sutémti	sutémsta	pres.3	none	
 u66	33	sutémti	sutẽmo	past.3	none	
 u66	35	interpretúoti	interpretúoja	pres.3	uncertain	interpretúoja
@@ -1759,20 +1803,21 @@ u66	59	recenzeñtas	recenzeñtė	head	none
 u66	99	tìtrai	tìtrai	head	lemma missing	
 u66	100	subtìtrai	subtìtrai	head	lemma missing	
 u66	110	ovãcijos	ovãcijos	head	lemma missing	
-u66	128	melodìngas	melodìnga	f.sg.nom	none	
+u66	128	melodìngas	melodìnga	f.sg.nom	uncertain	melodìnga
 u66	130	simfòninis	simfòninė	f.sg.nom	uncertain	simfòninė
 u66	131	animãcinis	animãcinė	f.sg.nom	uncertain	animãcinė
 u66	132	trumpametrãžis	trumpametrãžė	f.sg.nom	none	
 u66	133	banalùs	banalì	f.sg.nom	uncertain	banalì
-u66	139	méistriškas	méistriška	f.sg.nom	none	
-u66	140	nepriekaištìngas	nepriekaištìnga	f.sg.nom	none	
+u66	135	įtaigùs	įtaigì	f.sg.nom	uncertain	įtaigì
+u66	139	méistriškas	méistriška	f.sg.nom	uncertain	méistriška
+u66	140	nepriekaištìngas	nepriekaištìnga	f.sg.nom	uncertain	nepriekaištìnga
 u66	141	nepamìrštamas	nepamìrštamas	head	lemma missing	
 u66	141	nepamìrštamas	nepamìrštama	head	lemma missing	
 u66	142	vidutìniškas	vidutìniška	f.sg.nom	none	
 u66	143	ištę̃stas	ištę̃stas	head	none	
 u66	143	ištę̃stas	ištęstà	head	lemma missing	
 u66	144	sentimentalùs	sentimentalì	f.sg.nom	uncertain	sentimentalì
-u66	145	sausãkimšas	sausãkimša	f.sg.nom	none	
+u66	145	sausãkimšas	sausãkimša	f.sg.nom	uncertain	sausãkimša
 u67	12	sugriū́ti	sugriū̃va	pres.3	none	
 u67	12	sugriū́ti	sugriùvo	past.3	uncertain	sugriùvo
 u67	13	rekonstrúoti	rekonstrúoja	pres.3	uncertain	rekonstrúoja
@@ -1801,13 +1846,13 @@ u67	34	statýtojas	statýtoja	head	none
 u67	35	paveldósaugininkas	paveldósaugininkė	head	lemma missing	
 u67	116	lañkymasis	lañkymasis	head	lemma missing	
 u67	122	betòninis	betòninė	f.sg.nom	uncertain	betòninė
-u67	124	marmurìnis	marmurìnė	f.sg.nom	none	
+u67	124	marmurìnis	marmurìnė	f.sg.nom	uncertain	marmurìnė
 u67	127	rą̃stinis	rą̃stinė	f.sg.nom	none	
 u67	128	gotikìnis	gotikìnė	f.sg.nom	none	
 u67	129	baròkinis	baròkinė	f.sg.nom	none	
 u67	131	architektū̃rinis	architektū̃rinė	f.sg.nom	uncertain	architektū̃rinė
-u67	133	estètiškas	estètiška	f.sg.nom	none	
-u67	134	simètriškas	simètriška	f.sg.nom	none	
+u67	133	estètiškas	estètiška	f.sg.nom	uncertain	estètiška
+u67	134	simètriškas	simètriška	f.sg.nom	uncertain	simètriška
 u67	136	leñktas	lenktà	f.sg.nom	none	
 u67	137	smailùs	smailì	f.sg.nom	none	
 u67	139	puošnùs	puošnì	f.sg.nom	uncertain	puošnì
@@ -1826,6 +1871,7 @@ u68	18	atsidùsti	atsidū̃sta	pres.3	uncertain	atsidū̃sta
 u68	18	atsidùsti	atsidùso	past.3	uncertain	atsidùso
 u68	19	aimanúoti	aimanãvo	past.3	none	
 u68	20	suklùsti	suklū̃sta	pres.3	none	
+u68	21	stàbtelėti	stàbteli	pres.3	uncertain	stàbteli
 u68	22	dìrstelėti	dìrsteli	pres.3	none	
 u68	24	regė́ti	rẽgi	pres.3	uncertain	rẽgi
 u68	25	išvýsti	išvýsta	pres.3	uncertain	išvýsta
@@ -1834,6 +1880,7 @@ u68	26	nuvýsti	nuvýsta	pres.3	uncertain	nuvýsta
 u68	26	nuvýsti	nuvýto	past.3	uncertain	nuvýto
 u68	27	švìsti	šviñta	pres.3	uncertain	šviñta
 u68	28	témti	tẽmo	past.3	none	
+u68	29	mirgė́ti	mìrga	pres.3	uncertain	mìrga
 u68	30	žibė́ti	žìba	pres.3	uncertain	žìba
 u68	31	spindė́ti	spiñdi	pres.3	uncertain	spiñdi
 u68	33	gèsti	gę̃sta	pres.3	none	
@@ -1857,13 +1904,14 @@ u68	121	jùdu	jùdvi	f.sg.nom	none
 u68	122	juõdu	jiẽdvi	f.sg.nom	none	
 u68	123	abùdu	abìdvi	f.sg.nom	none	
 u68	134	romántinis	romántinė	f.sg.nom	uncertain	romántinė
-u68	137	melanchòliškas	melanchòliška	f.sg.nom	none	
-u68	139	svajìngas	svajìnga	f.sg.nom	none	
+u68	136	metãforiškas	metãforiška	f.sg.nom	uncertain	metãforiška
+u68	137	melanchòliškas	melanchòliška	f.sg.nom	uncertain	melanchòliška
+u68	139	svajìngas	svajìnga	f.sg.nom	uncertain	svajìnga
 u68	141	gūdùs	gūdì	f.sg.nom	none	
 u68	143	ūkanótas	ūkanóta	f.sg.nom	none	
-u68	145	stebuklìngas	stebuklìnga	f.sg.nom	none	
-u68	146	archãjiškas	archãjiška	f.sg.nom	none	
-u68	147	lakòniškas	lakòniška	f.sg.nom	none	
+u68	145	stebuklìngas	stebuklìnga	f.sg.nom	uncertain	stebuklìnga
+u68	146	archãjiškas	archãjiška	f.sg.nom	uncertain	archãjiška
+u68	147	lakòniškas	lakòniška	f.sg.nom	uncertain	lakòniška
 u69	11	šiùkšlinti	šiùkšlina	pres.3	none	
 u69	11	šiùkšlinti	šiùkšlino	past.3	none	
 u69	12	pakúoti	pakúoja	pres.3	uncertain	pakúoja
@@ -1899,10 +1947,12 @@ u69	32	meditúoti	meditúoja	pres.3	uncertain	meditúoja
 u69	32	meditúoti	meditãvo	past.3	uncertain	meditãvo
 u69	33	susilaikýti	susilaĩko	pres.3	uncertain	susilaĩko
 u69	33	susilaikýti	susilaĩkė	past.3	uncertain	susilaĩkė
+u69	35	mainýti	maĩno	pres.3	uncertain	maĩno
 u69	36	iškeĩsti	iškeĩčia	pres.3	uncertain	iškeĩčia
 u69	37	pasiskõlinti	pasiskõlina	pres.3	uncertain	pasiskõlina
 u69	37	pasiskõlinti	pasiskõlino	past.3	uncertain	pasiskõlino
 u69	38	lašė́ti	lašė́jo	past.3	uncertain	lašė́jo
+u69	41	geĩsti	geĩdė	past.3	uncertain	geĩdė
 u69	44	praturtė́ti	praturtė́ja	pres.3	none	
 u69	44	praturtė́ti	praturtė́jo	past.3	none	
 u69	46	minimalìstas	minimalìstė	head	lemma missing	
@@ -1918,18 +1968,19 @@ u69	56	teršė́jas	teršė́ja	head	none
 u69	62	ištẽkliai	ištẽkliai	head	none	
 u69	72	reĩkmenys	reĩkmenys	head	lemma missing	
 u69	85	séndaikčiai	séndaikčiai	head	lemma missing	
-u69	100	vartótojiškas	vartótojiška	f.sg.nom	none	
+u69	100	vartótojiškas	vartótojiška	f.sg.nom	uncertain	vartótojiška
 u69	102	ilgaam̃žis	ilgaam̃žė	f.sg.nom	none	
-u69	103	askètiškas	askètiška	f.sg.nom	none	
+u69	103	askètiškas	askètiška	f.sg.nom	uncertain	askètiška
 u69	105	gobšùs	gobšì	f.sg.nom	none	
 u69	106	godùs	godì	f.sg.nom	uncertain	godì
+u69	109	dõras	dorà	f.sg.nom	uncertain	dorà
 u69	112	pakantùs	pakantì	f.sg.nom	uncertain	pakantì
 u69	114	linìnis	linìnė	f.sg.nom	none	
 u69	116	darnùs	darnì	f.sg.nom	uncertain	darnì
-u69	120	prãktiškas	prãktiška	f.sg.nom	none	
+u69	120	prãktiškas	prãktiška	f.sg.nom	uncertain	prãktiška
 u69	123	padėvė́tas	padėvė́tas	head	none	
 u69	123	padėvė́tas	padėvė́ta	head	lemma missing	
-u69	124	savadar̃bis	savadar̃bė	f.sg.nom	none	
+u69	124	savadar̃bis	savadar̃bė	f.sg.nom	uncertain	savadar̃bė
 u69	130	nekañtriai	nekañtriai	head	lemma missing	
 u69	145	privalù	privalù	head	lemma missing	
 u69	148	vertė́tų	vertė́tų	head	none	
@@ -1987,10 +2038,10 @@ u70	58	žygeĩvis	žygeĩvė	head	none
 u70	75	žarìjos	žarìjos	head	lemma missing	
 u70	111	spėliõnė	spėliõnė	head	lemma missing	
 u70	116	vẽdinas	vedinà	f.sg.nom	none	
-u70	117	pakeleivìngas	pakeleivìnga	f.sg.nom	none	
+u70	117	pakeleivìngas	pakeleivìnga	f.sg.nom	uncertain	pakeleivìnga
 u70	118	vingiúotas	vingiúota	f.sg.nom	none	
 u70	119	uolė́tas	uolė́ta	f.sg.nom	none	
-u70	120	akmenúotas	akmenúota	f.sg.nom	none	
+u70	120	akmenúotas	akmenúota	f.sg.nom	uncertain	akmenúota
 u70	121	žvyrúotas	žvyrúota	f.sg.nom	none	
 u70	123	neapgyvéndintas	neapgyvéndintas	head	lemma missing	
 u70	123	neapgyvéndintas	neapgyvéndinta	head	lemma missing	
@@ -2073,22 +2124,22 @@ u71	63	suvalkiẽtis	suvalkiẽtė	pres.3	lemma missing
 u71	77	niẽkai	niẽkai	head	lemma missing	
 u71	78	plepalaĩ	plepalaĩ	head	lemma missing	
 u71	96	sleñgas	sleñgas	head	lemma missing	
-u71	108	humorìstinis	humorìstinė	f.sg.nom	none	
+u71	108	humorìstinis	humorìstinė	f.sg.nom	uncertain	humorìstinė
 u71	109	pašaipùs	pašaipì	f.sg.nom	uncertain	pašaipì
-u71	112	sarkãstiškas	sarkãstiška	f.sg.nom	none	
+u71	112	sarkãstiškas	sarkãstiška	f.sg.nom	uncertain	sarkãstiška
 u71	115	satỹrinis	satỹrinė	f.sg.nom	uncertain	satỹrinė
-u71	116	anekdòtiškas	anekdòtiška	f.sg.nom	none	
+u71	116	anekdòtiškas	anekdòtiška	f.sg.nom	uncertain	anekdòtiška
 u71	118	šnekùs	šnekì	f.sg.nom	none	
 u71	119	padorùs	padorì	f.sg.nom	uncertain	padorì
 u71	120	nepadorùs	nepadorì	f.sg.nom	uncertain	nepadorì
 u71	123	išdỹkęs	išdỹkusi	head	lemma missing	
 u71	124	suglùmęs	suglùmusi	head	lemma missing	
-u71	125	žemaĩtiškas	žemaĩtiška	f.sg.nom	none	
-u71	126	aukštaĩtiškas	aukštaĩtiška	f.sg.nom	none	
-u71	127	dzū̃kiškas	dzū̃kiška	f.sg.nom	none	
+u71	125	žemaĩtiškas	žemaĩtiška	f.sg.nom	uncertain	žemaĩtiška
+u71	126	aukštaĩtiškas	aukštaĩtiška	f.sg.nom	uncertain	aukštaĩtiška
+u71	127	dzū̃kiškas	dzū̃kiška	f.sg.nom	uncertain	dzū̃kiška
 u71	128	suvalkiẽtiškas	suvalkiẽtiška	f.sg.nom	none	
-u71	130	kaimiẽtiškas	kaimiẽtiška	f.sg.nom	none	
-u71	131	miestiẽtiškas	miestiẽtiška	f.sg.nom	none	
+u71	130	kaimiẽtiškas	kaimiẽtiška	f.sg.nom	uncertain	kaimiẽtiška
+u71	131	miestiẽtiškas	miestiẽtiška	f.sg.nom	uncertain	miestiẽtiška
 u71	139	lãbui	lãbui	head	lemma missing	
 u72	11	pasitvìrtinti	pasitvìrtina	pres.3	none	
 u72	11	pasitvìrtinti	pasitvìrtino	past.3	none	
@@ -2135,11 +2186,11 @@ u72	44	akadèmikas	akadèmikė	head	none
 u72	46	stilìstas	stilìstė	head	none	
 u72	47	plagiãtorius	plagiãtorė	head	none	
 u72	48	bendraáutoris	bendraáutorė	head	none	
-u72	113	reikšmìngas	reikšmìnga	f.sg.nom	none	
+u72	113	reikšmìngas	reikšmìnga	f.sg.nom	uncertain	reikšmìnga
 u72	118	lýginamasis	lyginamóji	head	none	
-u72	122	dalỹkiškas	dalỹkiška	f.sg.nom	none	
+u72	122	dalỹkiškas	dalỹkiška	f.sg.nom	uncertain	dalỹkiška
 u72	123	kanceliãrinis	kanceliãrinė	f.sg.nom	uncertain	kanceliãrinė
-u72	126	pirmìnis	pirmìnė	f.sg.nom	none	
+u72	126	pirmìnis	pirmìnė	f.sg.nom	uncertain	pirmìnė
 u72	127	preliminarùs	preliminarì	f.sg.nom	uncertain	preliminarì
 u72	128	tolèsnis	tolèsnė	f.sg.nom	none	
 u72	130	atitiñkamas	atitiñkama	f.sg.nom	none	
