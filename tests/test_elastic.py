@@ -21,6 +21,8 @@ def test_events_of_the_script_are_accepted():
 def test_nginx_names_the_stream_and_no_real_address():
     conf = (ROOT / 'deploy/nginx.conf').read_text(encoding='utf-8')
     assert f'http://ELASTICSEARCH_HOST:9200/{elastic.STREAM}/_doc;' in conf
+    zone = re.search(r'limit_req zone=(\w+)', conf)[1]
+    assert f'zone={zone}:' in conf[:conf.index('\nserver {')]      # part 1 above the server block, or nginx does not start
     assert not re.search(r'\d+\.\d+\.\d+\.\d+', conf)
 
 
