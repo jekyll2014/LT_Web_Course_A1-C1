@@ -21,6 +21,7 @@ T = {
                note="Это бесплатный независимый учебник, созданный с помощью ИИ, поэтому в нём могут быть ошибки. Файлы cookie сохраняют только ваш выбор языка, темы и панели ответов, а также пройденные уроки.", light="Светлая тема", dark="Тёмная тема", prev="Назад", next="Дальше",
                fail="Урок не загрузился. Обновите страницу.", start="Начать с урока 1", answers="Ответы", wait="Загружаю…",
                script="Показать текст аудио", heard="Послушайте|Диктант", texts="Тексты для чтения вслух",
+               report="Сообщить об ошибке", report_ask="Что здесь неправильно?", report_note="Текст этого места отправится вместе с сообщением. Не пишите, пожалуйста, личные данные.", send="Отправить", cancel="Отмена", thanks="Спасибо! Сообщение отправлено.", report_fail="Не удалось отправить. Попробуйте ещё раз или напишите нам:",
                goal=["Первые разговоры", "Повседневная жизнь", "Самостоятельное общение", "Работа и общество", "Свободное владение"]),
     "en": dict(title="Lithuanian from zero to C1", lead="72 units and 18 checkpoints. Explained in English.",
                meta="A Lithuanian textbook for English speakers, levels A1 to C1. 72 units with dialogues, grammar, exercises, tests and answers, plus 18 checkpoints. Pick a unit in the contents to open it. Red ground with a woven sash pattern.",
@@ -28,6 +29,7 @@ T = {
                note="This is a free, independent textbook made with the help of AI, so it may contain mistakes. Cookies only save your choice of language, theme and answers panel, and the units you have finished.", light="Light theme", dark="Dark theme", prev="Previous", next="Next",
                fail="This unit did not load. Reload the page.", start="Start with unit 1", answers="Answers", wait="Loading…",
                script="Show the audio text", heard="Listen\\b|Dictation", texts="Texts to read aloud",
+               report="Report a mistake", report_ask="What is wrong here?", report_note="The text of this part is sent with your message. Please do not write personal data.", send="Send", cancel="Cancel", thanks="Thank you! Your message has been sent.", report_fail="The message was not sent. Try again or write to us:",
                goal=["First conversations", "Everyday life", "Independent communication", "Work and society", "Full command"]),
 }
 
@@ -100,7 +102,7 @@ LIST = icon("M4 6h16M4 12h16M4 18h10")
 LOOK = icon("M20 20l-4.5-4.5M11 17a6 6 0 1 0 0-12 6 6 0 0 0 0 12z")
 MODE = """<script>{let m;try{m=document.cookie.match(/lt-book-mode=(\\w+)/)?.[1]??localStorage['lt-book-mode']}catch{}const r=document.documentElement;r.className='js';if(m)r.dataset.mode=m}</script>"""
 ASSETS = ROOT / "tools/site_assets"
-SEEN = ("unit", "cp", "light", "dark", "finish", "finished", "of", "go_on", "found", "none", "fail", "letters", "lt")      # texts the script needs
+SEEN = ("unit", "cp", "light", "dark", "finish", "finished", "of", "go_on", "found", "none", "fail", "letters", "lt", "report", "report_ask", "report_note", "send", "cancel", "thanks", "report_fail")      # texts the script needs
 
 
 def page(ed, path, title, meta, body, data, up="../", index=True):
@@ -161,7 +163,7 @@ def main():
         (out / ed).mkdir()
         store, tb = {}, TABLES[ed]
         label = lambda n: f'{t["unit"]} {int(n[1:])}' if n[0] == "u" else f'{t["cp"]} {n[2:]}'
-        ui, found, tasks, checks, fields = {k: t[k] for k in SEEN}, [], 0, 0, 0
+        ui, found, tasks, checks, fields = {k: t[k] for k in SEEN} | {"mail": EMAIL}, [], 0, 0, 0
         for i, (lv, name) in enumerate(plan):
             uid, here = name.replace("u0", "u"), f"{label(name)}. {names[ed, name]}"
             body, key, n, k = shape(*convert(md[ed, name], t), t, lithuanian(md["ru", name], md["en", name]), latin(md["ru", name]))

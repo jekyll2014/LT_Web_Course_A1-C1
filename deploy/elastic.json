@@ -1,0 +1,33 @@
+{
+  "pipeline": {
+    "description": "Textbook site: keeps only the known fields of an event, shortens them and sets the time",
+    "processors": [
+      {"script": {"source": "Map out = new HashMap(); def ev = ctx.event; if (!(ev instanceof String) || !params.events.contains(ev)) { ctx.bad = true; return; } out.event = ev; for (e in params.texts.entrySet()) { def v = ctx[e.getKey()]; if (v instanceof String && v.length() > 0) { int n = (int) Math.min(v.length(), e.getValue()); out[e.getKey()] = v.substring(0, n); } } for (k in params.numbers) { def v = ctx[k]; if (v instanceof Number && v >= 0 && v <= 1000) { out[k] = ((Number) v).intValue(); } } if (ctx.entry instanceof Boolean) { out.entry = ctx.entry; } if (ev == 'report' && out.comment == null) { ctx.bad = true; return; } def meta = ['_index', '_id', '_version', '_routing', '_version_type', '_if_seq_no', '_if_primary_term', '_dynamic_templates', '_require_alias', '_require_data_stream']; for (k in new ArrayList(ctx.keySet())) { if (!meta.contains(k)) { ctx.remove(k); } } ctx.putAll(out);",
+        "params": {
+          "events": ["view", "check", "answers", "finish", "report"],
+          "texts": {"page": 20, "lang": 5, "from": 100, "screen": 10, "section": 300, "exercise": 10, "comment": 2000, "picked": 500, "text": 4000, "answer": 1000, "version": 40},
+          "numbers": ["right", "filled", "total"]
+        }}},
+      {"drop": {"if": "ctx.bad == true"}},
+      {"set": {"field": "@timestamp", "value": "{{{_ingest.timestamp}}}"}}
+    ]
+  },
+  "template": {
+    "index_patterns": ["logs-ltcourse-*"],
+    "data_stream": {},
+    "priority": 500,
+    "template": {
+      "settings": {"index.number_of_replicas": 0, "index.final_pipeline": "ltcourse"},
+      "mappings": {
+        "dynamic": false,
+        "properties": {
+          "@timestamp": {"type": "date"},
+          "event": {"type": "keyword"}, "page": {"type": "keyword"}, "lang": {"type": "keyword"}, "from": {"type": "keyword"}, "screen": {"type": "keyword"},
+          "exercise": {"type": "keyword"}, "version": {"type": "keyword"}, "entry": {"type": "boolean"},
+          "right": {"type": "integer"}, "filled": {"type": "integer"}, "total": {"type": "integer"},
+          "section": {"type": "text"}, "comment": {"type": "text"}, "picked": {"type": "text"}, "text": {"type": "text"}, "answer": {"type": "text"}
+        }
+      }
+    }
+  }
+}

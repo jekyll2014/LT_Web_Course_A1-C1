@@ -9,6 +9,13 @@ const done=new Set((saved('done')||'').split('.').filter(Boolean));       // fin
 const file=i=>(i[0]==='u'?'unit-'+i.slice(1):'checkpoint-'+i.slice(2))+'.html',label=i=>i[0]==='u'?`${ui.unit} ${i.slice(1)}`:`${ui.cp} ${i.slice(2)}`;
 save('lang',lang);
 
+// anonymous usage events and mistake reports go to the server of the site (deploy/nginx.conf); nothing is sent from a page opened from disk
+const web=location.protocol!=='file:',where=id||(D.tables?'tables':'contents');
+const post=x=>fetch('/api/log',{method:'POST',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify({page:where,lang,...x})}).then(r=>{if(!r.ok)throw r});
+const tell=(event,x)=>{if(web)post({event,...x}).catch(()=>{})};
+{let from='';try{from=new URL(document.referrer).host}catch{}
+tell('view',{from:from===location.host?'':from,entry:from!==location.host,screen:innerWidth<=760?'phone':innerWidth<=1180?'tablet':'desktop'})}
+
 // theme
 const dark=()=>getComputedStyle(root).colorScheme==='dark'||getComputedStyle(root).colorScheme!=='light'&&matchMedia('(prefers-color-scheme:dark)').matches;
 const modes=[...document.querySelectorAll('.mode')],draw=()=>{const d=dark();for(const b of modes){b.textContent=d?'☀':'☾';b.title=d?ui.light:ui.dark;b.setAttribute('aria-label',b.title)}};
@@ -38,11 +45,11 @@ if(id){
   // answers panel
   let open=saved('answers')==='1';
   const set=v=>{open=v;$('key').hidden=!v;$('ans').setAttribute('aria-expanded',v);root.classList.toggle('open',v)},shut=()=>{set(false);save('answers','0');$('ans').focus()};
-  $('ans').onclick=()=>{set(!open);save('answers',open?'1':'0')};$('key').querySelector('.shut').onclick=shut;set(open);
+  $('ans').onclick=()=>{set(!open);if(open)tell('answers');save('answers',open?'1':'0')};$('key').querySelector('.shut').onclick=shut;set(open);
   addEventListener('keydown',e=>{if(e.key==='Escape'&&open&&!side.classList.contains('on'))shut()});
   // finished
   const b=$('done'),show=()=>{const v=done.has(id);b.setAttribute('aria-pressed',v);b.textContent=v?'✓ '+ui.finished:ui.finish};
-  b.onclick=()=>{done.has(id)?done.delete(id):done.add(id);save('done',[...done].join('.'));show()};show();
+  b.onclick=()=>{if(!done.delete(id)){done.add(id);tell('finish')}save('done',[...done].join('.'));show()};show();
 
   // gap exercises: the letters bar, Check, a mark at every gap
   const norm=s=>s.normalize('NFC').toLowerCase().replace(/[.,!?;:„“"]/g,' ').replace(/\s+/g,' ').trim(),bare=s=>norm(s).normalize('NFD').replace(/\p{M}/gu,'');
@@ -51,7 +58,7 @@ if(id){
     const gaps=[...document.querySelectorAll(`.gap[data-x="${box.dataset.x}"]`)],out=box.querySelector('output');
     const test=()=>{let ok=0;for(const g of gaps){const say=g.nextElementSibling,v=norm(g.value),a=g.dataset.a.split('|');g.classList.remove('ok','no');say.className='say';say.textContent='';g.removeAttribute('aria-invalid');
         if(!v)continue;const y=a.some(x=>norm(x)===v);ok+=y;g.classList.add(y?'ok':'no');say.classList.add(y?'ok':'no');g.setAttribute('aria-invalid',!y);say.textContent=y?'✓':a.some(x=>bare(x)===bare(v))?ui.letters:'✗'}
-      out.textContent=`${ok} ${ui.of} ${gaps.length}`};
+      out.textContent=`${ok} ${ui.of} ${gaps.length}`;tell('check',{exercise:box.dataset.x,right:ok,filled:gaps.filter(g=>norm(g.value)).length,total:gaps.length})};
     box.querySelector('button').onclick=test;
     for(const g of gaps){g.addEventListener('keydown',e=>{if(e.key==='Enter'){const n=gaps[gaps.indexOf(g)+1];n?n.focus():test()}});
       g.addEventListener('focus',()=>{at=g;if(box.nextElementSibling?.className==='keys')return;document.querySelector('.keys')?.remove();const k=document.createElement('div');k.className='keys';k.setAttribute('role','group');k.setAttribute('aria-label',ui.lt);
@@ -74,5 +81,33 @@ if(id){
     for(const [,r] of found.slice(0,30)){const a=el('a','',el('li','',ul)),s=el('span','',a);a.href=file(r[3])+'#s'+r[4];if(r[1]){el('b',r[0],s).lang='lt';s.append(' '+r[1])}else s.textContent=r[0];el('small',label(r[3]),a)}
     hits.replaceChildren(p,ul)};
   q.oninput=look;if(q.value)look();if(location.hash==='#search')q.focus();
+}
+
+// "Report a mistake": in every exercise and at the end of every section
+if(web&&(id||D.tables)){
+  const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e},clean=s=>s.replace(/[ \t]+/g,' ').replace(/\s*\n\s*/g,'\n').trim();
+  const add=(put,about)=>{
+    const box=el('div','rep'),b=el('button','',ui.report);b.type='button';b.setAttribute('aria-expanded','false');box.append(b);put(box);
+    const say=el('p','said');say.setAttribute('role','status');box.append(say);
+    let form;
+    const shut=()=>{form.remove();form=undefined;b.hidden=false;b.setAttribute('aria-expanded','false');box.parentElement.classList.remove('reviewing')};
+    b.onclick=()=>{
+      const picked=clean(String(getSelection())).slice(0,500),seen=about();          // before the form is part of the page
+      form=el('form');const l=el('label','',ui.report_ask),t=el('textarea'),row=el('div'),go=el('button','btn',ui.send),no=el('button','btn',ui.cancel);
+      t.rows=3;t.maxLength=2000;t.required=true;l.append(t);no.type='button';row.append(go,no);form.append(l,el('p','',ui.report_note),row);say.replaceChildren();
+      no.onclick=()=>{shut();b.focus()};form.onkeydown=e=>{if(e.key==='Escape'){e.stopPropagation();no.onclick()}};
+      form.onsubmit=async e=>{e.preventDefault();const comment=t.value.trim();if(!comment){t.focus();return}
+        go.disabled=true;
+        const version=await fetch('../version.txt').then(r=>r.ok?r.text():'').catch(()=>'');
+        try{await post({event:'report',comment,picked,version:version.trim().slice(0,40),...seen});shut();say.textContent=ui.thanks;b.focus()}
+        catch{go.disabled=false;const a=el('a','',ui.mail);a.href='mailto:'+ui.mail;say.replaceChildren(ui.report_fail+' ',a)}};
+      b.hidden=true;box.insertBefore(form,say);if(box.parentElement.matches('.ex'))box.parentElement.classList.add('reviewing');t.focus()};
+  };
+  const near=e=>{const h=[...document.querySelectorAll('article h2')].findLast(h=>h.compareDocumentPosition(e)&4||h===e);return h?clean(h.textContent):''};
+  const text=e=>{const c=e.cloneNode(true);c.querySelectorAll('.rep,.try,.keys,.say').forEach(x=>x.remove());c.querySelectorAll('.gap').forEach(x=>x.replaceWith('…'));return clean(c.textContent)};
+  for(const x of document.querySelectorAll('.ex'))add(r=>x.append(r),()=>({section:near(x),exercise:x.dataset.n,text:text(x).slice(0,4000),answer:[...x.querySelectorAll('.gap')].map((g,i)=>g.value.trim()&&`${i+1} ${g.value.trim()}`).filter(Boolean).join(' · ').slice(0,1000)}));
+  for(const h of document.querySelectorAll('article>h2')){
+    const part=[h];for(let n=h.nextElementSibling;n&&!n.matches('h2,.end,.foot');n=n.nextElementSibling)part.push(n);
+    add(r=>part.at(-1).after(r),()=>({section:clean(h.textContent),text:part.filter(p=>!p.matches('.rep,.cards:has(.ex)')).map(text).join('\n').slice(0,4000)}))}
 }
 }
