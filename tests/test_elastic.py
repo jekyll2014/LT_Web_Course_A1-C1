@@ -29,3 +29,17 @@ def test_nginx_names_the_stream_and_no_real_address():
 def test_report_as_text():
     s = elastic.describe({'@timestamp': '2027-01-02T10:20:30Z', 'event': 'report', 'page': 'u3', 'lang': 'en', 'section': 'Step 1', 'exercise': '2', 'comment': 'Typo'})
     assert s.splitlines()[:3] == ['## 2027-01-02 10:20 UTC · u3 · en · Step 1 · exercise 2', 'File: source/u03.txt, site version ?', 'Reader: Typo']
+
+
+def test_reports_as_json():
+    hits = [{'_id': 'a1', '_source': {'page': 'cp2', 'comment': 'kąsti'}}]
+    for ascii_only in (True, False):
+        assert json.loads(elastic.as_json(hits, ascii_only)) == [{'id': 'a1', 'file': 'source/cp2.txt', 'page': 'cp2', 'comment': 'kąsti'}]
+    assert elastic.as_json(hits, True).isascii()
+
+
+def test_source_files_exist():
+    for page in ('u2', 'u72', 'cp18'):
+        assert list(ROOT.glob('*/' + elastic.source(page)))
+    for f in elastic.source('u1').split(' and '):
+        assert (ROOT / f).exists()

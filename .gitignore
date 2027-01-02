@@ -5,3 +5,4 @@ __pycache__/
 *.pyc
 .serena/
 site.tmp/
+/reports*.json

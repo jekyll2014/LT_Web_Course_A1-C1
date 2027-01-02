@@ -2,10 +2,11 @@
 
 python -X utf8 tools/elastic.py setup            once: makes the stream keep only the known fields (deploy/elastic.json)
 python -X utf8 tools/elastic.py reports [days]   the mistake reports as text, newest first (default: 30 days)
+python -X utf8 tools/elastic.py reports [days] --json [file]   the same as JSON, on the screen or in the file (UTF-8)
 python -X utf8 tools/elastic.py usage [days]     opened pages and checked exercises (default: 30 days)
 The address comes from the environment variable ELASTICSEARCH_URI. The pages send through nginx (deploy/nginx.conf, /api/log).
 """
-import json, os, sys, urllib.error, urllib.request
+import argparse, json, os, sys, urllib.error, urllib.request
 from pathlib import Path
 
 STREAM = 'logs-ltcourse-default'
@@ -40,6 +41,8 @@ def since(days):
 
 def source(page):
     """The file to correct for a page."""
+    if page == 'u1':         # the only unit without a bilingual source
+        return 'A1/ru/u01.md and A1/en/u01.md'
     if page[:1] == 'u' and page[1:].isdigit():
         return f'source/u{int(page[1:]):02d}.txt'
     return f'source/{page}.txt' if page[:2] == 'cp' else 'tools/site_tables.py'
@@ -53,9 +56,24 @@ def describe(x):
     return '\n'.join(out)
 
 
-def reports(days):
+def as_json(hits, ascii_only):
+    """The reports as a JSON list; "id" and "file" (the source to correct) are added to the fields of the report."""
+    return json.dumps([{'id': h['_id'], 'file': source(h['_source'].get('page', '')), **h['_source']} for h in hits], ensure_ascii=ascii_only, indent=2)
+
+
+def reports(days, to=None):
+    """to: None = text, '' = JSON on the screen, else the name of a JSON file"""
     r = call('POST', f'{STREAM}/_search?ignore_unavailable=true', {'size': 500, 'sort': [{'@timestamp': 'desc'}], 'track_total_hits': True,
              'query': {'bool': {'filter': [{'term': {'event': 'report'}}, since(days)]}}})['hits']
+    if to is not None:
+        if r['total']['value'] > len(r['hits']):
+            print(f"only the newest {len(r['hits'])} of {r['total']['value']} reports", file=sys.stderr)
+        if to:
+            Path(to).write_text(as_json(r['hits'], False) + '\n', encoding='utf-8')
+            print(f"{len(r['hits'])} reports written to {to}")
+        else:                # in a pipe, letters as \uXXXX: PowerShell would break them otherwise
+            print(as_json(r['hits'], not sys.stdout.isatty()))
+        return
     print(f"{r['total']['value']} reports in {days} days" + (', the newest 500 below' if r['total']['value'] > 500 else ''))
     for h in r['hits']:
         print('\n' + describe(h['_source']))
@@ -82,12 +100,16 @@ def usage(days):
 
 
 if __name__ == '__main__':
-    what, days = (sys.argv[1:] + [''])[0], int(sys.argv[2]) if len(sys.argv) > 2 else 30
-    if what == 'setup':
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    p.add_argument('what', choices=['setup', 'reports', 'usage'])
+    p.add_argument('days', nargs='?', type=int, default=30)
+    p.add_argument('--json', nargs='?', const='', metavar='file', help='only for reports')
+    a = p.parse_args()
+    if a.json is not None and a.what != 'reports':
+        p.error('--json works only with reports')
+    if a.what == 'setup':
         setup()
-    elif what == 'reports':
-        reports(days)
-    elif what == 'usage':
-        usage(days)
+    elif a.what == 'reports':
+        reports(a.days, a.json)
     else:
-        sys.exit(__doc__)
+        usage(a.days)
